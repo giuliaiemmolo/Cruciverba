@@ -1,16 +1,17 @@
 <!DOCTYPE html>
+
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#A8132F">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#A8132F" name="theme-color"/>
 <title>Cruciverba by Giuggi</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="favicon.png" rel="icon" type="image/png"/>
+<link href="favicon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Playfair+Display:ital,wght@1,700&amp;display=swap" rel="stylesheet"/>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <style>
@@ -173,7 +174,21 @@ body[data-page="0"] .head{display:none}
 .eb{position:absolute;cursor:grab;user-select:none;box-sizing:border-box;outline:1px solid transparent;touch-action:none}.eb:hover{outline:1px dashed var(--c)}.eb.sel{outline:2px solid var(--c);z-index:50}.eb.bad{outline:2px solid #E11D48;background:rgba(225,29,72,.07)}
 .eb>img{width:100%;height:100%;display:block;pointer-events:none}.eb .tx{position:absolute;inset:0;pointer-events:none}
 .eb .tl{position:absolute;white-space:pre;color:#111;font-family:Helvetica,Arial,'Liberation Sans',sans-serif}
-.rs{position:absolute;display:none;width:15px;height:15px;background:var(--c);border:2px solid #fff;border-radius:4px;box-sizing:border-box}.eb.sel .rs{display:block}.rs.se{right:-8px;bottom:-8px;cursor:nwse-resize}.rs.e{right:-8px;top:50%;margin-top:-8px;cursor:ew-resize}
+.rs{position:absolute;display:none;width:18px;height:18px;background:var(--c);border:2px solid #fff;border-radius:5px;box-sizing:border-box;box-shadow:0 1px 4px rgba(0,0,0,.3);z-index:2}.rs::after{content:'';position:absolute;inset:-9px}.eb.sel .rs{display:block}
+.rs.nw{left:-9px;top:-9px;cursor:nwse-resize}.rs.n{left:50%;top:-9px;margin-left:-9px;cursor:ns-resize}.rs.ne{right:-9px;top:-9px;cursor:nesw-resize}.rs.e{right:-9px;top:50%;margin-top:-9px;cursor:ew-resize}
+.rs.se{right:-9px;bottom:-9px;cursor:nwse-resize}.rs.s{left:50%;bottom:-9px;margin-left:-9px;cursor:ns-resize}.rs.sw{left:-9px;bottom:-9px;cursor:nesw-resize}.rs.w{left:-9px;top:50%;margin-top:-9px;cursor:ew-resize}
+.eb.tiny .rs.n,.eb.tiny .rs.s,.eb.tiny .rs.e,.eb.tiny .rs.w{display:none}
+.eb.warn{outline:2px dashed #F59E0B;background:rgba(245,158,11,.07)}.chks .wn.w{color:#B45309}
+#edBFsN{width:70px;padding:8px;border:1px solid var(--ln);border-radius:10px;font:inherit;box-sizing:border-box}
+.edhdr{margin-top:14px}.edhdr summary{cursor:pointer;font-weight:700;color:var(--t)}.hrow{display:grid;grid-template-columns:96px 1fr 44px;gap:8px;align-items:center;margin-top:8px;font-size:.9rem}.hrow input{accent-color:var(--c);width:100%;min-width:0}.hrow output{font-weight:700;text-align:right}
+#edPage .lgb{width:calc(11.5cqw*var(--hl,1));height:calc(11.5cqw*var(--hl,1))}
+#edPage .hd{padding:0 max(17cqw,calc(5cqw + 11.5cqw*var(--hl,1)))}
+#edPage .uni{font-size:calc(2.7cqw*var(--hu,1))}
+#edPage .lau{font-size:calc(2.15cqw*var(--hz,1));margin-top:calc(1.6cqw*var(--hz,1))}
+#edPage .nm{font-size:calc(3.5cqw*var(--hn,1));margin-top:calc(2.2cqw*var(--hn,1))}
+#edPage .dt{font-size:calc(1.9cqw*var(--hd,1));margin-top:calc(1.4cqw*var(--hd,1))}
+.edq{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.edq button{border:1px solid var(--c);background:#fff;color:var(--c);border-radius:999px;padding:4px 11px;font-weight:700;cursor:pointer;font-size:.82rem;font-family:inherit}.edq button.on{background:var(--c);color:#fff}
+.ped-side .mdb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.ped-side .mdb .btn.sm{width:100%;margin:0;padding:0 6px;height:36px;font-size:.85rem}.mdb .btn:disabled{opacity:.45;cursor:default}
 .egv,.egh{position:absolute;background:#F43F5E}.egv{top:0;bottom:0;width:1px}.egh{left:0;right:0;height:1px}
 @media(max-width:1000px){.ped-grid{grid-template-columns:1fr}.ped-side{position:static;max-height:none}}
 
@@ -205,55 +220,585 @@ body[data-page="7"] .head,body[data-page="0"] .sbar{display:none}
 #pkModal>div{max-width:640px}.pklist{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;max-height:60vh;overflow:auto;margin:12px 0}
 .pki{border:1px solid var(--ln);border-radius:14px;background:#fff;padding:8px;cursor:pointer;text-align:left;font:inherit}.pki:hover{border-color:var(--c);background:var(--p1)}.pki img{width:100%;aspect-ratio:1;object-fit:contain;background:#FFF4F6;border-radius:10px;display:block}.pki b{display:block;margin-top:6px;color:var(--t);font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pki small{color:var(--m)}
 @media(max-width:1000px){.sbar{border-radius:20px}}
+
+/* HOME GIUGGI: layout dedicato, palette originale invariata */
+.gi-home{--gi-red:#A8132F;--gi-ink:#3A0F1A}
+.gi-hero{text-align:center;padding:32px 10px 38px;max-width:850px;margin:0 auto}
+.gi-eyebrow,.gi-kicker{display:inline-block;font-size:.71rem;font-weight:800;letter-spacing:.18em;color:var(--c)}
+.gi-eyebrow span{font-size:1.2rem;margin-left:6px}
+.gi-hero h1{font-size:clamp(2.7rem,5.4vw,5rem);line-height:1.08;margin:17px 0 16px;letter-spacing:-.055em}
+.gi-hero h1 em,.gi-activity h2 em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;color:var(--c)}
+.gi-hero p{margin:0 auto;color:var(--m);font-size:1.05rem;max-width:510px}
+.gi-home-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.gi-activity{min-height:335px;border-radius:26px;overflow:hidden;position:relative;display:flex;align-items:stretch;cursor:pointer;isolation:isolate;transition:transform .2s,box-shadow .2s}
+.gi-activity:hover{transform:translateY(-4px);box-shadow:0 16px 34px #6D0C1F22}
+.gi-activity:focus-visible{outline:3px solid var(--c);outline-offset:4px}
+.gi-papiro{background:#F7DDE0;border:1px solid #EDC2C9}
+.gi-cruci{background:#A8132F;color:white;border:1px solid #8C0F27}
+.gi-activity-copy{position:relative;z-index:2;padding:32px 20px 28px 30px;max-width:66%;display:flex;flex-direction:column;align-items:flex-start}
+.gi-number{font-weight:800;letter-spacing:.16em;font-size:.68rem;color:#A8132F}
+.gi-cruci .gi-number{color:#FFD8DF}
+.gi-activity h2{font-size:clamp(1.55rem,2.5vw,2.65rem);letter-spacing:-.045em;line-height:1.12;margin:18px 0 12px;color:var(--t)}
+.gi-cruci h2{color:#fff}.gi-cruci h2 em{color:#FFD5DD}
+.gi-activity p{font-size:.87rem;line-height:1.55;margin:0 0 22px;color:#694751}
+.gi-cruci p{color:#FFE4E8}
+.gi-action{margin-top:auto;border:0;background:var(--c);color:#fff;border-radius:999px;padding:12px 19px;font-size:.88rem;font-weight:800;cursor:pointer;white-space:nowrap}
+.gi-action span{margin-left:12px;font-size:1.15rem}
+.gi-cruci .gi-action{background:white;color:var(--c)}
+.gi-art{position:absolute;right:-13px;bottom:-24px;width:43%;height:93%;display:flex;align-items:center;justify-content:center;transform:rotate(8deg);pointer-events:none}
+.gi-art svg{height:100%;width:100%;max-height:315px;filter:drop-shadow(0 12px 10px #590C1B25)}
+.gi-art-cruci{right:-4%;width:48%;transform:rotate(-9deg)}
+.gi-art-cruci svg{filter:drop-shadow(0 12px 12px #35020B50)}
+.gi-drafts{margin-top:45px;padding-bottom:18px}
+.gi-drafts-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:19px}
+.gi-drafts-heading h2{margin:4px 0 4px;font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.04em;color:var(--t)}
+.gi-drafts-heading h2 span{color:var(--c);font-size:1.1rem;vertical-align:top}
+.gi-drafts-heading p{margin:0;color:var(--m);font-size:.9rem}
+.gi-all{background:white;border:1px solid var(--ln);border-radius:999px;padding:12px 18px;color:var(--c);font-weight:800;cursor:pointer;white-space:nowrap}
+.gi-all span{margin-left:9px}
+.gi-drafts-preview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gi-draft-tile,.gi-draft-empty{border:1px solid var(--ln);border-radius:17px;background:#fff;padding:13px;min-width:0}
+.gi-draft-tile{display:flex;align-items:center;gap:13px;text-align:left;cursor:pointer;color:var(--t)}
+.gi-draft-tile:hover{border-color:var(--c)}
+.gi-draft-thumb{width:64px;height:73px;flex:none;border-radius:10px;background:#FCE6EA;display:grid;place-items:center;overflow:hidden;color:var(--c)}
+.gi-draft-thumb img{width:100%;height:100%;object-fit:contain}
+.gi-draft-details{min-width:0;flex:1}
+.gi-draft-details strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.9rem}
+.gi-draft-details small{display:block;color:var(--m);font-size:.77rem;margin-top:4px}
+.gi-draft-empty{grid-column:1/-1;color:var(--m);padding:24px;text-align:center}
+@media(max-width:1100px){.gi-activity-copy{max-width:70%;padding:25px 14px 24px 22px}.gi-art{width:42%;right:-25px}.gi-activity{min-height:340px}}
+@media(max-width:860px){.gi-hero{padding:14px 5px 27px}.gi-hero h1{font-size:clamp(2.35rem,8.8vw,3.7rem)}.gi-hero p{font-size:.95rem}.gi-home-grid{grid-template-columns:1fr;gap:15px}.gi-activity{min-height:260px}.gi-activity-copy{max-width:67%;padding:24px 12px 23px 22px}.gi-activity h2{font-size:clamp(1.65rem,5.6vw,2.45rem);margin:12px 0 9px}.gi-activity p{font-size:.82rem;margin-bottom:15px}.gi-art{right:-15px;bottom:-18px;width:43%;height:92%}.gi-drafts{margin-top:35px}.gi-drafts-preview{grid-template-columns:1fr 1fr}.gi-drafts-heading{align-items:start}.gi-all{font-size:.78rem;padding:10px 12px}}
+@media(max-width:520px){.gi-activity{min-height:285px}.gi-activity-copy{max-width:70%}.gi-art{right:-31px;width:48%;opacity:.95}.gi-drafts-preview{grid-template-columns:1fr}.gi-drafts-heading{flex-wrap:wrap}.gi-all{width:100%}.gi-hero h1{font-size:2.65rem}}
+@media(max-width:360px){.gi-art{opacity:.65}.gi-activity-copy{max-width:80%}}
+
+/* HOME COMPACT — layout only, original colors and application logic retained */
+body[data-page="0"] main{max-width:1240px;padding-top:12px;padding-bottom:15px}
+body[data-page="0"] .gi-hero{padding:8px 8px 20px}
+body[data-page="0"] .gi-hero h1{font-size:clamp(2.1rem,3.7vw,3.65rem);margin:7px 0 9px;line-height:1.07}
+body[data-page="0"] .gi-hero p{font-size:.92rem;max-width:680px;line-height:1.45}
+body[data-page="0"] .gi-home-grid{gap:18px}
+body[data-page="0"] .gi-activity{min-height:250px}
+body[data-page="0"] .gi-activity-copy{padding:23px 18px 21px 25px}
+body[data-page="0"] .gi-activity h2{font-size:clamp(1.5rem,2.15vw,2.3rem);margin:10px 0 9px}
+body[data-page="0"] .gi-activity p{font-size:.82rem;margin-bottom:13px}
+body[data-page="0"] .gi-art{height:90%;bottom:-13px}
+body[data-page="0"] .gi-drafts{margin-top:22px;padding-bottom:0}
+body[data-page="0"] .gi-drafts-heading{margin-bottom:10px}
+body[data-page="0"] .gi-drafts-heading h2{font-size:1.6rem;margin:1px 0}
+body[data-page="0"] .gi-drafts-heading p{font-size:.78rem}
+body[data-page="0"] .gi-draft-tile,body[data-page="0"] .gi-draft-empty{padding:8px}
+body[data-page="0"] .gi-draft-thumb{width:44px;height:48px}
+.gi-mobile-nav{display:none}
+@media(min-width:861px) and (max-height:740px){
+ body[data-page="0"] .gi-hero{padding:2px 8px 12px}
+ body[data-page="0"] .gi-hero h1{font-size:2.65rem}
+ body[data-page="0"] .gi-activity{min-height:218px}
+ body[data-page="0"] .gi-drafts{margin-top:15px}
+}
+@media(max-width:860px){
+ .gi-mobile-nav{position:fixed;bottom:0;left:0;right:0;z-index:45;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;height:calc(65px + env(safe-area-inset-bottom,0px));padding:4px 8px env(safe-area-inset-bottom,0px);background:#fff8f8;border-top:1px solid var(--ln);box-shadow:0 -4px 18px #3A0F1A14}
+ .gi-mobile-nav button{border:0;background:transparent;border-radius:13px;color:var(--m);font-size:.7rem;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:54px;cursor:pointer}
+ .gi-mobile-nav .ico{width:21px;height:21px}
+ body[data-page="0"] .gi-mobile-nav button:first-child{background:var(--p1);color:var(--c)}
+ .side,.side:hover,.side:has(button:focus-visible){display:none}
+ .wrap{margin-left:0}
+ main{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}
+ body[data-page="0"] .top{min-height:54px;padding:6px 13px}
+ body[data-page="0"] .top .name{font-size:1.04rem}
+ body[data-page="0"] .top button[data-guide],body[data-page="0"] .top button[data-info],body[data-page="0"] .top #acct{display:none}
+ body[data-page="0"] main{padding:7px 13px 5px}
+ body[data-page="0"] .gi-hero{padding:5px 0 11px}
+ body[data-page="0"] .gi-eyebrow{font-size:.57rem;letter-spacing:.12em}
+ body[data-page="0"] .gi-hero h1{font-size:clamp(1.55rem,6vw,2.25rem);margin:4px 0 6px;line-height:1.1}
+ body[data-page="0"] .gi-hero p{font-size:.73rem;line-height:1.34;max-width:380px}
+ body[data-page="0"] .gi-home-grid{grid-template-columns:1fr;gap:10px}
+ body[data-page="0"] .gi-activity{min-height:155px;border-radius:19px}
+ body[data-page="0"] .gi-activity-copy{max-width:72%;padding:12px 8px 12px 15px}
+ body[data-page="0"] .gi-number{font-size:.55rem}
+ body[data-page="0"] .gi-activity h2{font-size:clamp(1.22rem,4.8vw,1.65rem);margin:5px 0 4px}
+ body[data-page="0"] .gi-activity p{font-size:.65rem;line-height:1.3;margin-bottom:5px}
+ body[data-page="0"] .gi-action{font-size:.7rem;padding:7px 12px}
+ body[data-page="0"] .gi-action span{margin-left:5px}
+ body[data-page="0"] .gi-art{right:-8px;bottom:-9px;width:37%;height:98%;opacity:1}
+ body[data-page="0"] .gi-drafts{margin-top:12px}
+ body[data-page="0"] .gi-drafts-heading{margin-bottom:7px;align-items:center}
+ body[data-page="0"] .gi-kicker{display:none}
+ body[data-page="0"] .gi-drafts-heading h2{font-size:1.24rem}
+ body[data-page="0"] .gi-drafts-heading p{display:none}
+ body[data-page="0"] .gi-all{width:auto;font-size:.66rem;padding:7px 10px}
+ body[data-page="0"] .gi-drafts-preview{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+ body[data-page="0"] .gi-draft-tile{gap:6px;padding:6px;min-height:53px}
+ body[data-page="0"] .gi-draft-thumb{width:29px;height:35px;border-radius:6px}
+ body[data-page="0"] .gi-draft-details strong{font-size:.64rem}
+ body[data-page="0"] .gi-draft-details small{font-size:.58rem;margin-top:1px}
+ body[data-page="0"] .gi-draft-empty{padding:12px;font-size:.75rem}
+}
+@media(max-width:860px) and (max-height:730px){
+ body[data-page="0"] .gi-hero{padding-bottom:6px}
+ body[data-page="0"] .gi-hero h1{font-size:1.55rem}
+ body[data-page="0"] .gi-activity{min-height:132px}
+ body[data-page="0"] .gi-activity h2{font-size:1.16rem}
+ body[data-page="0"] .gi-activity p{font-size:.6rem}
+ body[data-page="0"] .gi-drafts{margin-top:8px}
+}
+@media(max-width:360px){body[data-page="0"] .gi-activity-copy{max-width:77%}body[data-page="0"] .gi-art{width:34%}}
+
+/* GIUGGI — fondale creativo: carta, nastri, tracce e colori in movimento */
+body{isolation:isolate}
+.gi-creative-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:
+ radial-gradient(ellipse 46% 46% at 8% 16%,#FFD6CDB0,transparent 82%),
+ radial-gradient(ellipse 38% 44% at 92% 74%,#E9A9B385,transparent 83%),
+ radial-gradient(ellipse 46% 30% at 50% 108%,#F3C7AB88,transparent 84%),
+ linear-gradient(130deg,#FFF9F3 3%,#FFF0EB 53%,#FBE6E6 100%)}
+.gi-creative-bg::after{content:"";position:absolute;inset:0;opacity:.22;background-image:radial-gradient(#B66E73 0.8px,transparent 1px);background-size:23px 23px;mask-image:linear-gradient(90deg,#000,transparent 35%,transparent 70%,#000)}
+.gi-creative-bg svg{width:100%;height:100%;display:block;overflow:visible}
+.gi-creative-bg .gi-ribbon{transform-origin:center;animation:giRibbon 19s ease-in-out infinite alternate}
+.gi-creative-bg .gi-ribbon.two{animation-duration:24s;animation-delay:-9s}
+.gi-creative-bg .gi-ribbon.three{animation-duration:27s;animation-delay:-13s}
+.gi-creative-bg .gi-orbit{transform-origin:center;animation:giOrbit 32s ease-in-out infinite alternate}
+.gi-creative-bg .gi-orbit.two{animation-duration:24s;animation-delay:-7s}
+.gi-creative-bg .gi-stroke{stroke-dasharray:17 12;animation:giDashes 24s linear infinite}
+.gi-creative-bg .gi-dot{animation:giDrift 12s ease-in-out infinite alternate}
+.gi-creative-bg .gi-dot.two{animation-duration:16s;animation-delay:-7s}
+@keyframes giRibbon{from{transform:translate(-16px,10px) rotate(-2deg) scale(1)}to{transform:translate(26px,-22px) rotate(2deg) scale(1.06)}}
+@keyframes giOrbit{from{transform:translate(-12px,-10px) rotate(-8deg)}to{transform:translate(20px,18px) rotate(9deg)}}
+@keyframes giDashes{to{stroke-dashoffset:-348}}
+@keyframes giDrift{from{transform:translate(0,0)}to{transform:translate(18px,-26px)}}
+@media(max-width:860px){.gi-creative-bg svg{width:190%;height:100%;margin-left:-45%}.gi-creative-bg::after{opacity:.13}}
+@media(prefers-reduced-motion:reduce){.gi-creative-bg *{animation:none!important}}
+body[data-page="0"] .top{display:none!important}
+body[data-page="0"] main{padding-top:16px}
+.gi-side-extra{display:flex;flex-direction:column;gap:6px;margin-top:auto;border-top:1px solid #ffffff35;padding-top:14px}
+.gi-side-extra button{width:100%}
+.side{height:100dvh;max-height:100dvh;padding-bottom:20px;border-radius:0 24px 24px 0;overflow-y:auto;scrollbar-width:none}
+.side::-webkit-scrollbar{display:none}
+.gi-settings-backdrop,.gi-settings-sheet{display:none}
+@media(max-width:860px){
+ body::before{width:85vw;height:85vw;right:-35%;top:10%}
+ body::after{width:80vw;height:80vw;left:-35%;bottom:3%}
+ .gi-side-extra{display:none}
+ body[data-page="0"] main{padding-top:8px}
+ .gi-settings-backdrop:not(.hide){display:block;position:fixed;inset:0;background:#3A0F1A70;z-index:90;backdrop-filter:blur(3px)}
+ .gi-settings-sheet:not(.hide){display:flex;position:fixed;z-index:91;bottom:calc(70px + env(safe-area-inset-bottom,0px));left:12px;right:12px;flex-direction:column;gap:8px;padding:19px;background:#FFF9F7;border:1px solid var(--ln);border-radius:25px;box-shadow:0 20px 55px #390E1640}
+ .gi-settings-title{display:flex;align-items:center;justify-content:space-between;font-size:1.2rem;color:var(--t);padding:0 3px 8px}
+ .gi-settings-title button{border:0;background:var(--p1);color:var(--c);border-radius:50%;font-size:1.6rem;width:34px;height:34px;cursor:pointer}
+ .gi-settings-sheet>button{display:flex;align-items:center;gap:14px;width:100%;padding:14px;border:1px solid var(--ln);border-radius:15px;background:white;font-weight:700;color:var(--t);cursor:pointer;text-align:left}
+ .gi-settings-sheet>button .ico{color:var(--c)}
+ .gi-settings-sheet>button span:last-child{margin-left:auto;color:var(--m);font-size:1.3rem}
+ .gi-settings-brand{text-align:center;color:var(--m);font-size:.78rem;padding:8px 0 1px}
+ .gi-mobile-nav button:last-child{color:var(--c)}
+ .top{min-height:55px}
+}
+
+
+/* V6 — struttura delle sezioni e navigazione senza testata */
+.top{display:none!important}
+main{padding-top:24px}
+body[data-page="0"] main{padding-top:16px}
+/* I livelli sovrapposti delle vecchie card non servono nelle sezioni interne */
+.stack::before,.stack::after{content:none!important;display:none!important}
+.stack>.card{border:1px solid var(--ln);box-shadow:0 9px 27px rgba(92,18,34,.09);background:rgba(255,255,255,.94)}
+.stack{filter:none!important;transform:none!important}
+/* Il menu account è ora indipendente dalla testata nascosta */
+#amenu.gi-account-menu{position:fixed!important;z-index:120;top:auto;left:auto;right:auto;min-width:210px;max-width:calc(100vw - 24px);box-shadow:0 16px 44px rgba(58,15,26,.24)}
+.gi-side-extra #giDesktopAccount{cursor:pointer}
+@media(max-width:860px){
+ main{padding-top:14px;padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+ body[data-page="0"] main{padding-top:8px}
+ #amenu.gi-account-menu{left:12px!important;right:12px!important;bottom:calc(76px + env(safe-area-inset-bottom,0px))!important;top:auto!important;min-width:0}
+}
+
+/* GIUGGI · CROSSWORD WORKSPACE REDESIGN · visual-only overrides */
+.gi-eyebrow,.gi-eyebrow span{font-size:.71rem!important;font-weight:800;letter-spacing:.18em;vertical-align:baseline}
+.gi-eyebrow span{display:inline-block;margin:0 7px;color:var(--c)}
+/* Shared creative surface: less stacked paper, more studio workspace */
+#p1,#p2,#p3{position:relative;isolation:isolate}
+#p1::before,#p2::before,#p3::before{content:"";position:absolute;inset:-16px -22px auto auto;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#F4BBC555,transparent 70%);pointer-events:none;z-index:-1}
+body[data-page="1"] .head,body[data-page="2"] .head,body[data-page="3"] .head{background:linear-gradient(115deg,#FFF7F3E8,#FCE7E7D8);border:1px solid #EECBD0;border-radius:27px;padding:23px 27px;margin-bottom:24px;box-shadow:0 8px 30px #87182B0A}
+body[data-page="1"] .head h1,body[data-page="2"] .head h1,body[data-page="3"] .head h1{font-size:clamp(2rem,3.3vw,3.1rem);margin:8px 0;line-height:1.13}
+body[data-page="1"] .head p,body[data-page="2"] .head p,body[data-page="3"] .head p{font-size:.94rem;max-width:400px}
+body[data-page="1"] .head .pill,body[data-page="2"] .head .pill,body[data-page="3"] .head .pill{font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;background:#F8DDE1}
+body[data-page="1"] .stp,body[data-page="2"] .stp,body[data-page="3"] .stp{background:#FFFFFFB8;padding:12px 10px;border-radius:22px;border:1px solid #F1D7DB}
+body[data-page="1"] .stp li,body[data-page="2"] .stp li,body[data-page="3"] .stp li{width:106px;font-size:.78rem}
+body[data-page="1"] .stp b,body[data-page="2"] .stp b,body[data-page="3"] .stp b{width:39px;height:39px;font-size:1rem;border-width:1.5px}
+body[data-page="1"] .stp li+li::before,body[data-page="2"] .stp li+li::before,body[data-page="3"] .stp li+li::before{top:19px;background:#DDB0B9}
+#p1 .g1{grid-template-columns:minmax(315px,.88fr) minmax(0,1.12fr);gap:23px;align-items:stretch}
+#p1 .g1>.card,#p1 .g1>.stack>.card{height:100%}
+#p1 .g1>.card{background:#FFFDFB;border:1px solid #EED7D7;border-radius:25px;padding:24px;box-shadow:0 12px 30px #86182A0D}
+#p1 .g1>.stack,#p2 .g2>.stack,#p3 .g3>.stack{min-width:0}
+#p1 .g1>.stack::before,#p1 .g1>.stack::after,#p2 .g2>.stack::before,#p2 .g2>.stack::after,#p3 .g3>.stack::before,#p3 .g3>.stack::after{display:none!important}
+#p1 .g1>.stack>.card{background:linear-gradient(160deg,#A8132F,#8C0F27);border-color:#8C0F27;color:#fff;border-radius:25px;padding:24px;box-shadow:0 14px 30px #7E0E2633}
+#p1 .g1>.stack>.card .ch h2,#p1 .g1>.stack>.card .ch p{color:#fff}
+#p1 .g1>.stack>.card .badge{background:#FFFFFF28;color:white;border:1px solid #FFFFFF35}
+#p1 .g1>.stack>.card .chip{background:#FFFFFF2B;color:white}
+#p1 #pv1{background:#FFFAF8;border:0;border-radius:17px;min-height:280px;max-height:450px;box-shadow:inset 0 2px 10px #40101B12}
+#p1 .g1>.stack>.card .lw{color:#FFE1E7}
+#p1 .tools{background:#FFFFFF14;border-radius:16px;padding:10px 4px;gap:6px}
+#p1 .tools button{color:#fff;flex:1}
+#p1 .tools .ico{background:#FFFFFF24;color:#fff}
+#p1 .seg-box{background:#FFF2F1;border:1px solid #F1D7D6;border-radius:17px;padding:14px}
+#p1 .seg{background:#F4DCE0;padding:5px;border-radius:14px}
+#p1 .seg button{background:transparent;border-radius:11px;padding:11px 8px}
+#p1 .seg button.on{background:#A8132F;color:#fff;box-shadow:0 3px 10px #80162B22}
+#p1 #rows{max-height:375px}
+#p1 .row{grid-template-columns:26px minmax(0,1fr) 34px}
+#p1 input.w,#p1 textarea.df{border:1px solid #ECD5D7;border-radius:12px;background:#FFFCFB}
+#p1 .add{background:#FFF2F2;border:1.5px dashed #CF8191;border-radius:15px;min-height:52px}
+#p1 .bar{justify-content:flex-end;margin-top:23px;gap:12px}
+#p1 .bar .btn{min-width:205px}
+#p1 .bar .pri{min-width:245px}
+#p2 .g2{grid-template-columns:minmax(0,1.35fr) minmax(290px,.65fr);gap:22px}
+#p2 .g2>.stack>.card{background:#FFFDFB;border-radius:25px;border:1px solid #EBD4D5;box-shadow:0 12px 28px #86182A0E}
+#p2 .g2>.stack>.card .sheet{background:#FFF7F5;border:1px solid #EED9DA;border-radius:17px}
+#p2 .side2{gap:18px}
+#p2 .side2>.card{border-radius:23px;background:#FFFDFB;padding:19px}
+#p2 .side2>.ctl{background:#FBE9E9;border-color:#EDCBCD}
+#p2 .ctl>button:not(.btn),#p2 .ctl>.line{background:#FFFDFC;border:1px solid #ECD3D7;border-radius:13px;padding:12px}
+#p2 #ap2{border-radius:14px}
+#p2 #defs{background:#FFFDFB;border-radius:24px;margin-top:24px}
+#p2 .wl li{padding:11px 4px}
+#p3 .g3{grid-template-columns:minmax(300px,.85fr) minmax(0,1.15fr);gap:24px}
+#p3 .g3>.card{background:#FFFDFB;border-radius:25px;border:1px solid #EED5D7}
+#p3 .g3>.stack>.card{background:#F9E7E7;border-radius:25px;border:1px solid #EBC8CF;padding:18px;box-shadow:0 12px 28px #86182A0D}
+#p3 .g3>.stack .paper{background:#fff}
+#p3 .cfg .seg{background:#F5E1E3;padding:5px;border-radius:14px}
+#p3 .cfg .seg button{background:transparent}
+#p3 .cfg .seg button.on{background:#A8132F;color:#fff}
+#p3 .cfg .opts label{border-radius:14px;background:#FFFCFB}
+#p3 .cfg .btn{border-radius:14px}
+@media(max-width:1050px){#p1 .g1,#p2 .g2,#p3 .g3{grid-template-columns:1fr}#p1 .g1>.stack>.card{min-height:0}#p2 .side2{grid-template-columns:repeat(2,minmax(0,1fr));display:grid}}
+@media(max-width:860px){
+ body[data-page="1"] .head,body[data-page="2"] .head,body[data-page="3"] .head{padding:17px 15px;border-radius:21px;margin-bottom:18px}
+ body[data-page="1"] .head h1,body[data-page="2"] .head h1,body[data-page="3"] .head h1{font-size:1.9rem}
+ body[data-page="1"] .stp,body[data-page="2"] .stp,body[data-page="3"] .stp{padding:10px 4px;width:100%}
+ body[data-page="1"] .stp li,body[data-page="2"] .stp li,body[data-page="3"] .stp li{width:auto;flex:1;font-size:.7rem}
+ #p1 .g1,#p2 .g2,#p3 .g3{gap:16px}
+ #p1 .g1>.card,#p1 .g1>.stack>.card{padding:18px;border-radius:21px}
+ #p1 #pv1{min-height:215px}
+ #p1 .bar .btn{min-width:0;width:100%}
+ #p2 .side2{grid-template-columns:1fr}
+ #p2 .g2>.stack>.card,#p2 .side2>.card,#p3 .g3>.card,#p3 .g3>.stack>.card{border-radius:21px}
+}
+@media(prefers-reduced-motion:reduce){#p1 .add,#p1 .btn,#p2 .btn,#p3 .btn{transition:none}}
+
+
+/* GIUGGI — affinamenti mirati home e workspace; nessuna modifica JS */
+/* La seconda frase della home resta su una riga separata, con respiro misurato. */
+body[data-page="0"] .gi-hero p br{display:block;content:"";margin-top:5px}
+/* Step 2: anteprima bordeaux come nello step 1. */
+#p2 .g2>.stack>.card{
+ background:linear-gradient(160deg,#A8132F,#8C0F27);
+ border:1px solid #8C0F27;color:#fff;
+ box-shadow:0 14px 30px #7E0E2633;
+}
+#p2 .g2>.stack>.card .ch h2,
+#p2 .g2>.stack>.card .ch p{color:#fff}
+#p2 .g2>.stack>.card .chip{background:#FFFFFF2B;color:#fff}
+#p2 .g2>.stack>.card .badge{background:#FFFFFF28;color:#fff;border:1px solid #FFFFFF35}
+#p2 .g2>.stack>.card .sheet{
+ background:#FFFAF8;border:0;border-radius:17px;
+ box-shadow:inset 0 2px 10px #40101B12;
+}
+/* Step 3: due pannelli di uguale altezza; cruciverba centrato sul bordeaux. */
+#p3 .g3{align-items:stretch}
+#p3 .g3>.card,#p3 .g3>.stack{min-width:0;height:100%}
+#p3 .g3>.stack>.card{
+ height:100%;min-height:100%;
+ display:flex;flex-direction:column;justify-content:center;align-items:center;
+ background:linear-gradient(160deg,#A8132F,#8C0F27);
+ border:1px solid #8C0F27;
+ padding:24px;
+ box-shadow:0 14px 30px #7E0E2633;
+}
+#p3 .g3>.stack>.card.paper{
+ background:linear-gradient(160deg,#A8132F,#8C0F27);
+}
+#p3 .g3>.stack>.paper>.ptitle,
+#p3 .g3>.stack>.paper>.sheet,
+#p3 .g3>.stack>.paper>.dcols{width:100%;max-width:540px}
+#p3 .g3>.stack>.paper>.ptitle{
+ background:#fff;margin:0;padding:20px 20px 8px;
+ border-radius:14px 14px 0 0;
+}
+#p3 .g3>.stack>.paper>.sheet{
+ background:#fff;border:0;border-radius:0;
+ max-height:460px;overflow:auto;
+ padding:12px 20px;
+}
+#p3 .g3>.stack>.paper>.dcols{
+ background:#fff;border-top:1px solid #EED5D7;
+ margin:0;padding:14px 20px 20px;
+ border-radius:0 0 14px 14px;
+}
+@media(max-width:1050px){#p3 .g3>.stack>.card{min-height:340px}}
+@media(max-width:860px){
+ #p3 .g3>.stack>.card{padding:15px;min-height:280px}
+ #p3 .g3>.stack>.paper>.ptitle{padding:14px 12px 6px}
+ #p3 .g3>.stack>.paper>.sheet{padding:8px 12px}
+ #p3 .g3>.stack>.paper>.dcols{padding:10px 12px 14px}
+}
+
+
+/* Rifiniture: titoli editoriali, anteprima continua e foglio A0 adattivo */
+body[data-page="1"] .head h1,body[data-page="2"] .head h1,body[data-page="3"] .head h1{
+ font-family:var(--f);font-weight:800;letter-spacing:-.045em;
+}
+body[data-page="1"] .head h1 em,body[data-page="2"] .head h1 em,body[data-page="3"] .head h1 em{
+ font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;
+}
+#p3 .g3>.stack>.card.paper{border-radius:25px;overflow:hidden}
+#p3 .g3>.stack>.paper{align-items:stretch}
+#p3 .g3>.stack>.paper>.ptitle,
+#p3 .g3>.stack>.paper>.sheet,
+#p3 .g3>.stack>.paper>.dcols{max-width:540px;box-sizing:border-box}
+#p3 .g3>.stack>.paper>.ptitle{border-radius:16px 16px 0 0}
+#p3 .g3>.stack>.paper>.sheet{max-height:none;overflow:visible;min-width:0}
+#p3 .g3>.stack>.paper>.sheet svg{max-width:100%!important;height:auto}
+#p3 .g3>.stack>.paper>.dcols{border-radius:0 0 16px 16px;min-height:18px}
+#p3 .g3>.stack>.paper>.dcols:empty{display:none}
+#p3 .g3>.stack>.paper>.dcols:empty~*{border-radius:0 0 16px 16px}
+#p3 .g3>.stack>.paper:has(>.dcols:empty)>.sheet{border-radius:0 0 16px 16px;padding-bottom:20px}
+#edStage{overflow:visible;max-height:none;display:flex;justify-content:center;align-items:flex-start;min-width:0}
+#edPage{flex:none;max-width:100%;height:auto}
+@media(max-width:860px){#edStage{padding:8px}}
+
+/* Giuggi: preview step 1 without internal scrollbars or uneven corners */
+#p1 .g1>.stack>.card{min-width:0;overflow:hidden}
+#p1 #pv1{box-sizing:border-box;width:100%;max-width:100%;min-width:0;max-height:none;min-height:240px;overflow:hidden!important;border-radius:18px!important;display:flex;align-items:center;justify-content:center;padding:18px!important}
+#p1 #pv1 svg{display:block;flex:none;max-width:100%!important;height:auto!important}
+#p1 .g1>.stack>.card .tools{max-width:100%;box-sizing:border-box}
+/* Guide and information in the same editorial language as Home */
+#p4 .ph .tt h1,#p5 .ph .tt h1{font-family:'Playfair Display',Georgia,serif;font-style:italic;letter-spacing:-.035em}
+#p4 .ph,#p5 .ph{margin-bottom:26px}
+#p4 .gg{gap:18px;margin-bottom:28px}
+#p4 .gg .card,#p5 .ig .card{border-radius:24px}
+.gi-guide-divider{margin:28px 0 20px;max-width:760px}
+.gi-guide-divider>span,.gi-info-choice>span{font-size:.74rem;letter-spacing:.15em;font-weight:850;color:#B91C35}
+.gi-guide-divider h2{font-size:clamp(1.65rem,3.4vw,2.5rem);letter-spacing:-.04em;margin:9px 0;font-weight:850}
+.gi-guide-divider h2 em{font-family:'Playfair Display',Georgia,serif;font-weight:700;color:#B91C35}
+.gi-guide-divider p{color:var(--m);line-height:1.6;margin:0}
+.gi-crossword-divider{margin-top:36px}
+.gi-guide-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:36px}
+.gi-guide-step{padding:22px!important;position:relative;min-width:0}
+.gi-step-num{display:inline-flex;background:#FBE2E7;color:#A71B36;border-radius:11px;padding:7px 10px;font-weight:850;font-size:.78rem}
+.gi-guide-step h3{font-size:1.18rem;margin:14px 0 8px;letter-spacing:-.02em}
+.gi-guide-step p{color:var(--m);font-size:.93rem;line-height:1.6;margin:0}
+.gi-info-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gi-info-choice{background:#FFF3F2;border:1px solid #F0D5D9;border-radius:19px;padding:19px}
+.gi-info-choice:nth-child(2){background:#FBE8EB}
+.gi-info-choice h3{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.3rem;margin:9px 0}
+.gi-info-choice p{color:var(--m);line-height:1.55;margin:0}
+@media(max-width:900px){.gi-guide-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gi-guide-steps,.gi-info-choices{grid-template-columns:1fr}#p1 #pv1{min-height:210px;padding:12px!important}.gi-guide-step{padding:18px!important}}
 </style>
-</head>
+<style>
+/* Anteprime 1 e 2: foglio interamente visibile, senza scrollbar e senza spigoli incongruenti. */
+#p1 #pv1,#p2 #pv2{box-sizing:border-box;min-width:0;width:100%;max-height:none!important;overflow:hidden!important;border-radius:18px!important;display:flex;justify-content:center;align-items:center;flex-direction:column;min-height:250px;padding:18px!important}
+#p1 #pv1 svg,#p2 #pv2 svg{display:block;max-width:100%!important;height:auto!important;flex:0 1 auto}
+#p2 .g2>.stack,#p2 .g2>.stack>.card{min-width:0;overflow:hidden;border-radius:24px}
+#p2 .g2>.stack>.card{background:linear-gradient(155deg,#A8132F,#8C0F27);border:1px solid #8C0F27}
+#p2 .g2>.stack>.card .ch h2,#p2 .g2>.stack>.card .ch p{color:#fff}
+#p2 .g2>.stack>.card .sheet{background:#fff!important;box-shadow:none!important;border:0!important;border-radius:18px!important}
+/* Guide: stesso linguaggio illustrato per papiro e cruciverba. */
+#p4 .gi-guide-steps{gap:18px}
+#p4 .gi-guide-step{border-radius:23px;background:#FFFDFB;border:1px solid #F0D6DA;overflow:hidden;box-shadow:0 10px 22px #83152B0C;display:flex;flex-direction:column;align-items:flex-start}
+#p4 .gi-guide-step:nth-child(3n+2){background:#FFF3F2}
+#p4 .gi-guide-step:nth-child(3n){background:#FCECEF}
+#p4 .gi-guide-art{height:96px;width:100%;margin:12px 0 0;border-radius:16px;background:radial-gradient(circle at 52% 45%,#F5D1D9 0 34%,transparent 35%),linear-gradient(125deg,#FCE4E8,#FFF6F0);display:flex;align-items:center;justify-content:center;font-size:49px;color:#B91C35}
+#p4 .gi-guide-art svg{height:82px;width:150px;max-width:90%}
+#p4 .gi-guide-step h3{margin-top:15px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:1.32rem;color:#84162D}
+#p4 .gi-guide-step p{font-size:.94rem;line-height:1.6}
+#p4 .gi-guide-crossword-steps{margin-bottom:36px}
+@media(max-width:600px){#p2 #pv2{min-height:200px;padding:12px!important}#p4 .gi-guide-art{height:85px}}
+</style><style>
+
+/* PAPIRO — exact visual tokens and card hierarchy used in Crea cruciverba */
+#p6{--pap-red:#A8132F;--pap-red-dark:#8C0F27;--pap-border:#EED7D7;--pap-white:#FFFDFB;--pap-blush:#FFF2F1;--pap-muted:#F4DCE0;position:relative;isolation:isolate}
+#p6::before{content:"";position:absolute;inset:-16px -22px auto auto;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#F4BBC555,transparent 70%);pointer-events:none;z-index:-1}
+#p6 .gi-papiro-hero,#p6 .gi-papiro-editor-intro{background:linear-gradient(115deg,#FFF7F3E8,#FCE7E7D8);border:1px solid #EECBD0;border-radius:27px;padding:23px 27px;margin:0 0 24px;box-shadow:0 8px 30px #87182B0A;display:block;position:relative;overflow:hidden}
+#p6 .gi-papiro-kicker{display:inline-block;background:#F8DDE1;color:var(--c);font-weight:700;font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;padding:7px 16px;border-radius:999px}
+#p6 .gi-papiro-hero h1,#p6 .gi-papiro-editor-intro h2{font-family:inherit;font-size:clamp(2rem,3.3vw,3.1rem);font-weight:800;line-height:1.13;letter-spacing:-.03em;margin:8px 0;color:var(--t)}
+#p6 .gi-papiro-hero h1 em,#p6 .gi-papiro-editor-intro h2 em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;color:#B91C35}
+#p6 .gi-papiro-hero p,#p6 .gi-papiro-editor-intro p{font-size:.94rem;line-height:1.55;max-width:550px;color:var(--m);margin:0}
+#p6 #pgrid{grid-template-columns:minmax(315px,.88fr) minmax(0,1.12fr);gap:23px;align-items:stretch}
+#p6 #pgrid>.stack{min-width:0}
+#p6 #pgrid>.stack::before,#p6 #pgrid>.stack::after{display:none!important}
+#p6 #pcard,#p6 #pgrid>.stack>.card{border-radius:25px;border:1px solid var(--pap-border);padding:24px;box-shadow:0 12px 30px #86182A0D;min-width:0}
+#p6 #pcard{background:var(--pap-white)}
+#p6 #pcard .ch{background:transparent;border:0;padding:0;margin-bottom:20px;gap:12px}
+#p6 #pcard .ch h2,#p6 #pgrid>.stack>.card .ch h2,#p6 #ped .ch h2{font-family:inherit;font-style:normal;font-weight:800;font-size:1.25rem;letter-spacing:-.02em;margin:0}
+#p6 #pcard .ch p{color:var(--m);font-size:.9rem;margin-top:4px}
+#p6 #pcard .ch .chip{background:#F8DDE1;color:#A8132F;border-radius:12px}
+#p6 #pcard .cfg{padding:0}
+#p6 #pcard .up{background:#FFF2F2;border:1.5px dashed #CF8191;border-radius:15px;min-height:52px;transition:background .2s}
+#p6 #pcard .up:hover{background:#FFE9EC}
+#p6 #pcard .seg{background:#F4DCE0;padding:5px;border-radius:14px}
+#p6 #pcard .seg button{background:transparent;border-radius:11px;padding:11px 8px}
+#p6 #pcard .seg button.on{background:var(--pap-red);color:white;box-shadow:0 3px 10px #80162B22}
+#p6 #pcard input:not([type=file]):not([type=radio]):not([type=checkbox]),#p6 #pcard textarea{border:1px solid #ECD5D7;border-radius:12px;background:#FFFCFB}
+#p6 #pcard .pxp,#p6 #pcard .hint{color:var(--m)}
+#p6 #pgrid>.stack>.card{background:linear-gradient(160deg,#A8132F,#8C0F27);border-color:#8C0F27;color:white;box-shadow:0 14px 30px #7E0E2633}
+#p6 #pgrid>.stack>.card>.ch{background:transparent;border:0;padding:0;margin-bottom:18px}
+#p6 #pgrid>.stack>.card .ch h2,#p6 #pgrid>.stack>.card .ch p{color:#fff}
+#p6 #pgrid>.stack>.card .ch .badge{background:#FFFFFF28;color:white;border:1px solid #FFFFFF35}
+#p6 #pgrid>.stack>.card .ch .chip{background:#FFFFFF2B;color:#fff}
+#p6 #pgrid .pgbox{background:#FFFAF8;border:0;border-radius:17px;padding:16px;min-width:0;overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 2px 10px #40101B12}
+#p6 #pgrid .pgbox>.pg{max-width:100%;height:auto;flex:0 1 auto;box-shadow:0 8px 20px #40101B18}
+#p6 #ped .ped-grid{gap:23px}
+#p6 #ped .ped-side{background:var(--pap-white);border:1px solid var(--pap-border);border-radius:25px;padding:24px;box-shadow:0 12px 30px #86182A0D}
+#p6 #ped .ped-side>.ch{background:transparent;border:0;padding:0;margin-bottom:18px}
+#p6 #ped .ped-side .cfg{padding:0}
+#p6 #ped .ped-side .seg{background:#F4DCE0;padding:5px;border-radius:14px}
+#p6 #ped .ped-side .seg button.on{background:var(--pap-red);color:#fff}
+#p6 #ped .zbar{background:#FBE9E9;border:1px solid #EDCBCD;border-radius:16px 16px 0 0;padding:12px 16px}
+#p6 #ped .stage{background:linear-gradient(160deg,#A8132F,#8C0F27);border:1px solid #8C0F27;border-radius:0 0 22px 22px;overflow:hidden;min-width:0}
+#p6 #ped .pg.ed{box-shadow:0 12px 26px #3b081b30}
+#p6 .bar{justify-content:flex-end;margin-top:23px;gap:12px}
+@media(max-width:1050px){#p6 #pgrid{grid-template-columns:1fr}}
+@media(max-width:860px){#p6 .gi-papiro-hero,#p6 .gi-papiro-editor-intro{padding:17px 15px;border-radius:21px;margin-bottom:18px}#p6 .gi-papiro-hero h1,#p6 .gi-papiro-editor-intro h2{font-size:1.9rem}#p6 #pgrid{gap:16px}#p6 #pcard,#p6 #pgrid>.stack>.card,#p6 #ped .ped-side{padding:18px;border-radius:21px}#p6 #pgrid .pgbox{padding:12px}}
+
+</style>
+<style>
+/* Papiro: stessa intestazione e stepper del cruciverba, un unico riquadro in tutte le cinque fasi. */
+body[data-page="6"] .head{
+ display:grid!important;
+ grid-template-columns:minmax(0,1fr) auto;
+ align-items:center;
+ column-gap:24px;
+ background:linear-gradient(115deg,#FFF7F3E8,#FCE7E7D8);
+ border:1px solid #EECBD0;
+ border-radius:27px;
+ padding:23px 27px;
+ margin-bottom:24px;
+ box-shadow:0 8px 30px #87182B0A;
+}
+body[data-page="6"] .head h1{
+ grid-column:1;grid-row:2;
+ font-size:clamp(2rem,3.3vw,3.1rem);
+ margin:8px 0;line-height:1.13;
+}
+body[data-page="6"] .head h1 em{
+ font-family:'Playfair Display',Georgia,serif;
+ font-style:italic;font-weight:700;color:#B91C35;
+}
+body[data-page="6"] .head p{
+ grid-column:1;grid-row:3;
+ font-size:.94rem;max-width:400px;
+}
+body[data-page="6"] #stp2{
+ grid-column:2;grid-row:2;
+ background:#FFFFFFB8;
+ padding:12px 10px;
+ border-radius:22px;
+ border:1px solid #F1D7DB;
+ margin:0;
+ align-self:center;
+}
+body[data-page="6"] #stp2 li{width:90px;font-size:.75rem}
+body[data-page="6"] #stp2 b{width:39px;height:39px;font-size:1rem;border-width:1.5px}
+body[data-page="6"] #stp2 li+li::before{top:19px}
+@media(max-width:1250px){
+ body[data-page="6"] .head{grid-template-columns:1fr}
+ body[data-page="6"] .head h1,body[data-page="6"] .head p,body[data-page="6"] #stp2{grid-column:1;grid-row:auto}
+ body[data-page="6"] #stp2{margin-top:14px;width:100%;justify-content:space-between}
+ body[data-page="6"] #stp2 li{width:auto;flex:1}
+}
+@media(max-width:860px){
+ body[data-page="6"] .head{padding:17px 15px;border-radius:21px;margin-bottom:18px}
+ body[data-page="6"] .head h1{font-size:1.9rem}
+ body[data-page="6"] #stp2{padding:10px 4px}
+ body[data-page="6"] #stp2 li{font-size:.65rem;min-width:0}
+ body[data-page="6"] #stp2 b{width:32px;height:32px;font-size:.85rem}
+ body[data-page="6"] #stp2 li+li::before{top:16px}
+}
+</style></head>
 <body>
+<div aria-hidden="true" class="gi-creative-bg"><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg">
+<defs><lineargradient id="giInk" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#D55259" stop-opacity=".35"></stop><stop offset="1" stop-color="#F6B2A2" stop-opacity=".08"></stop></lineargradient><lineargradient id="giPink" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#EDB7B9" stop-opacity=".57"></stop><stop offset="1" stop-color="#FAD6C5" stop-opacity=".11"></stop></lineargradient></defs>
+<g class="gi-ribbon"><path d="M-180 172 C95 -65 263 68 343 185 S480 330 618 192" fill="none" opacity=".45" stroke="url(#giInk)" stroke-linecap="round" stroke-width="125"></path><path d="M-170 170 C100 -68 263 67 345 186 S480 330 618 192" fill="none" opacity=".7" stroke="#F8C3B6" stroke-width="3"></path></g>
+<g class="gi-ribbon two"><path d="M1020 -180 C1250 52 1180 224 1410 298 S1590 468 1640 610" fill="none" opacity=".65" stroke="url(#giPink)" stroke-linecap="round" stroke-width="160"></path><path d="M1050 -180 C1260 30 1200 225 1410 300 S1590 468 1640 610" fill="none" opacity=".34" stroke="#C65D67" stroke-width="2.5"></path></g>
+<g class="gi-ribbon three"><path d="M-150 765 C110 565 255 945 525 790 S880 745 1030 1010" fill="none" opacity=".19" stroke="#F1B4AA" stroke-linecap="round" stroke-width="115"></path></g>
+<g class="gi-orbit"><ellipse cx="1305" cy="700" fill="none" opacity=".25" rx="212" ry="135" stroke="#B93E54" stroke-width="2" transform="rotate(-29 1305 700)"></ellipse><ellipse cx="1305" cy="700" fill="none" opacity=".3" rx="185" ry="105" stroke="#D5797F" stroke-width="1.5" transform="rotate(-29 1305 700)"></ellipse></g>
+<g class="gi-orbit two"><circle cx="135" cy="540" fill="#F9D2C9" opacity=".31" r="113"></circle><circle cx="135" cy="540" fill="none" opacity=".24" r="86" stroke="#BD6170" stroke-width="2"></circle></g>
+<path class="gi-stroke" d="M-50 480 Q125 380 295 450 T590 440" fill="none" opacity=".27" stroke="#B94D5D" stroke-width="2"></path>
+<path class="gi-stroke" d="M1040 120 Q1190 50 1510 205" fill="none" opacity=".3" stroke="#B94D5D" stroke-width="2"></path>
+<g class="gi-dot" fill="#D87982" opacity=".48"><circle cx="320" cy="118" r="7"></circle><circle cx="355" cy="92" r="3"></circle><circle cx="290" cy="140" r="3"></circle></g>
+<g class="gi-dot two" fill="#CB5A65" opacity=".37"><circle cx="1210" cy="520" r="9"></circle><circle cx="1245" cy="542" r="4"></circle><circle cx="1178" cy="556" r="3"></circle></g>
+<path d="M1115 840 l22 -17 20 17 -20 18z" fill="#E9A7A3" opacity=".25"></path>
+<path d="M245 700 l14 -12 14 12 -14 12z" fill="#C54B5C" opacity=".18"></path>
+</svg></div>
 <aside class="side">
-<button class="logo-btn" data-go="0" aria-label="Torna alla home"><img class="logo" src="data:image/png;base64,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" alt=""></button>
+<button aria-label="Torna alla home" class="logo-btn" data-go="0"><img alt="" class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAjm0lEQVR42u3deZhcZZ0v8G91dzpLkz2EZomyyY4kQCDwsC8BBVkcURydKzoz4qCOqBdchuuMw4yIjle9IjBenMErDiLIIigYI5uIYQ2LhDUIhiWBJISQJkkn3XX/qIYhUNXpNemq+nyeJ0936lSdqvM7p/r9nve855xCsVgMG18x2SLJzoVk5yStScYkaUmySde/cr+PUzlgI1uWZEWStq6f5X5fnmRhMXm4kMxL8ryybXwFAWDDmZUUZiZvT7Jz8b8b+9f+TVAhoE4sTfJwkodfCwVrk4dvTP48M9EoCQA1YdMkhyc5JMk+SXZKMlJZAMpamVIPwV1Jbm5PbmlOFiqLAFAVDX4xOaKQHNzV6O+oJAD98kiSmwUCAUCDDyAQCAQCwIbXnkxqTk5K8sEkByQpqArARlFMcluS/2pPrmhOFiuJADCg2pLRLcmJXY3+EUmaVAVgSFmbZHaS/2pLrm5JXlESAaCve/ojmpNjuhr9Y5KMUBWAqrAqyS+7egZ+1Vz6PwJAd41+W1NzWo7oavRPSOlcfACq1/IkV3Uml85OfjMz6VQSAWAdxeTwQvKllE7bA6D2zE5yTpIblSJpqOeFn1Va/vcmuatQ2jA0/gC164gkv01yZ7E0rksPQL1ZkgybmHw4yRfi1D2AevVAMfl6IflZkg4BoIZ1Dez7RJLPJ9nKtg9AkieTfLM9ubieBgzWUwA4Nsn5SabY1gEoY0GS05JcVw8LW/NjANYm2yW5tuufxh+ASqbUU3tRywFgeJJ/bkoe6tr7B4CeODaluxWe2dWW1KRaPQRwWJIfpLT3DwB9NT/Jx1ODpw7WVA9Ae9Ka5LKUTvPQ+APQX9t1tSmXdrUxAsDQavjbmpJ8pjl5NMn7ba8ADLCTm0t3IvzUrBppO2vhEMCUJFcl2cv2CcAGcE9KFxJaoAdg4zkhyf0afwA2oL262p4TBIANrL10Z77zu/b8x9sWAdjAxne1QectSYZV4wJU3SGAtcl2Tck1SXa1/QEwBNyzNvlAU+mMAT0Ag6GYfLgpuU/jD8AQsldTcl+xdI8ZAWAgtSebJPlxIflxSr8DwFCySVcb9eOuw9RDXjUcAtg1pS5/5/UDUA0eSvKBrp8CQB+9K8kVSUbZngCoIq8Wk3cXkluG6gccsocAislJKd2QQeMPQLUZVUh+3dWWCQC9cHqhdEnfRtsQAFVqeFdbdroAsB6zkkKSb3f9K9h2AKhyr7drs4ZYuzaUxgAMT2kE5Um2FwBq0OVJ/irJagGgS2cytqE00v9g2wcANeyWzuT4huRlASCdWyUNN8TFfQCoDw8lOTTJixvzQ2zUMQBtyWiNPwB1ZtckN5bawDoMAO3JiJbkFxp/AOrQbi3J1RvzqoEbJQDMShqaS4MhDrENAFCnDmtOLpu1kdrijTUG4IIkn7DuASDfT/KpeugB+CeNPwC87pNdbWNN9wB8omvvHwB4g2LyqUKpN6DmAsCxKZ3r32A1A8BbdBaTEwulAfI1EwAOSXJ9quQeyQCwkaxKckySG2shAGydZG6ScdYrAKzXsiTTkjw1mG8yqN3xXac2/EzjDwA9Ni4b4PTAQZ35zOQrSaZblwDQK/t0taGDZjAPARyaZHYM+gOAvugsJjMLyW+rJgB0JJs1Jvcn2cz6A4A+W9ieTGtOFg70jAd873xW0tCYXKrxB4B+a21OLhmMGQ94AJiZnJlS9z8A0H+HJzl9oGc6oIcAOpLpjcnvkwyzvgBgwLQnOTDJnUMuALQn45pL5/tvbT0BwIB7qms8wLKBmNmAHQJoLt3IQOMPAINj6+YBvGnQgPQAFJO9C8mcJI3WDwAMmo4kuyV5ZEj0ABRKd/jT+APA4GpMct5AzKjfAaCYnJJkb+sEADaIw7va3v7tvPfnEEBbMroleTLJJOsDADaYxW3Jti3JKxulB6AlOVvjDwAb3KSuNnjD9wAY+AcAG1W/BgT2uQfAwD8A2Kj6NSCwTwHAwD8AGBL6PCCw14cA2tPW1JyWPyfZXN0BYKN7tj1tWzenZe2g9gAMS8uHNf4AMGRs2dU290qvAsCspFBIvqzWADB0FJIvzkoKvXpNLw8BnJDkKqUGgCHnxCRXD1YAmJNkXzUGgCHnjiQzevrk3hwCOETjDwBD1r5dbfWAB4Avqi0ADGk9bqt7eghgzyR3p5cDDACADarYkezbmNw1UD0AZ2r8AWDIKzQmnx+QHoBi8o5CMi9Jk7oCwJC3NqV7BDzarx6AQilJaPwBoDo0Jflsv3oAliTDJibPJtlUPQGgaixakkyZmKzpUw/AxORwjT8AVJ3Nutrw9CkAJDlZDQGgKnXbhnd3CKAlyaKunwBAdXmlLdmyJXmlVz0AxeQkjT8AVK3RLckxlSZWDAAF3f8AUO0qtuWVDgFsmtLo/2FqBwBVa01HMqWxdEi/Rz0AH9L4A0DVG9aYfLDchEoB4BQ1A4CaUPYwQLlDADsleVi9AKAmFJPskOSJ9fUAHK1WAFAzCkmOffOD5QLAIWoFADXlkG4DwKzS/w9UJwCoKQfMelObv84YgGIytZDMVScAqC3FZFohua9sD0BB9z8A1KQ3t/FvHgMgAABAbSofABz/B4CadkCSyW8JAEcm70wyQX0AoCZNTLLnWwKA4/8AUPOmvvZL0xseFABq3F0nnZqX5tTXSR7jZ+yZ6ZdfaOUDlMxYpwfA8f/6UG+Nf2mZ77XiASoFgEOSUUnGqgsA1LRJSeeY1wPAsGT7JI3qAgA1rbGYhm2TrjEAhdIdAKljm+y0fZonjEuxs6MuDxUA1ItCsnWS+14bBCgA1KmmsaOz41mfyZYnH5ck6Vi5Kr/d4SCFAahdO73eA5BSGqDOjJyyRWZcd3GGTRiX5Q8+kjG7y4EA9RIAGvQA1K/hkyemafQmefisb+Sxs79bevANN4cCQACgBq1Ztjx3vvdvs+BHVySFQunB134CUNMBoKk9aW12CmBdapv/tCIA1J+x7cm4hmZ7/wBQV5qSnRqKBgACQF0pJDs1FJJWpQCAugoArQ3FZJxSAED9KCbjGgoCAADUWw/AiIYkI5QCAOqKAAAAdWhcUxwCIMnS2+/OrCn7KARAnQSABgEAAAQAAKD2GQMAAAIAAFAPHAIAgHoNAMPVAQDqyvAGNQCA+iMAAIAAAAAIAACAAAAACAAAgAAAAAgAAIAAAAAIAACAAAAACAAAgAAAAAgAAIAAAAAIAACAAAAACAAAgAAAAAIAACAAAAACAAAgAAAAAgAAIAAAAAIAACAAAAACAAAgAAAAAgAAIAAAAAIAACAAAAACAAAgAAAAAgAACAAAgABADRo/Y1rdLfOEA6Zb8QBlFIrFYlEZAEAPAAAgAAAAAgAAIAAAAAIAAFAFmmp54e466dS8NGduXa3Q8TP2zPTLL1QP9VAP9VCPQayHHoAhrt421tIy36se6qEe6qEeg1wPAQAAEAAAgOrQVK8LPnrXHTJ26q4ZNnZM2uY/lcW3zEnnqtW2CGC9RmzZmgn77ZXhrZtm1bMLs+TWO9K+5CWFQQAY0hoasvt3/imbn3j0Og+vXvhi5v7NGVl+/zxbBVDR9v/z1GzzyVNSaGp8/bGOV1fmoTP+JQt/8RsFonqaw3pb4G0/dUo2P/HorF74Qh4/5/t54FNnZcmtd2R466Z553lnp9A8zFYBlPW2j74/237mr9PZ3p6HzvzX3P2B0zL/2xelcdTI7P6dr2bUNm9TJPQADFWbHXNYkuSRr3wri66/KUmy8NrZOfiOazNq6ykZP31qlv7+LlsG8BaTjz4kSfLY176XZy+9Jkmy9Pa7M2H/vTJ+32mZeOA+efVPf1YoBICh6OH/9W9paGrKy/c99N8PdnZm9YtLMrx10wwbs4mtAijr7g+cVvbxhmGlP6WFpiZFQgAYqpbded9bHhv59i0zepd3ZO0rbVnyh3tsFcB6jdtnahqamtJ63JEZu+fuaV/yUhb9crbCIABUi8ZRIzP1wq+n0NiYh8/6RtYuW26rANZr2g+/mWHjxiZJXpz9u8z70tezetFihaFq1PV1AJpGt2T6zy7I6N12zNM/+Emev/J6WwTQI09dcEkWXHx52uY/nU2PODDTf3ZBhrdOVhj0AAz5BR83JtMv/X5G77ZjFvzoijx69ndtDUCP/en8H72hN+DfsunMg7LLOV/I3I9+XnHQAzCk9/wvOz+jd9sxz191Qx4+6xu2BKBbhWFNmbD/3pmw/95pHDlinWkvzr4tSTJ22m4KhR6AoWrYuLHZ+7LvZ/QuO2ThtbPz4On/NCDzbRw5ImOn7lo6k2D8uDSNaUn74pfSvnhpXn1qQVY8Mt/WBlWsuGZt9rjwnAwbPzbzvvT1PHPJlaW9qBHD03rckUmSFQ8/oVAIAEPVtB9+M6N32SFJMmrrrTL9sgvWmf7Cr2/O0xdd2uP5bX3qh7LpkQdl/L7Tun1ex8pVeWnO3Cy45Od5cdatNV/n1hOOyju/d3bZaXOOPaVmrrg4fLNJOfjuX5Wd9tjXvpenLvhxr+Y3Yf+9s/dl55ed9sBpX87Ca6trlPku5345W/3lCWW/D7/d4aCqW99//s/Lst3nPp5dzvlitvrg8el4dVVGTtk8I7ZsTcfKVXns69/3femnqRd9M5OPOrjb59z9gdOy9Pa7teACQO+MfNuWr/8+Zved3jJ9xWM921OffPQh2fGsz2Tk27fscQ/BpEP3y6RD98sr8x7LvC+dm5fvfdAWCFVk/rcvSvvSZdnus3+bMe/cuRRmVrTl2UuvyfzvXJRVzy1SpH5o3KQlmx5+wHqft/kJRwkAAkDv3TL9mH7PY7dvfSVbvP/YPr9+9C47ZN9rfpg/nf+jPH7O922FUEUW/OiKLPjxlRk5ZfMMGzc2yx98JOnsVJgBsNm7D13nHguVn3dY5v3DuSmuWato/eB2wL3QPGlCZlx3cb8a/zfa5rSP5J3nf01hodp0dmbl08+WuuY1/gOm9dgje7bnOnZ0j3oKEAAGRqGQqT84N2P22GVgN/j3HJGdvvo59QXq2rBxYzPp4H17/rfzuJmK1k8uXN3TvfVPfiTjpu+x3uetePTJrHh0flY+81yax4/L8M0mZfy+09LYMqria972sZPz/NWz8vLcPyo0UJc2e/ehScNb90lXPv1s2bFWk488MI0to9LR9qriCQCDZ9S2b8s7vnBat8955idX5akLL8mrTy0om2y3PvVD2eZTp1R8/U5f/VzuOO5jig3Updb3lO/+f/qHP807vnhaGkeNXOfxhhHDM/mog13BtR8cAuiB7U7/m4rTOletzl3vOzXzvnhO2cY/SdYsezmPn3t+7v/4F1Ls6Cj7nLHTdsuE/fZSbKDuNE+emAkHTC87bcnv78qyu+4vO23zE45SPAFgEPf+t3lbNj/x6IrT7//kP+SlO+b2aF6Lrr8pj597fsXpW7zvGAUH6s5m7z6s4s5T22NPZunt5e/SOunQ/TNs/FgFFAAGxxbvfVfFaQuvnd3ri/r8+T9/ljUvvVx2WqUEDFDLNq8woG/pH+5Nkiy+5Q8VX1vp0AHrZwzAekw4cJ+K0+Z/56Jez69z1erc+b5TM3zSBMUF6l7z5IkVB1i/1BUAXnnosaxZuizDJox7a3g4fmYW/L8rFFIAGFiNm7Rk3F67l5328r0Ppu2xJ/s037bHnuzzawFqau//hMqHWJf+4b+v9vfi7NvKXoNl3D5TM2LL1qx6dqFi9pJDAN0Ys9sOFae9dOf9CgTQ3wBQoQt/zdJl69xEbfGtcyrPwzUBBICBNmz8uIrTlj/4sAIB9MOILVszZmr5i6stvmVOt/9/o9YTBAABYIA1j6s8urT9xaUKBNCfvf9uTuNbfPO6A//WLlueZXfeV/a5o3fZIS3bb62gvWQMQHfFGbtJxWkdK1et9/WHPvibDBvXu1NU5n3ha3nmv65WfKDmtR5fYc+9szMvlDnDatGvb8m4faaWDxPvfVee+MYFiqoHYIAUi91UTukA+mrU1lMyeud3lJ225Pd3p2NF21sef+GGm/rUm4AA0GvtFc7XT5Km0S0KBNBHm3dzjZUXZ99W9vGVf34ur/zx0bLTRk7ZImOn7aawAsDAWNNNAGgucz4qAD2zRTdXWF30qxsrT7u+m16AE/UC9IYxAN1YvWhxxWmjd90xz191w4C/Z0/GFgBUs9G77JCRW29V/m/girZM+dCJFV87YsvNKk5rfc+ReeQr31JgAaD/lj/wcDpWrkrjyBFvmTZh32nrff1Nu1e+ROXMBXeWDx0vLFH4KlLsZpxIQ1Pvv14Nw5u7eS/1pja0Hlf5b2PjJi3Z9vS/7tN8mydNyMQD98mS392pyD35e6ME3Vt29wNlHx8zdZdssuO2fZpnd69rXywAVJM1y5ZXnDZ888m9nt+ILSrv3axZukzBqQndHf/v97y7ubIgAkCvLL397orTtv30x/o0z02PPKjs452r27PiUZcIrqoegPY1WVshBEzYf+9ez29iNzeEWr3oRQWn6o2ZuktG9CEc99Rmxx6ewjCd2wLAAHjuil9VnNZ6/MxsOvOgXs/z7R/7QNnHl9ym26oarZj/dNnHW7Z7e8b34FDR6z0GrZMz+ehDy4fDVavz6oLnFJvq3/sf5Mv2No4amclHHqTQPSAmrcfqhS9k0XWzs9mxR5Sd/s7z/iV3n/zJvHzvgz2a327/+ytp3nRi2WlvvvIV1WHxjb+veNOonf/ljMw59pR0rm7vfiaFQnb/9j+m0NRY/j1uuj3F9jWKTdVrfc8RFac9/YOfpOPVng2E3mTn7TP5qIPLv8dxR3Z7JgECQI89fdGlFQNA48gRmX7Z+Xn0X/9PFlx8ecV5jNh8cnY6+4yKG2z74qV59qe/UOwqtPC62dn+jE+U/yO10/bZ+7IL8uCn/1dWVtiDb950YnY554uZ0E33//O/+I1CU/XG7TM1w1vLd/+venZhHj37uz2e14itNq/493TTIw5MY8uodLS9qugCQP8su+fBPHXhJdn6Ex8uO71hxPDsfPYZ2eYTf5UXf/O7dQaGNW4yKmN23THj99uz2/d44psXpnPVasWuQq8++ec8e+k12fKDx5f/o7fX7jnw91dlye/uzPIHHs6Kx/+UjpWrMma3HTN61x0y6eD9Ku75J8nLc/+YRdfNrqmaNQwblu0/f2qvX7fquUV55tKrbXRVqtKd/5Jk4bW928ZXPfN8lj/wcMa8c+e3bl/Dm7PZMYfluZ9dp+gCQP89ds55Gb/PHhm75+6VE+mWrZlyykm9nveSW+bkmUuvUeQq9sS3/j2T33VI5Xs/FAqZeNC+mXjQvr2ab3FtR+Z9+dyaq1ehqbFPp3otu/sBAaBqV3ohmx17eMXJ3V3mt5JFv7qxbABISmMNBID1BHEl6KHOztzzkc9m+X3zBnS2bY//Kfed+kUneVe51YsW554P/f2A9+Lc/3dfqnjpU6gmE/bfO82TJpSd1v7Ckiy794+9nufz18yqOG3igfv0+mZsAgAVrV22PHeedGqW3HrHgMxvya135M73ftxxqhqx/IGHc89f/X1WPbuw/9va8hW5/+++nBduuFlhqQmtx1fu/n9h1i192gla9czzeeWhxyq0bg0uDSwADHBHwKrVuedDn86Dn/nHtD3xVJ/m0f7CkjzylX/LPR/6dNYse1lRa8hLc+bmtkNOylMX/LhPwa64Zm2e+clVue2gv6i54/7Ur0JjY1rfXbn7f1E/gm53o/1bjxcAumMMQB89f+X1ef7K6zPx4BmZeOC+mXjA9IzedYdu9+iW/O6OLLx2dhb98rcKWOMh8bGvfS/zv/vDbPXB4zP56EMyfvoe3d5Cevl987LohpvyzKXXuOIfNWfiwTPSNHZ02WkdK9qy9La7+jzv7s7CGbfX7hmxxWZZ9dwiK6FcMCsWa/fg86wp+2zQ92sYMTyb7LhdRm0zJSO32jwdbSvTvmRpVi54Pi/P/eMG+xyV7jOwoesxVAyFejSNbsnYqbtmeOvkNE8cl0JjY9qXLsvqhS/k5fvmdXvnSduHeqjH0KuHHgDesue3/P55WX7/PMVgHWtfaXODEmBIMQYAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQADosfEzptXdCp1wwHT1UA/1UA/1GOR61IKavh0wAFCHPQAAgAAAAAgAACAAAAACAABQy5qUoH7cddKpeWnO3Lpa5vEz9sz0yy+08vF98X1BD0D9qrc/ZqVlvteKx/fF9wUBAAAQAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAYYsbPmFZ3yzzhgOlWPL4vvi+UUSgWi0VlAAA9AACAAAAACAAAgAAAAAgAAEAVaFKC+nHXSafmpTlz62qZx8/YM9Mvv9DKx/fF9wU9APWr3v6YlZb5Xise3xffFwQAAEAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAGCIGT9jWt0t84QDplvx+L74vlBGoVgsFpUBAPQAAAACAAAgAAAAAgAAIAAAAFWgSQnqx10nnZqX5sytq2UeP2PPTL/8Qisf3xffF/QA1K96+2NWWuZ7rXh8X3xfEAAAAAEAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAAAAAQAAEAAAAAEAABAAAAABAAAQAABAAAAA6i8ArFYGAKgrqxuSLFMHAKgryxqSrFIHAKgrqwQAAKjTALBMHQCgriwTAACgTgOAQwAAIAAAADXOGAAAqMsAUBQAAKCuFJNlDQUBAADqSiFZ1lBMFioFANRVD8DChkLylFIAQF31ADzV0J48ohQAUD/ak0camkuHAF5WDgCoCy83Jwsbuv6jFwAA6sMjSSIAAEAdB4Cn1AMA9AAAALUeAIoCAADUhWJXr39DkhTS+WSSDmUBgJrWsSZ54vUAkDQsT/KMugBATXumOVnxhgCQJLlPXWrb+BnT6m6ZJxww3YrH98X3hTJtfaFYLL72++lJvq02AFCzvpTk6+v0ABSTm9UFAGranNd+eT0A/CZ5IMkStQGAmrSsvVwAmJl0JrlNfQCgJv26OVn1lgDQ5Wb1AYDaU0xueOP/G940UQAAgBpUeFMbv04AMA4AAGrS03nTfX/WCQDGAQBATbr5zQ809ORJAED1KvYwAFxXei4AUAvtf2dya08CwBMp80QAoCrd2pg82ZMAkCQ/VS8AqIHd/+Tico+/8V4Ar+tINmtMFiQZpnQAULXWtCcTXrsD4Hp7ABqTRUl+pW4AUNV+Va7xrxgAujgMAADV7eJKE8oeAkiStmR0S/JsktHqBwBVZ8WSZMLEZE2vegBakleSXKl+AFCVfl6p8e82AHRxGAAAqtPF3U3sNgAsSX6b0oBAAKB6vDAruaXPAaCr60AvAABUl0tnrueqvhUHAb6mI8UdGlN4KEmTegLAkLe2mOxSSB7vcw9AkjSm8FiSn6snAFSFn6yv8e9RD0CSFJO9C8mdSQrqCgBDVrGY7NiTANDQk7kVkruTzFJXABjSftGTxr/HAaDL19UVAIauzl601b0JADdnPacUAAAbzS0NyZzBCAB6AQBg6OpVG92rADAr+XVK4wEAgKHj3q42usd6dBbAm5yc5FK1BoAh48QkVw9aD0CStKftiiSPqTUADAmPz0qu6e2Leh0AmtOyNsk/qjcADAlnru+yv+X05RDAa2YnOVzdAWCj+XWSo/vywv4EgJ2S/DFJo/oDwAa3OskeSR7ty4sb+vHGjyQ5T/0BYMMrJt/pa+Pf3x6AtCWjW5Ink0yyKgBgg1nQluzakrzS1xn0pwcgLckrxeQM6wEANqgz+9P497sH4A0MCASADeOmJIf1dyYDFQAMCASAwdeRZNf049j/axoG6AMZEAgAg++8gWj8B7IHwIBAABhci9uSbft77H+gewDS9YGOSdJuHQHAgFrTkbx7oBr/AQ0AXe5M8gXrCQAG1JmNyV0DOcMBOwTwJs4KAICBcU2SEwZ6poMSANqT1uZkbpJW6w0A+mxRe7JTc7JsoGfcMBiftjlZWEw+nKTTugOAPulM8sHBaPwHLQAkSSH5bZKzrT8A6JOzU7roz6BoGMxPPiv555SCAADQczd1taGDZrAGAb7OeAAA6JVFHckejcmiwXyThsFeiuZkYZLjk6yyTgGgW6uSHDfYjf8GCQBd7iwmH0iy1roFgLLWdrWVd26IN9tQASCF5BfF5KPWLwC8VTH5aCH5xYZ6v4YNuXCF5JIkX7WaAWAdX+pqIzdcmzzYgwArOC/JJ61vAMh3k5y+od+0YWMs6azk77MBuzkAYIi6ZFbyuY3xxhurByDtyYjm5JdJDrP+AahDN7an7ajmtGyUAfIbLQAkSVsyuiW5PclutgMA6sgf25L9B/L2vlUVAJKkmGxRSG5Nsp3tAYA6ML+YHFRIntuYH6JhY1ehkDzXnuydQbzeMQAMEbd0Jntt7MZ/SASAJOm609G7klxn2wCgRl2e5KiG5OWh8GEahlBhVren7cQk/9c2AkCN+Y9Zpav8rR4qH2ijjwGo4Ky4lTAAteEfM8h39qulAJAkf5vk35MUbDsAVKGOJB9P8h9D8cMN5QCQJCcnuTjJcNsRAFVkdZITk1w/VD/gUA8ASXJokiuTjLM9AVAFXi4mxxeSW4byh2yogkLetLZ0muA9tikAhri5HcmeQ73xr5YAkKZk/pJkvyTfSlK0fQEwxHQkOXtJsm9j8mQ1fOBqOASwjmIys5BclGSK7Q2AIeDZJO9P6dL2VaOh2qpcSGa9muyR5GrbHAAb2U/bS/ezub3aPnjV9QC8yf9I8v0km9gGAdiAVqR0uvpPq3UBqj0AZG2yXVNyWZK9bI8AbABzO5L3Vcux/koaqn0tNCXz29M2I8npSZbbLgEYJMuTfK49bftUe+NfEz0Ab9SetDYn5yT5SFxBEICBUUzy4yRnJHmhVhaqpgLAG+yf5HtJ9rTdAtAP9yc5NckdtbZgDTW6wm6flUyPwwIA9M3SJH83q7QjeUctLmCt9gC8zmEBAHrhte7+z3aFgJpV8wHgDRwWAKA7NdvdX05DHa3Y25PsUyxdrel+2zkAXR5IcnItd/fXew/Am70nyVlJ9rHtA9Slu5J8LXV6Zdl6DgCvObIrCBzkuwBQF37X1fDfUM9FEAC6dCYHNCRf6QoEANSe6zqTcxuS25RCAHiLYrJ3ITkzyV+kvsZIANTo/l2u7Ez+uSF5UDkEgPVqT0YMS04sJB9OMjNJk6oAVIW1SX6T5Cftyc+bk1VKIgD0NQxMai6dPfDhJPupCMCQNKer0f9pc7JYOQSAAVbcJin8ZVcY2Ek9ADaqR4vJTwopXpIU/qQcAsCGsn2Sg1M6g+DgJG9XEoBB9XSSW5PcUkxuLSSPK4kAMAR0bpU0HP6GQLCdmgD0bw//tQY/6bwlaXhGSQSAoR0FkrGFZGohmZbSv12S7JBkjOoAlLU8yWMpjdaf25nMXZnc35K8ojQCQNXrSHFiYwrbJdm+mGxXKPUSbN/VW9CqQkCNW5hkfpL5xeSJQtfvHSk+0ZjCEuURAOrVqGKyQyFpLSbjk0wodP1M5Z8jlA3YSFaldMe8l978s9j1e6HrZzFZWCjt3b+qbEPD/weLiwFYKzvjGAAAAABJRU5ErkJggg=="/></button>
 <button data-go="0" data-nav="home"><i class="ico" data-i="home"></i><span>Home</span></button>
 <button data-go="6" data-nav="pap"><i class="ico" data-i="doc"></i><span>Crea papiro</span></button>
 <button data-go="1" data-nav="cruc"><i class="ico" data-i="grid"></i><span>Crea cruciverba</span></button>
 <button data-go="7" data-nav="bozze"><i class="ico" data-i="folder"></i><span>Le mie bozze</span></button>
+<div aria-label="Assistenza e account" class="gi-side-extra">
+<button data-guide="" type="button"><i class="ico" data-i="help"></i><span>Guida</span></button>
+<button data-info="" type="button"><i class="ico" data-i="info"></i><span>Info</span></button>
+<button id="giDesktopAccount" type="button"><i class="ico" data-i="user"></i><span>Account</span></button>
+</div>
 </aside>
+<nav aria-label="Navigazione principale" class="gi-mobile-nav"><button aria-label="Home" data-go="0" type="button"><i class="ico" data-i="home"></i><span>Home</span></button><button aria-label="Bozze" data-go="7" type="button"><i class="ico" data-i="folder"></i><span>Bozze</span></button><button aria-label="Impostazioni" id="giMobileSettings" type="button"><i class="ico" data-i="user"></i><span>Impostazioni</span></button></nav>
+<div class="gi-settings-backdrop hide" id="giSettingsBackdrop"></div>
+<section aria-label="Impostazioni" aria-modal="true" class="gi-settings-sheet hide" id="giSettingsSheet" role="dialog">
+<div class="gi-settings-title"><strong>Impostazioni</strong><button aria-label="Chiudi" id="giSettingsClose" type="button">×</button></div>
+<button data-guide="" type="button"><i class="ico" data-i="help"></i>Guida <span>›</span></button>
+<button data-info="" type="button"><i class="ico" data-i="info"></i>Info <span>›</span></button>
+<button id="giSettingsAccount" type="button"><i class="ico" data-i="user"></i>Account <span>›</span></button>
+<div class="gi-settings-brand">Cruciverba <b>by Giuggi</b> · Fatto con ♥</div>
+</section>
 <div class="wrap">
-<header class="top"><div class="name" data-go="0" role="button" tabindex="0" title="Torna alla home">Cruciverba by Giuggi</div><button data-guide><i class="ico" data-i="help"></i><span>Guida</span></button><button data-info><i class="ico" data-i="info"></i><span>Info</span></button><button id="acct"><i class="ico" data-i="user"></i><span id="acctT">Accedi</span></button><div class="amenu hide" id="amenu"><div class="amail" id="amail"></div><button type="button" data-go="7">Le mie bozze</button><button type="button" id="aout">Esci</button></div></header>
+<header class="top"><div class="name" data-go="0" role="button" tabindex="0" title="Torna alla home">Cruciverba by Giuggi</div><button data-guide=""><i class="ico" data-i="help"></i><span>Guida</span></button><button data-info=""><i class="ico" data-i="info"></i><span>Info</span></button><button id="acct"><i class="ico" data-i="user"></i><span id="acctT">Accedi</span></button><div class="amenu hide" id="amenu"><div class="amail" id="amail"></div><button data-go="7" type="button">Le mie bozze</button><button id="aout" type="button">Esci</button></div></header>
 <main>
-<div class="papbar hide" id="papbar"><span>Stai creando il cruciverba per il papiro. Quando approvi lo schema torni al papiro.</span><button type="button" class="lnk" id="papbarX">Annulla e torna al papiro</button></div>
-<div class="sbar hide" id="sbar"><input id="sbName" type="text" maxlength="80" placeholder="Senza titolo" aria-label="Nome della bozza" autocomplete="off"><span class="sbst" id="sbSt"></span><button type="button" class="btn sm" id="sbSave"><i class="ico" data-i="save"></i><span>Salva</span></button><button type="button" class="lnk" id="sbNew">Nuovo</button></div>
-<div class="head"><span class="pill">• Strumento gratuito &nbsp; • nessuna registrazione</span><h1 id="h1"></h1>
-<ol class="stp" id="stp"><li data-go="1"><b></b><span>Inserisci<br>le parole</span></li><li data-go="2"><b></b><span>Genera<br>e controlla</span></li><li data-go="3"><b></b><span>Scarica<br>e stampa</span></li></ol>
-<ol class="stp five hide" id="stp2"><li data-ps="1"><b></b><span>Dati<br>del papiro</span></li><li data-ps="2"><b></b><span>Inserisci<br>caricatura</span></li><li data-ps="3"><b></b><span>Crea / inserisci<br>cruciverba</span></li><li data-ps="4"><b></b><span>Inserisci<br>foto</span></li><li data-ps="5"><b></b><span>Monta<br>il papiro</span></li></ol>
+<div class="papbar hide" id="papbar"><span>Stai creando il cruciverba per il papiro. Quando approvi lo schema torni al papiro.</span><button class="lnk" id="papbarX" type="button">Annulla e torna al papiro</button></div>
+<div class="sbar hide" id="sbar"><input aria-label="Nome della bozza" autocomplete="off" id="sbName" maxlength="80" placeholder="Senza titolo" type="text"/><span class="sbst" id="sbSt"></span><button class="btn sm" id="sbSave" type="button"><i class="ico" data-i="save"></i><span>Salva</span></button><button class="lnk" id="sbNew" type="button">Nuovo</button></div>
+<div class="head"><h1 id="h1"></h1>
+<ol class="stp" id="stp"><li data-go="1"><b></b><span>Inserisci<br/>le parole</span></li><li data-go="2"><b></b><span>Genera<br/>e controlla</span></li><li data-go="3"><b></b><span>Scarica<br/>e stampa</span></li></ol>
+<ol class="stp five hide" id="stp2"><li data-ps="1"><b></b><span>Dati<br/>del papiro</span></li><li data-ps="2"><b></b><span>Inserisci<br/>caricatura</span></li><li data-ps="3"><b></b><span>Crea / inserisci<br/>cruciverba</span></li><li data-ps="4"><b></b><span>Inserisci<br/>foto</span></li><li data-ps="5"><b></b><span>Monta<br/>il papiro</span></li></ol>
 <p id="sub"></p></div>
-
-<section id="p0" class="hide">
-<div class="ph"><div class="tt"><h1>Cosa vuoi creare?</h1><svg class="sq" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 8 C60 2 130 4 236 5" stroke="#EDA9B6" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M26 12 C90 8 150 10 214 11" stroke="#F6CBD3" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><p class="pd">Scegli se creare un cruciverba da stampare oppure un papiro di laurea completo.</p></div>
-<div class="hm">
-<div class="stack"><div class="card hc" data-go="6" role="button" tabindex="0" aria-label="Crea papiro"><div class="ch"><span class="chip"><i class="ico" data-i="doc"></i></span><div><h2>Crea papiro</h2></div><span class="badge">Nuovo</span></div><p>Prepara il papiro di laurea: intestazione con loghi e dati, caricatura, cruciverba con definizioni e foto, impaginato in formato A0.</p><svg class="hill" viewBox="0 0 200 250" aria-hidden="true"><rect x="22" y="16" width="156" height="220" rx="8" fill="#FBDDE3" transform="rotate(4 100 126)"/><rect x="20" y="10" width="156" height="220" rx="8" fill="#fff" stroke="#F2C9D2" stroke-width="2"/><circle cx="40" cy="30" r="12" fill="#FCE6EB" stroke="#B91C35" stroke-width="2"/><circle cx="156" cy="30" r="12" fill="#FCE6EB" stroke="#B91C35" stroke-width="2"/><rect x="62" y="22" width="72" height="7" rx="3.500" fill="#B91C35"/><rect x="74" y="34" width="48" height="4" rx="2" fill="#EFC3CC"/><rect x="68" y="44" width="60" height="6" rx="3" fill="#7A0C22" opacity=".8"/><rect x="66" y="58" width="68" height="66" rx="8" fill="#FDEBEF" stroke="#F2C9D2" stroke-width="1.500"/><circle cx="100" cy="84" r="14" fill="#F6CBD3"/><path d="M82 118 C86 98 114 98 118 118Z" fill="#F6CBD3"/><rect x="30" y="62" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="71" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="80" width="24" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="89" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="98" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="107" width="24" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="62" width="28" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="71" width="28" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="80" width="22" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="89" width="28" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="98" width="28" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="107" width="22" height="4" rx="2" fill="#EFC3CC"/><g opacity="1"><rect x="88" y="140" width="12" height="12" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.2"/><rect x="64" y="152" width="12" height="12" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.2"/><rect x="76" y="152" width="12" height="12" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.2"/><rect x="88" y="152" width="12" height="12" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.2"/><rect x="100" y="152" width="12" height="12" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.2"/><rect x="88" y="164" width="12" height="12" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.2"/></g><rect x="30" y="142" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="151" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="160" width="24" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="169" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="178" width="30" height="4" rx="2" fill="#EFC3CC"/><rect x="30" y="187" width="24" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="142" width="28" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="151" width="28" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="160" width="22" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="169" width="28" height="4" rx="2" fill="#EFC3CC"/><rect x="142" y="178" width="28" height="4" rx="2" fill="#EFC3CC"/></svg><button class="btn pri" data-go="6"><span>Inizia il papiro</span><i class="ico" data-i="next"></i></button></div></div>
-<div class="stack"><div class="card hc" data-go="1" role="button" tabindex="0" aria-label="Crea cruciverba"><div class="ch"><span class="chip"><i class="ico" data-i="grid"></i></span><div><h2>Crea cruciverba</h2></div></div><p>Inserisci le parole, con o senza definizioni, genera lo schema e scarica il cruciverba in PDF o PNG, con o senza soluzioni.</p><svg class="hill" viewBox="0 0 200 250" aria-hidden="true"><circle cx="100" cy="120" r="82" fill="#FDEBEF"/><g opacity="1"><rect x="94" y="60" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="22" y="84" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="46" y="84" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="70" y="84" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="94" y="84" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="118" y="84" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="142" y="84" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="94" y="108" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="94" y="132" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="46" y="132" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="70" y="132" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="118" y="132" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="142" y="132" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/><rect x="94" y="156" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="2"/></g><path d="M154 40 L168 30 M170 58 L186 56 M146 24 L148 10" stroke="#B91C35" stroke-width="4" stroke-linecap="round"/></svg><button class="btn pri" data-go="1"><span>Inizia il cruciverba</span><i class="ico" data-i="next"></i></button></div></div>
-</div></section>
+<section class="hide gi-home" id="p0">
+<div class="gi-hero">
+<span class="gi-eyebrow">IL TUO PICCOLO STUDIO CREATIVO <span aria-hidden="true">✳</span> BY GIUGGI</span>
+<h1>La laurea è già complicata.<br/><em>Il papiro no.</em></h1>
+<p>Crea il tuo papiro di laurea e il tuo cruciverba in pochi semplici passaggi.<br/>Gratis, senza stress e con tutta la creatività che vuoi.</p>
+</div>
+<div class="gi-home-grid">
+<div aria-label="Crea papiro" class="gi-activity gi-papiro" data-go="6" role="button" tabindex="0">
+<div class="gi-activity-copy"><span class="gi-number">01 / CREA</span><h2>Un papiro<br/><em>indimenticabile.</em></h2><p>Dall'intestazione alla caricatura, fino al cruciverba e alle foto: crea il tuo papiro di laurea.</p><button class="gi-action" data-go="6">Crea papiro <span aria-hidden="true">↗</span></button></div>
+<div class="gi-art gi-art-papiro"><svg aria-hidden="true" class="hill" viewbox="0 0 200 250"><rect fill="#FBDDE3" height="220" rx="8" transform="rotate(4 100 126)" width="156" x="22" y="16"></rect><rect fill="#fff" height="220" rx="8" stroke="#F2C9D2" stroke-width="2" width="156" x="20" y="10"></rect><circle cx="40" cy="30" fill="#FCE6EB" r="12" stroke="#B91C35" stroke-width="2"></circle><circle cx="156" cy="30" fill="#FCE6EB" r="12" stroke="#B91C35" stroke-width="2"></circle><rect fill="#B91C35" height="7" rx="3.500" width="72" x="62" y="22"></rect><rect fill="#EFC3CC" height="4" rx="2" width="48" x="74" y="34"></rect><rect fill="#7A0C22" height="6" opacity=".8" rx="3" width="60" x="68" y="44"></rect><rect fill="#FDEBEF" height="66" rx="8" stroke="#F2C9D2" stroke-width="1.500" width="68" x="66" y="58"></rect><circle cx="100" cy="84" fill="#F6CBD3" r="14"></circle><path d="M82 118 C86 98 114 98 118 118Z" fill="#F6CBD3"></path><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="62"></rect><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="71"></rect><rect fill="#EFC3CC" height="4" rx="2" width="24" x="30" y="80"></rect><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="89"></rect><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="98"></rect><rect fill="#EFC3CC" height="4" rx="2" width="24" x="30" y="107"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="62"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="71"></rect><rect fill="#EFC3CC" height="4" rx="2" width="22" x="142" y="80"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="89"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="98"></rect><rect fill="#EFC3CC" height="4" rx="2" width="22" x="142" y="107"></rect><g opacity="1"><rect fill="#fff" height="12" rx="2" stroke="#B91C35" stroke-width="1.2" width="12" x="88" y="140"></rect><rect fill="#fff" height="12" rx="2" stroke="#B91C35" stroke-width="1.2" width="12" x="64" y="152"></rect><rect fill="#fff" height="12" rx="2" stroke="#B91C35" stroke-width="1.2" width="12" x="76" y="152"></rect><rect fill="#fff" height="12" rx="2" stroke="#B91C35" stroke-width="1.2" width="12" x="88" y="152"></rect><rect fill="#fff" height="12" rx="2" stroke="#B91C35" stroke-width="1.2" width="12" x="100" y="152"></rect><rect fill="#fff" height="12" rx="2" stroke="#B91C35" stroke-width="1.2" width="12" x="88" y="164"></rect></g><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="142"></rect><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="151"></rect><rect fill="#EFC3CC" height="4" rx="2" width="24" x="30" y="160"></rect><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="169"></rect><rect fill="#EFC3CC" height="4" rx="2" width="30" x="30" y="178"></rect><rect fill="#EFC3CC" height="4" rx="2" width="24" x="30" y="187"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="142"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="151"></rect><rect fill="#EFC3CC" height="4" rx="2" width="22" x="142" y="160"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="169"></rect><rect fill="#EFC3CC" height="4" rx="2" width="28" x="142" y="178"></rect></svg></div>
+</div>
+<div aria-label="Crea cruciverba" class="gi-activity gi-cruci" data-go="1" role="button" tabindex="0">
+<div class="gi-activity-copy"><span class="gi-number">02 / GIOCA</span><h2>Parole che<br/><em>si incontrano.</em></h2><p>Incrocia le tue parole, aggiungi le definizioni e prepara un cruciverba tutto tuo, pronto da stampare.</p><button class="gi-action" data-go="1">Crea cruciverba <span aria-hidden="true">↗</span></button></div>
+<div class="gi-art gi-art-cruci"><svg aria-hidden="true" class="hill" viewbox="0 0 200 250"><circle cx="100" cy="120" fill="#FDEBEF" r="82"></circle><g opacity="1"><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="94" y="60"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="22" y="84"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="46" y="84"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="70" y="84"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="94" y="84"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="118" y="84"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="142" y="84"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="94" y="108"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="94" y="132"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="46" y="132"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="70" y="132"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="118" y="132"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="142" y="132"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="2" width="24" x="94" y="156"></rect></g><path d="M154 40 L168 30 M170 58 L186 56 M146 24 L148 10" stroke="#B91C35" stroke-linecap="round" stroke-width="4"></path></svg></div>
+</div>
+</div>
+<section aria-labelledby="gi-drafts-title" class="gi-drafts">
+<div class="gi-drafts-heading"><div><span class="gi-kicker">CONTINUA A CREARE</span><h2 id="gi-drafts-title">Le tue bozze <span aria-hidden="true">✳</span></h2><p>Le idee migliori possono aspettare. Riprendi da dove eri rimasto.</p></div><button class="gi-all" data-go="7" type="button">Vedi tutte le bozze <span aria-hidden="true">→</span></button></div>
+<div class="gi-drafts-preview" id="giDraftPreview"><div class="gi-draft-empty">Accedi per ritrovare i tuoi progetti salvati.</div></div>
+</section>
+</section>
 <section id="p1">
 <div class="g1">
 <div class="card"><div class="ch"><span class="chip"><i class="ico" data-i="pen"></i></span><div><h2>Inserisci le parole</h2><p>Aggiungi le parole del tuo cruciverba.</p></div></div>
-<div class="seg-box"><div class="lab">Aa &nbsp;Gestione input</div><div class="seg" id="mode"><button class="on" data-m="w">Solo parole</button><button data-m="d">Con definizioni</button></div></div>
-<div class="banner hide" id="bn" role="alert"><i class="ico" data-i="warn"></i><div><b>Parola troppo corta</b><span id="bnT"></span></div><button type="button" id="bnX" aria-label="Chiudi">×</button></div>
+<div class="seg-box"><div class="lab">Aa  Gestione input</div><div class="seg" id="mode"><button class="on" data-m="w">Solo parole</button><button data-m="d">Con definizioni</button></div></div>
+<div class="banner hide" id="bn" role="alert"><i class="ico" data-i="warn"></i><div><b>Parola troppo corta</b><span id="bnT"></span></div><button aria-label="Chiudi" id="bnX" type="button">×</button></div>
 <div id="rows"></div>
 <button class="add" id="add"><i class="ico" data-i="plus"></i>Aggiungi parola</button></div>
 <div class="stack"><div class="card"><div class="ch"><span class="chip"><i class="ico" data-i="grid"></i></span><div><h2>Anteprima</h2></div><span class="badge" id="b1">0 parole inserite</span></div>
 <div class="sheet" id="pv1"></div><p class="lw" id="lw"></p>
-<div class="tools"><button id="tre"><i class="ico" data-i="re"></i>Rigenera<br>struttura</button><button id="tback" class="hide"><i class="ico" data-i="back"></i>Disposizione<br>precedente</button><button id="teye"><i class="ico" data-i="eye"></i><span id="tel">Nascondi<br>lettere</span></button></div></div></div>
+<div class="tools"><button id="tre"><i class="ico" data-i="re"></i>Rigenera<br/>struttura</button><button class="hide" id="tback"><i class="ico" data-i="back"></i>Disposizione<br/>precedente</button><button id="teye"><i class="ico" data-i="eye"></i><span id="tel">Nascondi<br/>lettere</span></button></div></div></div>
 </div>
 <div class="bar"><button class="btn ghost" id="reset"><i class="ico" data-i="back"></i>Ricomincia da capo</button><button class="btn pri" id="go2"><i class="ico" data-i="check"></i>Approva cruciverba<i class="ico" data-i="next"></i></button></div>
 </section>
-
-<section id="p2" class="hide">
+<section class="hide" id="p2">
 <div class="g2">
 <div class="stack"><div class="card"><div class="ch"><span class="chip"><i class="ico" data-i="grid"></i></span><div><h2>Anteprima</h2></div><span class="badge" id="b2"></span></div><div class="sheet" id="pv2"></div></div></div>
-
 <div class="side2"><div class="card ctl">
 <button id="re2"><i class="ico" data-i="re"></i>Rigenera schema</button>
-<button id="back2l" class="hide"><i class="ico" data-i="back"></i>Torna alla disposizione precedente</button>
-<div class="line"><span><i class="ico" data-i="eye"></i>Mostra soluzioni</span><label class="sw"><input type="checkbox" id="sol"><i></i></label></div>
-<div class="line"><button class="zb" data-z="out" aria-label="Riduci"><i class="ico" data-i="zo"></i></button><b>Zoom</b><button class="zb" data-z="in" aria-label="Ingrandisci"><i class="ico" data-i="zi"></i></button></div>
+<button class="hide" id="back2l"><i class="ico" data-i="back"></i>Torna alla disposizione precedente</button>
+<div class="line"><span><i class="ico" data-i="eye"></i>Mostra soluzioni</span><label class="sw"><input id="sol" type="checkbox"/><i></i></label></div>
+<div class="line"><button aria-label="Riduci" class="zb" data-z="out"><i class="ico" data-i="zo"></i></button><b>Zoom</b><button aria-label="Ingrandisci" class="zb" data-z="in"><i class="ico" data-i="zi"></i></button></div>
 <button id="back2" style="background:#fff;border-color:var(--c)"><i class="ico" data-i="pen"></i>Modifica parole</button>
 <button class="btn pri" id="ap2"><i class="ico" data-i="check"></i>Approva cruciverba<i class="ico" data-i="next"></i></button>
 </div>
@@ -263,136 +808,144 @@ body[data-page="7"] .head,body[data-page="0"] .sbar{display:none}
 <div id="warn"></div>
 <div class="card" id="defs"><div class="ch"><span class="chip"><i class="ico" data-i="list"></i></span><div><h2>Definizioni</h2><p>Ordinate per numero, divise per direzione.</p></div></div><div class="dcols" id="dc"></div></div>
 </section>
-
-<section id="p3" class="hide">
+<section class="hide" id="p3">
 <div class="g3">
 <div class="card cfg"><div class="ch"><span class="chip"><i class="ico" data-i="set"></i></span><div><h2>Configura il download</h2></div></div>
 <div class="seg" id="ft"><button class="on" data-f="pdf">PDF</button><button data-f="png">PNG (per papiri)</button></div>
-<div class="po"><label class="l" for="ttl">Titolo personalizzato</label><input type="text" id="ttl" value="Il mio cruciverba">
+<div class="po"><label class="l" for="ttl">Titolo personalizzato</label><input id="ttl" type="text" value="Il mio cruciverba"/>
 <div class="two"><div><label class="l" for="fmt">Formato</label><select id="fmt"><option value="a4">A4</option><option value="a3">A3</option></select></div><div><label class="l" for="ori">Orientamento</label><select id="ori"><option value="p">Verticale</option><option value="l">Orizzontale</option></select></div></div>
 </div>
 <label class="l">Cosa scaricare</label>
-<div class="opts"><label><input type="radio" name="sol" value="0"><span id="o0">PDF senza soluzioni</span></label><label><input type="radio" name="sol" value="1" checked><span id="o1">PDF con soluzioni</span></label></div>
+<div class="opts"><label><input name="sol" type="radio" value="0"/><span id="o0">PDF senza soluzioni</span></label><label><input checked="" name="sol" type="radio" value="1"/><span id="o1">PDF con soluzioni</span></label></div>
 <button class="btn pri" id="dlb"><i class="ico" data-i="dl"></i><span id="dll">Scarica il PDF</span></button>
 <p class="note" id="pgn"></p></div>
 <div class="stack"><div class="card paper"><h3 class="ptitle" id="pt"></h3><div class="sheet" id="pv3"></div><div class="dcols" id="pcl"></div></div></div>
 </div>
 </section>
-
-<section id="p4" class="hide">
-<div class="ph"><div class="tt"><h1>Guida</h1><svg class="sq" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 8 C60 2 130 4 236 5" stroke="#EDA9B6" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M26 12 C90 8 150 10 214 11" stroke="#F6CBD3" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><p class="pd">Scopri come usare il generatore di cruciverba: segui i tre semplici passaggi, dalla creazione alla stampa del tuo cruciverba personalizzato.</p><svg class="dc" viewBox="0 0 240 130" aria-hidden="true"><circle cx="150" cy="60" r="52" fill="#FDEBEF"/><g opacity="1"><rect x="80" y="8" width="30" height="30" rx="2" fill="#FCE6EB" stroke="#B91C35" stroke-width="1.6"/><rect x="20" y="38" width="30" height="30" rx="2" fill="#FCE6EB" stroke="#B91C35" stroke-width="1.6"/><rect x="50" y="38" width="30" height="30" rx="2" fill="#FCE6EB" stroke="#B91C35" stroke-width="1.6"/><rect x="80" y="38" width="30" height="30" rx="2" fill="#FCE6EB" stroke="#B91C35" stroke-width="1.6"/><rect x="110" y="38" width="30" height="30" rx="2" fill="#FCE6EB" stroke="#B91C35" stroke-width="1.6"/></g><g transform="translate(188 52) rotate(38) scale(1)"><rect x="-11" y="-40" width="22" height="70" rx="3" fill="#E4566D"/><rect x="-11" y="-50" width="22" height="12" rx="3" fill="#F1A9B6"/><path d="M-11 30 L0 54 L11 30Z" fill="#F6DCCB"/><path d="M-4.5 44 L0 54 L4.5 44Z" fill="#B91C35"/><path d="M-3 -34 V26" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/></g><path d="M92 112 C120 96 138 128 168 108" stroke="#E4566D" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></div>
-<div class="gg">
-<div class="stack"><div class="card"><div class="gh"><span class="num">1</span><h2>Inserisci le parole</h2></div><p>Scrivi le parole del tuo cruciverba. Puoi scegliere tra:</p>
-<div class="opt"><span class="oi"><i class="ico" data-i="list"></i></span><div><b>Solo parole</b><small>Inserisci solo l’elenco delle parole.</small></div></div>
-<div class="opt"><span class="oi">Aa</span><div><b>Con definizioni</b><small>Aggiungi una definizione per ogni parola.</small></div></div></div></div>
-<div class="stack"><div class="card"><div class="gh"><span class="num">2</span><h2>Genera e controlla</h2></div><p>Crea automaticamente lo schema, verifica il risultato e, se vuoi, rigenera una nuova disposizione.</p>
-<div class="mini"><span class="oi"><i class="ico" data-i="re"></i></span><svg viewBox="0 0 158 90" class="mx" aria-hidden="true"><g opacity="1"><rect x="70" y="2" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="2" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="19" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="36" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="53" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="70" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="87" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="104" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="121" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="138" y="19" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="70" y="36" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="2" y="53" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="19" y="53" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="36" y="53" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="53" y="53" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="70" y="53" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/><rect x="70" y="70" width="17" height="17" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.4"/></g><path d="M112 12 L120 18 M126 6 L128 16" stroke="#B91C35" stroke-width="3" stroke-linecap="round"/></svg><span class="oi"><i class="ico" data-i="search"></i></span></div></div></div>
-<div class="stack"><div class="card"><div class="gh"><span class="num">3</span><h2>Scarica e stampa</h2></div><p>Approva il cruciverba e scarica i PDF pronti da stampare:</p>
-<div class="opt"><span class="oi"><i class="ico" data-i="dl"></i></span><div><b>Senza soluzioni</b><small>Il cruciverba da risolvere.</small></div></div>
-<div class="opt"><span class="oi"><i class="ico" data-i="dl"></i></span><div><b>Con soluzioni</b><small>Il cruciverba già compilato.</small></div></div></div></div>
-</div>
-<div class="fq"><svg class="nb" viewBox="0 0 230 260" aria-hidden="true"><rect x="28" y="40" width="168" height="190" rx="18" fill="#FBDDE3" transform="rotate(5 112 135)"/><rect x="34" y="30" width="168" height="190" rx="18" fill="#fff" stroke="#F2C9D2" stroke-width="2" transform="rotate(-4 118 125)"/><g transform="rotate(-4 118 125)"><circle cx="40" cy="62" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><circle cx="40" cy="82" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><circle cx="40" cy="102" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><circle cx="40" cy="122" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><circle cx="40" cy="142" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><circle cx="40" cy="162" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><circle cx="40" cy="182" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><circle cx="40" cy="202" r="5" fill="none" stroke="#C9A0AA" stroke-width="2.5"/><g opacity="1"><rect x="120" y="64" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="72" y="88" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="96" y="88" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="120" y="88" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="144" y="88" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="168" y="88" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="120" y="112" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="72" y="136" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="96" y="136" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="120" y="136" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="144" y="136" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/><rect x="120" y="160" width="24" height="24" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.8"/></g></g><rect x="86" y="10" width="46" height="40" rx="8" fill="#A8132F" transform="rotate(-4 109 30)"/><rect x="94" y="2" width="30" height="26" rx="6" fill="none" stroke="#7A0C22" stroke-width="5" transform="rotate(-4 109 15)"/><path d="M176 30 L190 20 M192 44 L208 42 M168 16 L170 4" stroke="#B91C35" stroke-width="3.5" stroke-linecap="round"/></svg>
+<section class="hide" id="p4">
+<div class="ph"><div class="tt"><h1>Guida</h1><svg aria-hidden="true" class="sq" preserveaspectratio="none" viewbox="0 0 240 14"><path d="M4 8 C60 2 130 4 236 5" fill="none" stroke="#EDA9B6" stroke-linecap="round" stroke-width="5"></path><path d="M26 12 C90 8 150 10 214 11" fill="none" stroke="#F6CBD3" stroke-linecap="round" stroke-width="3"></path></svg></div><p class="pd">Due modi per creare: componi un papiro di laurea completo oppure realizza un cruciverba personalizzato. Qui trovi tutti i passaggi, i comandi e i consigli per iniziare.</p><svg aria-hidden="true" class="dc" viewbox="0 0 240 130"><circle cx="150" cy="60" fill="#FDEBEF" r="52"></circle><g opacity="1"><rect fill="#FCE6EB" height="30" rx="2" stroke="#B91C35" stroke-width="1.6" width="30" x="80" y="8"></rect><rect fill="#FCE6EB" height="30" rx="2" stroke="#B91C35" stroke-width="1.6" width="30" x="20" y="38"></rect><rect fill="#FCE6EB" height="30" rx="2" stroke="#B91C35" stroke-width="1.6" width="30" x="50" y="38"></rect><rect fill="#FCE6EB" height="30" rx="2" stroke="#B91C35" stroke-width="1.6" width="30" x="80" y="38"></rect><rect fill="#FCE6EB" height="30" rx="2" stroke="#B91C35" stroke-width="1.6" width="30" x="110" y="38"></rect></g><g transform="translate(188 52) rotate(38) scale(1)"><rect fill="#E4566D" height="70" rx="3" width="22" x="-11" y="-40"></rect><rect fill="#F1A9B6" height="12" rx="3" width="22" x="-11" y="-50"></rect><path d="M-11 30 L0 54 L11 30Z" fill="#F6DCCB"></path><path d="M-4.5 44 L0 54 L4.5 44Z" fill="#B91C35"></path><path d="M-3 -34 V26" stroke="#fff" stroke-linecap="round" stroke-opacity=".45" stroke-width="3"></path></g><path d="M92 112 C120 96 138 128 168 108" fill="none" stroke="#E4566D" stroke-linecap="round" stroke-width="2.5"></path></svg></div>
+<div class="gi-guide-divider"><span>01 / IL TUO PAPIRO</span><h2>Un papiro <em>indimenticabile.</em></h2><p>Dal titolo alle foto: costruisci il papiro passo dopo passo, poi sistema gli elementi sul foglio.</p></div><div class="gi-guide-steps">
+<article class="card gi-guide-step"><span class="gi-step-num">01</span><div aria-hidden="true" class="gi-guide-art gi-art-cap">🎓</div><h3>Parte superiore</h3><p>Carica il logo dell’università e inserisci nome dell’ateneo, titolo Laureata/Laureato, data, corso di laurea e nome della persona festeggiata.</p></article>
+<article class="card gi-guide-step"><span class="gi-step-num">02</span><div aria-hidden="true" class="gi-guide-art gi-art-portrait">✏️</div><h3>Caricatura</h3><p>Carica la caricatura che vuoi utilizzare nel papiro. Puoi sostituirla o rimuoverla prima di completare il progetto.</p></article>
+<article class="card gi-guide-step"><span class="gi-step-num">03</span><div aria-hidden="true" class="gi-guide-art gi-art-crossword">▦</div><h3>Il cruciverba</h3><p>Creane uno direttamente nell’app, carica i PNG con e senza soluzioni oppure seleziona un cruciverba salvato. Le definizioni orizzontali e verticali possono essere corrette.</p></article>
+<article class="card gi-guide-step"><span class="gi-step-num">04</span><div aria-hidden="true" class="gi-guide-art gi-art-photo">▧</div><h3>Foto</h3><p>Aggiungi una o più fotografie, se vuoi arricchire il papiro con ricordi e momenti speciali.</p></article>
+<article class="card gi-guide-step"><span class="gi-step-num">05</span><div aria-hidden="true" class="gi-guide-art gi-art-layout">✥</div><h3>Montaggio</h3><p>Trascina gli elementi nella pagina e ridimensionali. Usa i comandi di centratura e adattamento e regola la dimensione del testo. Controlla l’anteprima prima di esportare.</p></article>
+<article class="card gi-guide-step"><span class="gi-step-num">06</span><div aria-hidden="true" class="gi-guide-art gi-art-export">↓</div><h3>Esporta il papiro</h3><p>Quando la composizione è pronta, usa i comandi di esportazione dell’editor per ottenere il documento finale.</p></article>
+</div><div class="gi-guide-divider gi-crossword-divider"><span>02 / IL TUO CRUCIVERBA</span><h2>Parole che <em>si incontrano.</em></h2><p>Tre passaggi per creare, verificare e scaricare uno schema personalizzato.</p></div><div class="gi-guide-steps gi-guide-crossword-steps"><article class="card gi-guide-step"><span class="gi-step-num">01</span><div aria-hidden="true" class="gi-guide-art gi-art-pencil"><svg viewbox="0 0 150 82"><rect fill="#FFF8F3" height="55" rx="9" stroke="#E6A9B4" stroke-width="2" width="100" x="10" y="15"></rect><path d="M25 30h60M25 42h47M25 54h53" stroke="#E7B7C1" stroke-linecap="round" stroke-width="5"></path><g transform="rotate(35 114 35)"><rect fill="#B91C35" height="55" rx="3" width="16" x="106" y="3"></rect><path d="M106 58l8 16 8-16" fill="#F0C7A7"></path></g></svg></div><h3>Inserisci le parole</h3><p>Scrivi le parole che vuoi incrociare. Scegli “Solo parole” oppure “Con definizioni” per aggiungere gli indizi.</p></article><article class="card gi-guide-step"><span class="gi-step-num">02</span><div aria-hidden="true" class="gi-guide-art gi-art-grid"><svg viewbox="0 0 150 82"><g fill="#FFF9F7" stroke="#B91C35" stroke-width="2"><rect height="24" rx="3" width="24" x="25" y="13"></rect><rect height="24" rx="3" width="24" x="49" y="13"></rect><rect height="24" rx="3" width="24" x="73" y="13"></rect><rect height="24" rx="3" width="24" x="49" y="37"></rect><rect height="18" rx="3" width="24" x="49" y="61"></rect></g><path d="M111 20l4 9 10 1-8 7 2 10-8-5-8 5 2-10-8-7 10-1z" fill="#E9A0AF"></path></svg></div><h3>Genera e controlla</h3><p>Guarda lo schema, verifica quali parole sono state inserite e rigenera la disposizione se vuoi provarne un’altra. Puoi mostrare o nascondere le soluzioni.</p></article><article class="card gi-guide-step"><span class="gi-step-num">03</span><div aria-hidden="true" class="gi-guide-art gi-art-download"><svg viewbox="0 0 150 82"><rect fill="#FFF9F7" height="68" rx="7" stroke="#B91C35" stroke-width="2" width="74" x="29" y="7"></rect><path d="M43 25h45M43 35h35M43 45h40" stroke="#E6ACB8" stroke-linecap="round" stroke-width="4"></path><circle cx="111" cy="58" fill="#B91C35" r="18"></circle><path d="M111 48v18m-8-8 8 8 8-8" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path></svg></div><h3>Scarica e stampa</h3><p>Scegli le opzioni di download, controlla l’anteprima ed esporta il cruciverba pronto da condividere o stampare.</p></article></div>
+<div class="fq"><svg aria-hidden="true" class="nb" viewbox="0 0 230 260"><rect fill="#FBDDE3" height="190" rx="18" transform="rotate(5 112 135)" width="168" x="28" y="40"></rect><rect fill="#fff" height="190" rx="18" stroke="#F2C9D2" stroke-width="2" transform="rotate(-4 118 125)" width="168" x="34" y="30"></rect><g transform="rotate(-4 118 125)"><circle cx="40" cy="62" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><circle cx="40" cy="82" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><circle cx="40" cy="102" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><circle cx="40" cy="122" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><circle cx="40" cy="142" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><circle cx="40" cy="162" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><circle cx="40" cy="182" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><circle cx="40" cy="202" fill="none" r="5" stroke="#C9A0AA" stroke-width="2.5"></circle><g opacity="1"><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="120" y="64"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="72" y="88"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="96" y="88"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="120" y="88"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="144" y="88"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="168" y="88"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="120" y="112"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="72" y="136"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="96" y="136"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="120" y="136"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="144" y="136"></rect><rect fill="#fff" height="24" rx="2" stroke="#B91C35" stroke-width="1.8" width="24" x="120" y="160"></rect></g></g><rect fill="#A8132F" height="40" rx="8" transform="rotate(-4 109 30)" width="46" x="86" y="10"></rect><rect fill="none" height="26" rx="6" stroke="#7A0C22" stroke-width="5" transform="rotate(-4 109 15)" width="30" x="94" y="2"></rect><path d="M176 30 L190 20 M192 44 L208 42 M168 16 L170 4" stroke="#B91C35" stroke-linecap="round" stroke-width="3.5"></path></svg>
 <div><div class="fh"><i class="ico" data-i="help"></i><h2>Domande frequenti (FAQ)</h2></div>
 <details><summary>Come aggiungo una parola?</summary><p>Nella prima pagina scrivi la parola nel campo e premi Invio, oppure usa “Aggiungi parola”: compare una nuova riga. Ogni parola deve avere almeno due lettere.</p></details>
 <details><summary>Qual è la differenza tra Solo parole e Con definizioni?</summary><p>Con “Solo parole” inserisci soltanto l’elenco delle parole e ottieni lo schema numerato. Con “Con definizioni” scrivi anche l’indizio di ogni parola, che compare sotto lo schema nel PDF.</p></details>
 <details><summary>Come scarico il cruciverba?</summary><p>Dopo aver approvato lo schema vai alla terza pagina: scegli PDF o PNG, imposta titolo, formato e orientamento, decidi se scaricarlo senza o con soluzioni e premi “Scarica”.</p></details>
 <details><summary>Perché una parola risulta esclusa?</summary><p>Non è stato possibile incrociarla con le altre. Prova a rigenerare lo schema oppure aggiungi parole che abbiano lettere in comune.</p></details>
 <details><summary>Come salvo le mie bozze?</summary><p>Accedi dal pulsante in alto a destra. Il cruciverba si salva con “Salva” (poi le modifiche si salvano da sole), il papiro si salva da solo e ha anche il pulsante “Salva”. Trovi tutto in “Le mie bozze”, dove puoi riaprire, rinominare, duplicare ed eliminare.</p></details>
-<details><summary>Posso usare un cruciverba salvato nel papiro?</summary><p>Sì: nella fase del cruciverba scegli “Usa un salvato”. Resta collegato, quindi se lo modifichi si aggiorna anche nel papiro. Con “Scollega e tieni una copia” il papiro ne conserva una copia indipendente.</p></details>
+<details><summary>Posso usare un cruciverba salvato nel papiro?</summary><p>Sì: nella fase del cruciverba scegli “Usa un salvato”. Resta collegato, quindi se lo modifichi si aggiorna anche nel papiro. Con “Scollega e tieni una copia” il papiro ne conserva una copia indipendente.</p></details><details><summary>Come creo un papiro completo?</summary><p>Apri “Crea papiro” dalla Home o dal menu, compila la parte superiore, carica caricatura e foto, aggiungi un cruciverba e passa al montaggio per sistemare gli elementi.</p></details><details><summary>Posso creare il cruciverba mentre preparo il papiro?</summary><p>Sì. Nel passaggio “Il cruciverba” scegli “Crea il cruciverba”: dopo averlo approvato torni al papiro con lo schema e le definizioni.</p></details><details><summary>Posso spostare e ridimensionare gli elementi del papiro?</summary><p>Sì. Nel montaggio puoi trascinare e ridimensionare gli elementi e regolare la dimensione del testo. Se il foglio è molto grande, l’anteprima si adatta allo spazio disponibile.</p></details>
 </div></div>
 </section>
-
-<section id="p5" class="hide">
-<div class="ph"><div class="tt"><h1>Informazioni</h1><svg class="sq" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 8 C60 2 130 4 236 5" stroke="#EDA9B6" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M26 12 C90 8 150 10 214 11" stroke="#F6CBD3" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><svg class="dc" viewBox="0 0 240 130" aria-hidden="true"><g opacity="0.9"><rect x="30" y="4" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/><rect x="64" y="4" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/><rect x="98" y="4" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/><rect x="98" y="38" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/><rect x="98" y="72" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/><rect x="64" y="72" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/><rect x="132" y="72" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/><rect x="166" y="72" width="34" height="34" rx="2" fill="#FBE3E8" stroke="#E9B6C1" stroke-width="1.5"/></g></svg></div>
+<section class="hide" id="p5">
+<div class="ph"><div class="tt"><h1>Informazioni</h1><svg aria-hidden="true" class="sq" preserveaspectratio="none" viewbox="0 0 240 14"><path d="M4 8 C60 2 130 4 236 5" fill="none" stroke="#EDA9B6" stroke-linecap="round" stroke-width="5"></path><path d="M26 12 C90 8 150 10 214 11" fill="none" stroke="#F6CBD3" stroke-linecap="round" stroke-width="3"></path></svg></div><svg aria-hidden="true" class="dc" viewbox="0 0 240 130"><g opacity="0.9"><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="30" y="4"></rect><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="64" y="4"></rect><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="98" y="4"></rect><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="98" y="38"></rect><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="98" y="72"></rect><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="64" y="72"></rect><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="132" y="72"></rect><rect fill="#FBE3E8" height="34" rx="2" stroke="#E9B6C1" stroke-width="1.5" width="34" x="166" y="72"></rect></g></svg></div>
 <div class="ig">
 <div class="stack"><div class="card"><div class="ih"><span class="ichip"><i class="ico" data-i="grid"></i></span><h2>Il progetto</h2></div>
-<div class="row2"><div class="tx"><p><b>Cruciverba by Giuggi</b> è un generatore online <b>gratuito</b> che ti permette di creare cruciverba <b>personalizzati</b> in modo semplice e veloce.</p><p>È pensato per studenti, docenti e appassionati di giochi di parole, ideale per papiri di laurea, attività didattiche, eventi o semplicemente per divertirsi.</p></div><svg class="ill" viewBox="0 0 190 190" aria-hidden="true"><circle cx="100" cy="100" r="70" fill="#FBDDE3"/><g transform="rotate(8 95 95)"><g opacity="1"><rect x="88" y="24" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="88" y="50" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="36" y="76" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="62" y="76" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="88" y="76" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="114" y="76" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="140" y="76" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="88" y="102" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/><rect x="88" y="128" width="26" height="26" rx="2" fill="#fff" stroke="#B91C35" stroke-width="1.6"/></g></g><g transform="translate(150 130) rotate(38) scale(0.8)"><rect x="-11" y="-40" width="22" height="70" rx="3" fill="#E4566D"/><rect x="-11" y="-50" width="22" height="12" rx="3" fill="#F1A9B6"/><path d="M-11 30 L0 54 L11 30Z" fill="#F6DCCB"/><path d="M-4.5 44 L0 54 L4.5 44Z" fill="#B91C35"/><path d="M-3 -34 V26" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/></g><path d="M24 38 L40 46 M46 22 L52 36" stroke="#B91C35" stroke-width="3.5" stroke-linecap="round"/></svg></div></div></div>
+<div class="row2"><div class="tx"><p><b>Cruciverba by Giuggi</b> è il tuo piccolo studio creativo online: uno spazio gratuito per inventare <b>papiri di laurea</b> e <b>cruciverba personalizzati</b>, con semplicità e un pizzico di fantasia.</p><p>Parti da un’idea, aggiungi i tuoi contenuti, personalizza il risultato e prepara qualcosa di unico da condividere o stampare.</p></div><svg aria-hidden="true" class="ill" viewbox="0 0 190 190"><circle cx="100" cy="100" fill="#FBDDE3" r="70"></circle><g transform="rotate(8 95 95)"><g opacity="1"><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="88" y="24"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="88" y="50"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="36" y="76"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="62" y="76"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="88" y="76"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="114" y="76"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="140" y="76"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="88" y="102"></rect><rect fill="#fff" height="26" rx="2" stroke="#B91C35" stroke-width="1.6" width="26" x="88" y="128"></rect></g></g><g transform="translate(150 130) rotate(38) scale(0.8)"><rect fill="#E4566D" height="70" rx="3" width="22" x="-11" y="-40"></rect><rect fill="#F1A9B6" height="12" rx="3" width="22" x="-11" y="-50"></rect><path d="M-11 30 L0 54 L11 30Z" fill="#F6DCCB"></path><path d="M-4.5 44 L0 54 L4.5 44Z" fill="#B91C35"></path><path d="M-3 -34 V26" stroke="#fff" stroke-linecap="round" stroke-opacity=".45" stroke-width="3"></path></g><path d="M24 38 L40 46 M46 22 L52 36" stroke="#B91C35" stroke-linecap="round" stroke-width="3.5"></path></svg></div></div></div>
 <div class="card"><div class="ih"><span class="ichip"><i class="ico" data-i="layers"></i></span><h2>Come funziona</h2></div>
-<ol class="how"><li><span class="n">1</span><div><b>Inserisci le parole</b><span>Aggiungi le parole del tuo cruciverba, con o senza definizioni.</span></div></li>
-<li><span class="n">2</span><div><b>Genera e controlla</b><span>Crea lo schema, verifica il risultato, rigenera la struttura se vuoi e apporta le modifiche.</span></div></li>
-<li><span class="n">3</span><div><b>Scarica e stampa</b><span>Approva il cruciverba e scarica i PDF, con o senza soluzioni, pronti da stampare.</span></div></li></ol></div>
+<div class="gi-info-choices"><div class="gi-info-choice"><span>01 / CREA</span><h3>Un papiro indimenticabile</h3><p>Inserisci i dati della laurea, caricatura, cruciverba e foto. Componi il foglio nel montaggio, sposta e ridimensiona gli elementi, poi esporta il risultato.</p></div><div class="gi-info-choice"><span>02 / GIOCA</span><h3>Un cruciverba tutto tuo</h3><p>Aggiungi parole e definizioni, genera e controlla lo schema, poi scaricalo con o senza soluzioni in PDF oppure in PNG.</p></div></div></div>
 <div class="card"><div class="ih"><span class="ichip"><i class="ico" data-i="shield"></i></span><h2>Privacy</h2></div>
-<div class="row2"><div class="tx"><p><b>La tua privacy è importante.</b></p><ul class="chk"><li><i class="ico" data-i="check"></i><span>Senza accesso, nulla di ciò che inserisci viene salvato. Se accedi e salvi una bozza, resta nel tuo spazio personale.</span></li><li><i class="ico" data-i="check"></i><span>Non è richiesta alcuna registrazione.</span></li></ul></div><svg class="ill sm" viewBox="0 0 140 140" aria-hidden="true"><circle cx="76" cy="78" r="52" fill="#FBDDE3"/><rect x="44" y="62" width="52" height="46" rx="9" fill="#fff" stroke="#B91C35" stroke-width="4"/><path d="M54 62 V50 a16 16 0 0 1 32 0 V62" fill="none" stroke="#B91C35" stroke-width="4"/><circle cx="70" cy="82" r="5" fill="#B91C35"/><path d="M70 85 V94" stroke="#B91C35" stroke-width="4" stroke-linecap="round"/><path d="M20 38 L34 44 M34 20 L40 32" stroke="#B91C35" stroke-width="3.5" stroke-linecap="round"/></svg></div></div>
+<div class="row2"><div class="tx"><p><b>La tua privacy è importante.</b></p><ul class="chk"><li><i class="ico" data-i="check"></i><span>Senza accesso, nulla di ciò che inserisci viene salvato. Se accedi e salvi una bozza, resta nel tuo spazio personale.</span></li><li><i class="ico" data-i="check"></i><span>Non è richiesta alcuna registrazione.</span></li></ul></div><svg aria-hidden="true" class="ill sm" viewbox="0 0 140 140"><circle cx="76" cy="78" fill="#FBDDE3" r="52"></circle><rect fill="#fff" height="46" rx="9" stroke="#B91C35" stroke-width="4" width="52" x="44" y="62"></rect><path d="M54 62 V50 a16 16 0 0 1 32 0 V62" fill="none" stroke="#B91C35" stroke-width="4"></path><circle cx="70" cy="82" fill="#B91C35" r="5"></circle><path d="M70 85 V94" stroke="#B91C35" stroke-linecap="round" stroke-width="4"></path><path d="M20 38 L34 44 M34 20 L40 32" stroke="#B91C35" stroke-linecap="round" stroke-width="3.5"></path></svg></div></div>
 <div class="card"><div class="ih"><span class="ichip"><i class="ico" data-i="send"></i></span><h2>Contatti</h2></div>
-<p>Hai domande, suggerimenti o vuoi segnalarci un problema?<br>Scrivici: saremo felici di aiutarti!</p>
-<div class="row2"><a class="btn pri" id="mailbtn" href="mailto:"><i class="ico" data-i="mail"></i>Scrivici</a><svg class="ill sm" viewBox="0 0 190 130" aria-hidden="true"><circle cx="120" cy="66" r="48" fill="#FBDDE3"/><g transform="rotate(12 120 66)"><rect x="82" y="40" width="74" height="52" rx="6" fill="#fff" stroke="#B91C35" stroke-width="3.5"/><path d="M84 44 L119 70 L154 44" fill="none" stroke="#B91C35" stroke-width="3.5" stroke-linejoin="round"/></g><path d="M12 110 C30 124 62 118 84 96" fill="none" stroke="#B91C35" stroke-width="2.5" stroke-dasharray="5 6" stroke-linecap="round"/><circle cx="44" cy="100" r="10" fill="none" stroke="#B91C35" stroke-width="2.5" stroke-dasharray="4 4"/><path d="M148 22 L160 14 M158 38 L174 38" stroke="#B91C35" stroke-width="3.5" stroke-linecap="round"/></svg></div></div>
+<p>Hai domande, suggerimenti o vuoi segnalarci un problema?<br/>Scrivici: saremo felici di aiutarti!</p>
+<div class="row2"><a class="btn pri" href="mailto:" id="mailbtn"><i class="ico" data-i="mail"></i>Scrivici</a><svg aria-hidden="true" class="ill sm" viewbox="0 0 190 130"><circle cx="120" cy="66" fill="#FBDDE3" r="48"></circle><g transform="rotate(12 120 66)"><rect fill="#fff" height="52" rx="6" stroke="#B91C35" stroke-width="3.5" width="74" x="82" y="40"></rect><path d="M84 44 L119 70 L154 44" fill="none" stroke="#B91C35" stroke-linejoin="round" stroke-width="3.5"></path></g><path d="M12 110 C30 124 62 118 84 96" fill="none" stroke="#B91C35" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="2.5"></path><circle cx="44" cy="100" fill="none" r="10" stroke="#B91C35" stroke-dasharray="4 4" stroke-width="2.5"></circle><path d="M148 22 L160 14 M158 38 L174 38" stroke="#B91C35" stroke-linecap="round" stroke-width="3.5"></path></svg></div></div>
 </div>
 </section>
-
-<section id="p6" class="hide">
+<section class="hide" id="p6">
 <div class="g1" id="pgrid">
 <div class="card" id="pcard">
 <div id="pf1"><div class="ch"><span class="chip"><i class="ico" data-i="doc"></i></span><div><h2>Parte superiore</h2><p>Questi dati compaiono in alto nel papiro.</p></div></div>
 <div class="cfg">
 <label class="l">Logo dell’università</label>
-<label class="up" for="pLogo"><i class="ico" data-i="up"></i><span>Carica il logo (verrà usato nei due angoli)</span></label><input type="file" id="pLogo" accept="image/*" hidden>
-<div class="upv hide" id="pLogoV"><img id="pLogoI" alt=""><button type="button" class="lnk" id="pLogoX">Rimuovi</button></div>
-<label class="l" for="pUni">Nome dell’università</label><input type="text" id="pUni" placeholder="Università degli Studi di Padova" autocomplete="off">
+<label class="up" for="pLogo"><i class="ico" data-i="up"></i><span>Carica il logo (verrà usato nei due angoli)</span></label><input accept="image/*" hidden="" id="pLogo" type="file"/>
+<div class="upv hide" id="pLogoV"><img alt="" id="pLogoI"/><button class="lnk" id="pLogoX" type="button">Rimuovi</button></div>
+<label class="l" for="pUni">Nome dell’università</label><input autocomplete="off" id="pUni" placeholder="Università degli Studi di Padova" type="text"/>
 <div class="two"><div><label class="l">Titolo</label><div class="seg" id="pGen"><button class="on" data-g="Laureata">Laureata</button><button data-g="Laureato">Laureato</button></div></div>
-<div><label class="l" for="pDate">Data della laurea</label><input type="date" id="pDate"></div></div>
-<label class="l" for="pCourse">Nome completo del corso di laurea</label><input type="text" id="pCourse" placeholder="Ingegneria Informatica" autocomplete="off">
-<label class="l" for="pName">Nome e cognome del laureato/a</label><input type="text" id="pName" placeholder="Paolo Rossi" autocomplete="off">
+<div><label class="l" for="pDate">Data della laurea</label><input id="pDate" type="date"/></div></div>
+<label class="l" for="pCourse">Nome completo del corso di laurea</label><input autocomplete="off" id="pCourse" placeholder="Ingegneria Informatica" type="text"/>
+<label class="l" for="pName">Nome e cognome del laureato/a</label><input autocomplete="off" id="pName" placeholder="Paolo Rossi" type="text"/>
 </div></div>
-<div id="pf2" class="hide"><div class="ch"><span class="chip"><i class="ico" data-i="up"></i></span><div><h2>Caricatura</h2><p>Carica l’immagine da inserire nel papiro.</p></div></div>
-<div class="cfg"><label class="up" for="pCar"><i class="ico" data-i="up"></i><span>Carica la caricatura</span></label><input type="file" id="pCar" accept="image/*" hidden>
-<div class="upv hide" id="pCarV"><img id="pCarI" alt=""><div><b id="pCarT"></b><small id="pCarS"></small><button type="button" class="lnk" id="pCarX">Rimuovi</button></div></div></div></div>
-<div id="pf3" class="hide"><div class="ch"><span class="chip"><i class="ico" data-i="grid"></i></span><div><h2>Il cruciverba</h2><p>Crealo adesso oppure inserisci un PNG già fatto.</p></div></div>
+<div class="hide" id="pf2"><div class="ch"><span class="chip"><i class="ico" data-i="up"></i></span><div><h2>Caricatura</h2><p>Carica l’immagine da inserire nel papiro.</p></div></div>
+<div class="cfg"><label class="up" for="pCar"><i class="ico" data-i="up"></i><span>Carica la caricatura</span></label><input accept="image/*" hidden="" id="pCar" type="file"/>
+<div class="upv hide" id="pCarV"><img alt="" id="pCarI"/><div><b id="pCarT"></b><small id="pCarS"></small><button class="lnk" id="pCarX" type="button">Rimuovi</button></div></div></div></div>
+<div class="hide" id="pf3"><div class="ch"><span class="chip"><i class="ico" data-i="grid"></i></span><div><h2>Il cruciverba</h2><p>Crealo adesso oppure inserisci un PNG già fatto.</p></div></div>
 <div class="cfg"><div class="seg" id="xwMode"><button class="on" data-x="crea">Crea il cruciverba</button><button data-x="ins">Carica i file</button><button data-x="sav">Usa un salvato</button></div>
 <div id="xwCrea"><p class="pxp">Scrivi parole e definizioni, genera lo schema e approvalo: tornerai qui con il cruciverba (con e senza soluzioni) e le definizioni già divise in orizzontali e verticali.</p>
 <button class="btn pri" id="xwGo"><span id="xwGoT">Crea il cruciverba</span><i class="ico" data-i="next"></i></button></div>
-<div id="xwIns" class="hide"><label class="l">PNG con le soluzioni</label><label class="up" for="xwF1"><i class="ico" data-i="up"></i><span>Carica il PNG con le soluzioni</span></label><input type="file" id="xwF1" accept="image/*" hidden>
-<label class="l">PNG senza soluzioni</label><label class="up" for="xwF0"><i class="ico" data-i="up"></i><span>Carica il PNG senza soluzioni</span></label><input type="file" id="xwF0" accept="image/*" hidden></div>
-<div id="xwSav" class="hide"><p class="pxp" id="xwSavP"></p><button class="btn pri" id="xwPick"><span id="xwPickT">Scegli un cruciverba salvato</span></button><div id="xwLink" class="edsel hide"><b id="xwLinkT"></b><div class="edbt"><button type="button" class="btn sm" id="xwUnl">Scollega e tieni una copia</button></div></div></div>
-<div class="upv hide" id="xwV"><img id="xwI1" alt=""><img id="xwI0" alt=""><div><b id="xwT"></b><small id="xwS"></small></div></div>
-<div id="xwDefs" class="hide"><label class="l" for="xwHz">Definizioni orizzontali</label><textarea id="xwHz" placeholder="4. Prima definizione&#10;5. Seconda definizione"></textarea>
-<label class="l" for="xwVt">Definizioni verticali</label><textarea id="xwVt" placeholder="1. Prima definizione&#10;2. Seconda definizione"></textarea>
+<div class="hide" id="xwIns"><label class="l">PNG con le soluzioni</label><label class="up" for="xwF1"><i class="ico" data-i="up"></i><span>Carica il PNG con le soluzioni</span></label><input accept="image/*" hidden="" id="xwF1" type="file"/>
+<label class="l">PNG senza soluzioni</label><label class="up" for="xwF0"><i class="ico" data-i="up"></i><span>Carica il PNG senza soluzioni</span></label><input accept="image/*" hidden="" id="xwF0" type="file"/></div>
+<div class="hide" id="xwSav"><p class="pxp" id="xwSavP"></p><button class="btn pri" id="xwPick"><span id="xwPickT">Scegli un cruciverba salvato</span></button><div class="edsel hide" id="xwLink"><b id="xwLinkT"></b><div class="edbt"><button class="btn sm" id="xwUnl" type="button">Scollega e tieni una copia</button></div></div></div>
+<div class="upv hide" id="xwV"><img alt="" id="xwI1"/><img alt="" id="xwI0"/><div><b id="xwT"></b><small id="xwS"></small></div></div>
+<div class="hide" id="xwDefs"><label class="l" for="xwHz">Definizioni orizzontali</label><textarea id="xwHz" placeholder="4. Prima definizione
+5. Seconda definizione"></textarea>
+<label class="l" for="xwVt">Definizioni verticali</label><textarea id="xwVt" placeholder="1. Prima definizione
+2. Seconda definizione"></textarea>
 <small class="hint">Una definizione per riga, con il numero davanti. Puoi correggerle anche dopo aver creato il cruciverba.</small></div></div></div>
-<div id="pf4" class="hide"><div class="ch"><span class="chip"><i class="ico" data-i="up"></i></span><div><h2>Foto</h2><p>Aggiungi le foto da inserire nel papiro (facoltativo).</p></div></div>
-<div class="cfg"><label class="up" for="pPh"><i class="ico" data-i="up"></i><span>Carica una o più foto</span></label><input type="file" id="pPh" accept="image/*" multiple hidden>
+<div class="hide" id="pf4"><div class="ch"><span class="chip"><i class="ico" data-i="up"></i></span><div><h2>Foto</h2><p>Aggiungi le foto da inserire nel papiro (facoltativo).</p></div></div>
+<div class="cfg"><label class="up" for="pPh"><i class="ico" data-i="up"></i><span>Carica una o più foto</span></label><input accept="image/*" hidden="" id="pPh" multiple="" type="file"/>
 <div class="phg" id="phg"></div><p class="pxp" id="phN"></p></div></div>
 </div>
 <div class="stack"><div class="card"><div class="ch"><span class="chip"><i class="ico" data-i="grid"></i></span><div><h2>Anteprima del papiro</h2></div><span class="badge">Formato A0</span></div>
-<div class="pgbox"><div class="pg"><div class="hd"><div class="lgb l"><img alt=""></div><div class="lgb r"><img alt=""></div><div class="uni"></div><div class="lau"></div><div class="nm"></div><div class="dt"></div></div>
-<div class="bd"><span id="pgPh">Qui andranno caricatura, cruciverba e definizioni</span><img id="pgCar" class="hide" alt=""><img id="pgXw" class="hide" alt=""><div id="pgPhs"></div></div></div></div></div></div>
+<div class="pgbox"><div class="pg"><div class="hd"><div class="lgb l"><img alt=""/></div><div class="lgb r"><img alt=""/></div><div class="uni"></div><div class="lau"></div><div class="nm"></div><div class="dt"></div></div>
+<div class="bd"><span id="pgPh">Qui andranno caricatura, cruciverba e definizioni</span><img alt="" class="hide" id="pgCar"/><img alt="" class="hide" id="pgXw"/><div id="pgPhs"></div></div></div></div></div></div>
 </div>
-<div id="ped" class="hide"><div class="ped-grid">
+<div class="hide" id="ped"><div class="ped-grid">
 <div class="card ped-side"><div class="ch"><span class="chip"><i class="ico" data-i="layers"></i></span><div><h2>Montaggio</h2><p>Trascina e ridimensiona gli elementi.</p></div></div>
 <div class="cfg">
-<label class="l" for="edFs">Dimensione del testo</label><div class="rngrow"><input type="range" id="edFs" min="9" max="26" step="0.5" value="15"><output id="edFsV">15 pt</output></div>
-<small class="hint">Il testo non viene mai rimpicciolito in automatico: se manca spazio, sposta o togli qualcosa.</small>
+<label class="l" for="edFs">Dimensione del testo</label><div class="rngrow"><input id="edFs" max="96" min="9" step="0.5" type="range" value="15"/><output id="edFsV">15 pt</output></div>
+<small class="hint">È il carattere predefinito: vale per i blocchi che non ne hanno uno proprio (selezionali per cambiarlo). Il testo non viene mai rimpicciolito in automatico: se cresce, il blocco si allunga e i controlli segnalano eventuali sovrapposizioni.</small>
+<details class="edhdr" id="edHdr"><summary>Parte superiore: loghi e scritte</summary>
+<small class="hint">Ingrandisci o riduci gli elementi fissi in alto. 100% è la misura standard; la zona utile sotto l’intestazione si adatta da sola.</small>
+<div class="hrow"><span>Loghi</span><input data-k="logo" max="240" min="50" step="5" type="range" value="100"/><output>100%</output></div>
+<div class="hrow"><span>Università</span><input data-k="uni" max="250" min="50" step="5" type="range" value="100"/><output>100%</output></div>
+<div class="hrow"><span>Laureata e corso</span><input data-k="lau" max="250" min="50" step="5" type="range" value="100"/><output>100%</output></div>
+<div class="hrow"><span>Nome</span><input data-k="nm" max="250" min="50" step="5" type="range" value="100"/><output>100%</output></div>
+<div class="hrow"><span>Data</span><input data-k="dt" max="250" min="50" step="5" type="range" value="100"/><output>100%</output></div>
+<button class="btn sm" id="edHdrR" type="button" style="margin-top:10px">Ripristina misure</button></details>
 <label class="l">Elementi</label><small class="hint" style="margin:0 0 8px">Trascina un elemento nella pagina, oppure premi “Aggiungi”.</small><div id="edList"></div>
-<div id="edSel" class="edsel hide"><b id="edSelT"></b><div class="edbt"><button type="button" class="btn sm" id="edCtr">Centra</button><button type="button" class="btn sm hide" id="edFit">Adatta</button></div></div>
+<div class="edsel hide" id="edSel"><b id="edSelT"></b><small class="hint" id="edSelXY" style="margin-top:2px"></small><div class="edbt"><button class="btn sm" id="edCtr" type="button">Centra</button><button class="btn sm hide" id="edFit" type="button">Adatta</button></div>
+<small class="hint">Trascina le maniglie sui bordi e sugli angoli. Per le immagini tieni premuto Maiusc per bloccare o sbloccare le proporzioni.</small>
+<div class="hide" id="edBFs"><label class="l" for="edBFsN" style="margin-top:12px">Carattere di questo blocco</label>
+<div class="rngrow"><input id="edBFsR" max="96" min="6" step="0.5" type="range" value="15"/><input id="edBFsN" max="96" min="6" step="0.5" type="number" value="15"/><span>pt</span></div>
+<div class="edq" id="edBFq"><button type="button" data-f="18">18</button><button type="button" data-f="26">26</button><button type="button" data-f="40">40</button><button type="button" data-f="60">60</button><button type="button" data-f="72">72</button><button type="button" data-f="">Predefinito</button></div>
+<small class="hint" id="edBFsO"></small></div></div>
 <label class="l">Cruciverba mostrato</label><div class="seg" id="edVer"><button class="on" data-v="1">Con soluzioni</button><button data-v="0">Senza</button></div>
-<label class="l">Controlli</label><div id="edChecks" class="chks"></div>
-<button type="button" class="btn" id="edAuto">Disponi automaticamente</button>
-<button type="button" class="btn pri" id="edPdf1"><i class="ico" data-i="dl"></i><span>PDF con soluzioni</span></button>
-<button type="button" class="btn pri" id="edPdf0"><i class="ico" data-i="dl"></i><span>PDF senza soluzioni</span></button>
+<label class="l">Controlli</label><div class="chks" id="edChecks"></div>
+<label class="l" for="mdSel">Modelli</label><small class="hint" style="margin:0 0 8px">Salva la disposizione attuale (posizioni, misure e caratteri) e riusala su altri papiri. I modelli restano in questo browser.</small>
+<select id="mdSel"></select>
+<div class="mdb"><button class="btn sm" id="mdNew" type="button">Salva come nuovo</button><button class="btn sm" id="mdApply" type="button">Applica</button><button class="btn sm" id="mdUpd" type="button">Aggiorna</button><button class="btn sm" id="mdRen" type="button">Rinomina</button><button class="btn sm" id="mdDel" type="button">Elimina</button><button class="btn sm" id="mdExp" type="button">Esporta</button><button class="btn sm" id="mdImp" type="button">Importa</button></div><input accept=".json,application/json" class="hide" id="mdFile" type="file"/>
+<button class="btn" id="edAuto" type="button">Disponi automaticamente</button>
+<button class="btn pri" id="edPdf1" type="button"><i class="ico" data-i="dl"></i><span>PDF con soluzioni</span></button>
+<button class="btn pri" id="edPdf0" type="button"><i class="ico" data-i="dl"></i><span>PDF senza soluzioni</span></button>
 </div></div>
-<div><div class="zbar"><span>Zoom</span><button type="button" class="zb" id="edZo" aria-label="Riduci">−</button><button type="button" class="zb" id="edZi" aria-label="Ingrandisci">+</button><button type="button" class="lnk" id="edZf">Adatta alla larghezza</button></div>
-<div class="stage" id="edStage"><div class="pg ed" id="edPage"><div class="hd"><div class="lgb l"><img alt=""></div><div class="lgb r"><img alt=""></div><div class="uni"></div><div class="lau"></div><div class="nm"></div><div class="dt"></div></div><div class="layer" id="edLayer"></div><div class="layer" id="edGuides"></div><div class="edhint" id="edHint">Trascina qui gli elementi dalla lista,<br>oppure premi “Disponi automaticamente”.</div></div></div></div>
+<div><div class="zbar"><span>Zoom</span><button aria-label="Riduci" class="zb" id="edZo" type="button">−</button><button aria-label="Ingrandisci" class="zb" id="edZi" type="button">+</button><button class="lnk" id="edZf" type="button">Adatta alla larghezza</button></div>
+<div class="stage" id="edStage"><div class="pg ed" id="edPage"><div class="hd"><div class="lgb l"><img alt=""/></div><div class="lgb r"><img alt=""/></div><div class="uni"></div><div class="lau"></div><div class="nm"></div><div class="dt"></div></div><div class="layer" id="edLayer"></div><div class="layer" id="edGuides"></div><div class="edhint" id="edHint">Trascina qui gli elementi dalla lista,<br/>oppure premi “Disponi automaticamente”.</div></div></div></div>
 <div class="edghost hide" id="edGhost"></div>
 </div></div>
 <div class="bar"><button class="btn" id="pBack"><i class="ico" data-i="back"></i><span>Indietro</span></button><button class="btn pri" id="pNext"><span>Avanti</span><i class="ico" data-i="next"></i></button></div>
 </section>
-
-<section id="p7" class="hide">
-<div class="ph"><div class="tt"><h1>Le mie bozze</h1><svg class="sq" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true"><path d="M4 8 C60 2 130 4 236 5" stroke="#EDA9B6" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M26 12 C90 8 150 10 214 11" stroke="#F6CBD3" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><p class="pd">Riprendi, rinomina o elimina i papiri e i cruciverba che hai salvato.</p></div>
-<div id="bzMsg" class="card bzmsg hide"></div>
-<div id="bzBody" class="hide">
-<div class="fh sh"><h2>Papiri</h2><button type="button" class="btn sm" id="bzNewP"><i class="ico" data-i="plus"></i><span>Nuovo papiro</span></button></div>
+<section class="hide" id="p7">
+<div class="ph"><div class="tt"><h1>Le mie bozze</h1><svg aria-hidden="true" class="sq" preserveaspectratio="none" viewbox="0 0 240 14"><path d="M4 8 C60 2 130 4 236 5" fill="none" stroke="#EDA9B6" stroke-linecap="round" stroke-width="5"></path><path d="M26 12 C90 8 150 10 214 11" fill="none" stroke="#F6CBD3" stroke-linecap="round" stroke-width="3"></path></svg></div><p class="pd">Riprendi, rinomina o elimina i papiri e i cruciverba che hai salvato.</p></div>
+<div class="card bzmsg hide" id="bzMsg"></div>
+<div class="hide" id="bzBody">
+<div class="fh sh"><h2>Papiri</h2><button class="btn sm" id="bzNewP" type="button"><i class="ico" data-i="plus"></i><span>Nuovo papiro</span></button></div>
 <div class="dg" id="bzP"></div>
-<div class="fh sh"><h2>Cruciverba</h2><button type="button" class="btn sm" id="bzNewC"><i class="ico" data-i="plus"></i><span>Nuovo cruciverba</span></button></div>
+<div class="fh sh"><h2>Cruciverba</h2><button class="btn sm" id="bzNewC" type="button"><i class="ico" data-i="plus"></i><span>Nuovo cruciverba</span></button></div>
 <div class="dg" id="bzC"></div>
 </div>
-<div class="dmenu hide" id="dmenu"><button type="button" data-a="open">Apri</button><button type="button" data-a="ren">Rinomina</button><button type="button" data-a="dup">Duplica</button><button type="button" data-a="del" class="dng">Elimina</button></div>
+<div class="dmenu hide" id="dmenu"><button data-a="open" type="button">Apri</button><button data-a="ren" type="button">Rinomina</button><button data-a="dup" type="button">Duplica</button><button class="dng" data-a="del" type="button">Elimina</button></div>
 </section>
-<div class="mb hide" id="lgModal" role="dialog" aria-modal="true"><div><h3>Accedi</h3><p id="lgInfo"></p><input type="email" id="lgMail" placeholder="Email" autocomplete="username"><input type="password" id="lgPw" placeholder="Password" autocomplete="current-password"><p class="lgerr" id="lgErr"></p><div class="ma"><button class="btn ghost" id="lgNo">Annulla</button><button class="btn pri" id="lgYes">Entra</button></div></div></div>
-<div class="mb hide" id="nmModal" role="dialog" aria-modal="true"><div><h3 id="nmT"></h3><input type="text" id="nmIn" maxlength="80" autocomplete="off"><div class="ma"><button class="btn ghost" id="nmNo">Annulla</button><button class="btn pri" id="nmYes">OK</button></div></div></div>
-<div class="mb hide" id="pkModal" role="dialog" aria-modal="true"><div><h3>Scegli un cruciverba salvato</h3><div class="pklist" id="pkList"></div><div class="ma"><button class="btn ghost" id="pkNo">Annulla</button></div></div></div>
+<div aria-modal="true" class="mb hide" id="lgModal" role="dialog"><div><h3>Accedi</h3><p id="lgInfo"></p><input autocomplete="username" id="lgMail" placeholder="Email" type="email"/><input autocomplete="current-password" id="lgPw" placeholder="Password" type="password"/><p class="lgerr" id="lgErr"></p><div class="ma"><button class="btn ghost" id="lgNo">Annulla</button><button class="btn pri" id="lgYes">Entra</button></div></div></div>
+<div aria-modal="true" class="mb hide" id="nmModal" role="dialog"><div><h3 id="nmT"></h3><input autocomplete="off" id="nmIn" maxlength="80" type="text"/><div class="ma"><button class="btn ghost" id="nmNo">Annulla</button><button class="btn pri" id="nmYes">OK</button></div></div></div>
+<div aria-modal="true" class="mb hide" id="pkModal" role="dialog"><div><h3>Scegli un cruciverba salvato</h3><div class="pklist" id="pkList"></div><div class="ma"><button class="btn ghost" id="pkNo">Annulla</button></div></div></div>
 </main></div>
-<div class="toasts" id="toasts" aria-live="polite"></div>
-<div class="mb hide" id="modal" role="dialog" aria-modal="true"><div><h3 id="mT"></h3><p id="mB"></p><div class="ma"><button class="btn ghost" id="mNo">Annulla</button><button class="btn pri" id="mYes">Conferma</button></div></div></div>
-
+<div aria-live="polite" class="toasts" id="toasts"></div>
+<div aria-modal="true" class="mb hide" id="modal" role="dialog"><div><h3 id="mT"></h3><p id="mB"></p><div class="ma"><button class="btn ghost" id="mNo">Annulla</button><button class="btn pri" id="mYes">Conferma</button></div></div></div>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
@@ -609,7 +1162,12 @@ function fit(){document.querySelectorAll('.sheet svg').forEach(function(s){
   var w=Math.min(a,+s.dataset.max);
   if(state.fill||b.id==='pv2'){var mh=parseFloat(cs.maxHeight),vb=s.viewBox.baseVal;
     w=Math.min(a,(vb.width-4)/44*84+4);if(!isNaN(mh)&&vb.height){var ah=mh-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);w=Math.min(w,ah*vb.width/vb.height)}}
-  s.style.maxWidth='none';s.style.width=w*state.zoom+'px'})}
+  if(b.id==='pv1'||b.id==='pv2'){
+    var boxHeight=420, vh=s.viewBox.baseVal.height, vw=s.viewBox.baseVal.width;
+    if(vh>0&&vw>0)w=Math.min(w,boxHeight*vw/vh);
+  }
+  if(b.id==='pv1'||b.id==='pv2')w=Math.min(w,Math.max(0,b.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight))/Math.max(1,state.zoom));
+  s.style.maxWidth='100%';s.style.width=Math.max(0,w*state.zoom)+'px'})}
 window.addEventListener('resize',fit);
 
 /* navigazione */
@@ -626,11 +1184,11 @@ function go(n){
   if(T[n-1]){$('h1').innerHTML=T[n-1][0];$('sub').textContent=T[n-1][1]}
   document.querySelectorAll('#stp li').forEach(function(li,k){li.className=k+1===n?'on':'';li.firstChild.innerHTML=k+1<n?ic('check'):String(k+1)});
   var nav=n===0?'home':n===6?'pap':n===7?'bozze':(n>=1&&n<=3)?'cruc':'';document.querySelectorAll('.side [data-nav]').forEach(function(b){b.classList.toggle('on',b.dataset.nav===nav)});
-  if(n===1)paintLive();if(n===2)paint2();if(n===3)paint3();if(n===6){papGo(pap.step);papRefreshLink()}if(n===7)bzLoad();
+  if(n===1)paintLive();if(n===2)paint2();if(n===3)paint3();if(n===6){papGo(pap.step);papRefreshLink()}if(n===7||n===0)bzLoad();
   $('amenu').classList.add('hide');sbUI();
   fit();window.scrollTo(0,0);
 }
-document.addEventListener('keydown',function(e){var c=e.target.closest&&e.target.closest('.hc[data-go]');if(c&&c===e.target&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click()}});
+document.addEventListener('keydown',function(e){var c=e.target.closest&&e.target.closest('.hc[data-go],.gi-activity[data-go]');if(c&&c===e.target&&(e.key==='Enter'||e.key===' ')){e.preventDefault();c.click()}});
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-go],[data-soon],[data-z],[data-guide],[data-info],[data-ps]');if(!b)return;
   if(b.dataset.ps)return papGo(+b.dataset.ps);
@@ -866,7 +1424,7 @@ $('dlb').onclick=function(){try{state.ft==='png'?makePng(sol()):makePdf(sol())}c
 /* ---------- papiro ---------- */
 var AW=841,AH=1189,AM=25;
 var pap={step:1,d:{logo:'',uni:'',gen:'Laureata',course:'',name:'',date:''},car:null,xw:null,xmode:'crea',photos:[],pid:0};
-var ED={fs:15,blocks:[],sel:null,zoom:1,ver:1,top:200,k:1,drag:null};
+var ED={fs:15,blocks:[],sel:null,zoom:1,ver:1,top:200,k:1,drag:null,hdr:{logo:1,uni:1,lau:1,nm:1,dt:1}};
 var PT=[['Dati del <em>papiro</em>','Inserisci i dati della parte superiore: loghi, università, laureata e data.'],
  ['La <em>caricatura</em>','Carica la caricatura da inserire nel papiro.'],
  ['Il <em>cruciverba</em>','Crea il cruciverba oppure inserisci quello già fatto.'],
@@ -985,27 +1543,36 @@ var _mc=document.createElement('canvas').getContext('2d');
 function tw(t,st,f,fam){_mc.font=(st==='bold'?'bold ':st==='italic'?'italic ':'')+'100px '+(fam==='serif'?"'Times New Roman',Times,serif":"Helvetica,Arial,sans-serif");return _mc.measureText(t).width/100*f}
 function wrapT(t,st,f,maxW,fam){var ws=t.split(/\s+/).filter(Boolean),out=[],cur='';ws.forEach(function(w){var x=cur?cur+' '+w:w;if(cur&&tw(x,st,f,fam)>maxW){out.push(cur);cur=w}else cur=x});if(cur)out.push(cur);return out}
 function edFind(id){for(var i=0;i<ED.blocks.length;i++)if(ED.blocks[i].id===id)return ED.blocks[i]}
+function clampv(v,lo,hi){return hi<lo?lo:Math.min(Math.max(v,lo),hi)}
+/* dimensione carattere del blocco: la sua, altrimenti quella globale */
+function edFS(b){return b.fs>0?b.fs:ED.fs}
 function edText(b){
-  var X=pap.xw,items=b.id==='hz'?X.hz:X.vt;
-  if(b._lay&&b._lk===b.w+'|'+ED.fs)return b._lay;
-  var f=ED.fs*.3528,pad=2,maxW=b.w-2*pad,ls=[],y=pad,hf=f*1.15;
+  var X=pap.xw,items=b.id==='hz'?X.hz:X.vt,fs=edFS(b);
+  if(b._lay&&b._lk===b.w+'|'+fs)return b._lay;
+  var f=fs*.3528,pad=2,maxW=b.w-2*pad,ls=[],y=pad,hf=f*1.15;
   ls.push({t:b.title,bold:1,c:1,y:y,f:hf});y+=hf*1.3+f*.6;
   items.forEach(function(p){wrapT(p,'',f,maxW).forEach(function(l){ls.push({t:l,y:y,f:f});y+=f*1.3});y+=f*.45});
-  b._lay={lines:ls,h:y-f*.45+pad};b._lk=b.w+'|'+ED.fs;return b._lay}
+  b._lay={lines:ls,h:y-f*.45+pad};b._lk=b.w+'|'+fs;return b._lay}
 function hdrLayout(){
-  var d=pap.d,cq=AW/100,textW=66*cq,ops=[],y=2.6*cq;
+  var d=pap.d,H=ED.hdr,cq=AW/100,lg=11.5*cq*H.logo,padX=Math.max(17*cq,5*cq+lg),textW=AW-2*padX,ops=[],y=2.6*cq;
   function base(f,lh){return y+(lh-1.117*f)/2+.905*f}
   function put(text,st,f,mul,fam,color){var lh=f*mul;wrapT(text,st,f,textW,fam).forEach(function(l){ops.push({text:l,st:st,f:f,fam:fam,color:color,y:base(f,lh),w:tw(l,st,f,fam)});y+=lh})}
-  put((d.uni||'').trim().toUpperCase(),'bold',2.7*cq,1.15,'sans',[193,39,45]);
-  y+=1.6*cq;
-  var f=2.15*cq,lh=f*1.3,toks=[{t:d.gen,s:''},{t:'in',s:''}].concat((d.course||'').trim().split(/\s+/).filter(Boolean).map(function(w){return{t:w,s:'italic'}}));
+  put((d.uni||'').trim().toUpperCase(),'bold',2.7*cq*H.uni,1.15,'sans',[193,39,45]);
+  y+=1.6*cq*H.lau;
+  var f=2.15*cq*H.lau,lh=f*1.3,toks=[{t:d.gen,s:''},{t:'in',s:''}].concat((d.course||'').trim().split(/\s+/).filter(Boolean).map(function(w){return{t:w,s:'italic'}}));
   var sp=tw(' ','',f,'sans'),cur=[],cw=0,rows=[];
   toks.forEach(function(k){var w=tw(k.t,k.s,f,'sans'),add=(cur.length?sp:0)+w;if(cur.length&&cw+add>textW){rows.push({toks:cur,w:cw});cur=[];cw=0;add=w}cur.push(k);cw+=add});
   if(cur.length)rows.push({toks:cur,w:cw});
   rows.forEach(function(r){ops.push({toks:r.toks,sp:sp,f:f,fam:'sans',color:[42,42,42],y:base(f,lh),w:r.w});y+=lh});
-  y+=2.2*cq;put((d.name||'').trim().toUpperCase(),'',3.5*cq,1.25,'serif',[28,28,28]);
-  y+=1.4*cq;put(fmtDate(d.date),'italic',1.9*cq,1.3,'serif',[42,42,42]);
-  return{ops:ops,bottom:Math.max(y,2.6*cq+11.5*cq)}}
+  y+=2.2*cq*H.nm;put((d.name||'').trim().toUpperCase(),'',3.5*cq*H.nm,1.25,'serif',[28,28,28]);
+  y+=1.4*cq*H.dt;put(fmtDate(d.date),'italic',1.9*cq*H.dt,1.3,'serif',[42,42,42]);
+  return{ops:ops,logo:lg,bottom:Math.max(y,2.6*cq+lg)}}
+/* misure della parte superiore (100% = standard): stesse variabili per anteprima e PDF */
+function edHdrApply(){
+  var st=$('edPage').style,H=ED.hdr;
+  st.setProperty('--hl',H.logo);st.setProperty('--hu',H.uni);st.setProperty('--hz',H.lau);st.setProperty('--hn',H.nm);st.setProperty('--hd',H.dt);
+  ED.top=hdrLayout().bottom+3*AW/100}
+function edHdrClean(h){var o={logo:1,uni:1,lau:1,nm:1,dt:1};if(h&&typeof h==='object')Object.keys(o).forEach(function(k){var v=+h[k];if(isFinite(v))o[k]=Math.min(k==='logo'?2.4:2.5,Math.max(.5,v))});return o}
 function edSync(){
   var X=pap.xw,want=[];
   if(pap.car)want.push({id:'car',t:'img',label:'Caricatura',fit:'contain',ar:pap.car.h/pap.car.w});
@@ -1013,19 +1580,42 @@ function edSync(){
   if(X&&X.hz.length)want.push({id:'hz',t:'txt',label:'Definizioni orizzontali',title:'ORIZZONTALI'});
   if(X&&X.vt.length)want.push({id:'vt',t:'txt',label:'Definizioni verticali',title:'VERTICALI'});
   pap.photos.forEach(function(p,i){want.push({id:p.id,t:'img',label:'Foto '+(i+1),fit:'cover',ar:p.h/p.w})});
+  edHdrApply();
   ED.blocks=ED.blocks.filter(function(b){return want.some(function(w){return w.id===b.id})});
   want.forEach(function(w){var b=edFind(w.id);
-    if(!b){b=Object.assign({x:0,y:0,w:0,h:0,vis:false},w);edInit(b);var sv=ED._saved&&ED._saved[w.id];if(sv){b.vis=!!sv.vis;b.x=sv.x;b.y=sv.y;b.w=sv.w;b.h=sv.h;if(sv.fit)b.fit=sv.fit;b._lay=null}ED.blocks.push(b)}
-    else{b.label=w.label;if(w.ar&&b.ar!==w.ar){b.ar=w.ar;if(b.fit==='contain'&&b.w)b.h=b.w*b.ar}if(b.t==='txt'){b._lay=null;b.title=w.title}}});
+    if(!b){b=Object.assign({x:0,y:0,w:0,h:0,vis:false},w);edInit(b);var sv=ED._saved&&ED._saved[w.id];
+      if(sv){b.vis=!!sv.vis;b.x=sv.x;b.y=sv.y;b.w=sv.w;b.h=sv.h;if(sv.fit)b.fit=sv.fit;if(sv.fs>0)b.fs=sv.fs;b._lay=null;b._lk=null}
+      ED.blocks.push(b);
+      /* elemento caricato: deve stare nell’area utile del foglio */
+      if(b.vis)edNorm(b,'usable')}
+    else{b.label=w.label;if(w.ar&&b.ar!==w.ar){b.ar=w.ar;if(b.fit==='contain'&&b.w)b.h=b.w*b.ar}if(b.t==='txt'){b._lay=null;b._lk=null;b.title=w.title}}});
+  /* qualunque elemento visibile resta almeno dentro il foglio */
+  ED.blocks.forEach(function(b){if(b.vis)edNorm(b,'sheet')});
   if(ED.sel&&!edFind(ED.sel))ED.sel=null;
-  ED.top=hdrLayout().bottom+3*AW/100;
 }
 function isPh(b){return b.id.indexOf('ph')===0}
 function edInit(b){
   if(b.id==='car'){b.w=Math.min(415,AW-2*AM-2*188);b.h=b.w*b.ar;if(b.h>560){b.h=560;b.w=b.h/b.ar}}
   else if(b.id==='xw'){b.w=540;b.h=b.w*b.ar}
-  else if(b.t==='txt'){b.w=180;b.h=0;b._lay=null}
+  else if(b.t==='txt'){b.w=180;b.h=0;b._lay=null;b._lk=null}
   else{b.w=110;b.h=110}}
+/* ---- controllo coordinate sul foglio A0 (AW × AH mm, margine AM) ----
+   mode 'usable': area utile = dentro il margine e sotto l’intestazione (ED.top)
+   mode 'sheet' : basta stare dentro il foglio (usato durante il trascinamento libero)
+   Sistema posizione e misure: mai fuori foglio, mai invisibile, mai NaN. Restituisce true se ha cambiato qualcosa. */
+function edArea(mode){return mode==='usable'?{x0:AM,y0:ED.top,x1:AW-AM,y1:AH-AM}:{x0:0,y0:0,x1:AW,y1:AH}}
+function edNorm(b,mode){
+  var A=edArea(mode),aw=A.x1-A.x0,ah=A.y1-A.y0,ch=false;
+  if(![b.x,b.y,b.w,b.h].every(isFinite)||b.w<=0||(b.t==='img'&&b.h<=0)){edInit(b);ch=true;if(!isFinite(b.x))b.x=A.x0;if(!isFinite(b.y))b.y=A.y0}
+  if(b.t==='txt'){
+    var w=clampv(b.w,40,Math.max(40,aw));if(w!==b.w){b.w=w;ch=true}
+    b.h=edText(b).h}
+  else{
+    var s=Math.max(1,15/b.w,15/b.h);if(s>1){b.w*=s;b.h*=s;ch=true}
+    s=Math.min(1,aw/b.w,ah/b.h);if(s<1){b.w*=s;b.h*=s;ch=true}}
+  var nx=clampv(b.x,A.x0,A.x1-b.w),ny=clampv(b.y,A.y0,A.y1-b.h);
+  if(Math.abs(nx-b.x)>.001||Math.abs(ny-b.y)>.001){b.x=nx;b.y=ny;ch=true}
+  return ch}
 /* nessuna sovrapposizione: ogni posizione va controllata */
 function edOKr(ex,x,y,w,h){
   if(x<AM-.01||y<ED.top-.01||x+w>AW-AM+.01||y+h>AH-AM+.01)return false;
@@ -1041,18 +1631,23 @@ function edPref(b,w,h){var car=edFind('car'),top=ED.top;
   if(b.id==='vt')return[AW-AM-w/2,top+h/2];
   if(b.id==='xw'){var cy=car&&car.vis?car.y+car.h+16:top;return[AW/2,cy+h/2]}
   var i=ED.blocks.filter(isPh).indexOf(b);return[AM+w/2+(i%6)*(w+8),AH-AM-h/2-Math.floor(i/6)*(h+8)]}
-function edAdd(b,cx,cy){
+function edAdd(b,cx,cy,force){
   var w0=b.w,h0=b.h,tries=[];
-  if(b.t==='txt'){[w0,180,230,280,340,420,520,640].forEach(function(w){if(tries.indexOf(w)<0)tries.push(w)})}
+  if(b.t==='txt'){[w0,180,230,280,340,420,520,640].forEach(function(w){if(w>=40&&tries.indexOf(w)<0)tries.push(w)})}
   else{var mn=isPh(b)?70:150;[1,.88,.76,.66,.58,.5].forEach(function(f){if(w0*f>=mn-.01)tries.push(f)})}
   for(var i=0;i<tries.length;i++){
     if(b.t==='txt'){b.w=tries[i];b.h=edText(b).h}
     else{b.w=w0*tries[i];b.h=b.fit==='contain'?b.w*b.ar:h0*tries[i]}
     var pr=cx==null?edPref(b,b.w,b.h):[cx,cy],sp=edSpot(b,b.w,b.h,pr[0],pr[1]);
     if(sp){b.x=sp.x;b.y=sp.y;b.vis=true;ED.sel=b.id;return b.t==='img'&&tries[i]<1?'reduced':'ok'}}
-  b.w=w0;b.h=h0;if(b.t==='txt')b._lay=null;
-  return'fail'}
-function edMsg(b,r){if(r==='fail')toast('Non c’è spazio per «'+b.label+'» senza sovrapporre altro: togli o riduci qualcosa.');else if(r==='reduced')toast('«'+b.label+'» è stata rimpicciolita per farla entrare.')}
+  b.w=w0;b.h=h0;if(b.t==='txt'){b._lay=null;b._lk=null}
+  if(!force)return'fail';
+  /* nessun posto libero: l’elemento entra lo stesso (nell’area utile) e i controlli segnalano la sovrapposizione */
+  if(b.t==='txt')b.h=edText(b).h;
+  var q=cx==null?edPref(b,b.w,b.h):[cx,cy];
+  b.x=q[0]-b.w/2;b.y=q[1]-b.h/2;b.vis=true;edNorm(b,'usable');ED.sel=b.id;
+  return'overlap'}
+function edMsg(b,r){if(r==='fail')toast('Non c’è spazio per «'+b.label+'» senza sovrapporre altro: togli o riduci qualcosa.');else if(r==='overlap')toast('«'+b.label+'» è stata aggiunta ma si sovrappone ad altri elementi: spostala o ridimensionala.');else if(r==='reduced')toast('«'+b.label+'» è stata rimpicciolita per farla entrare.')}
 function edAutoAll(){
   var order=['car','xw','hz','vt'].map(edFind).filter(Boolean).concat(ED.blocks.filter(isPh)),skip=[],red=[];
   ED.blocks.forEach(function(b){b.vis=false;edInit(b)});
@@ -1061,8 +1656,16 @@ function edAutoAll(){
   if(skip.length)toast('Non c’era spazio per: '+skip.join(', ')+'. Sono rimasti fuori dalla pagina.');
   else if(red.length)toast('Per farli entrare ho rimpicciolito: '+red.join(', ')+'.');
 }
-function edEnter(){edSync();edLayoutPage();edRender()}
-function edLayoutPage(){var st=$('edStage'),w=Math.max(280,(st.clientWidth-28)*ED.zoom);$('edPage').style.width=w+'px'}
+function edEnter(){edSync();edUI();edLayoutPage();edRender()}
+function edLayoutPage(){
+  var st=$('edStage'),pg=$('edPage');
+  // Dimensione adattiva: l'intero foglio A0 rimane visibile senza scrollbar interne.
+  // I controlli zoom esistenti continuano a funzionare sul formato adattato.
+  var availableW=Math.max(160,st.clientWidth-28);
+  var availableH=Math.max(260,window.innerHeight-230);
+  var fittedW=Math.min(availableW,availableH*841/1189);
+  pg.style.width=Math.max(120,fittedW*ED.zoom)+'px';
+}
 function edSrc(b){var X=pap.xw;if(b.id==='car')return pap.car.src;if(b.id==='xw')return ED.ver?X.src1:(X.src0||X.src1);var p=pap.photos.filter(function(q){return q.id===b.id})[0];return p?p.src:''}
 function edRender(){
   var pg=$('edPage'),L=$('edLayer'),k=pg.clientWidth/AW;ED.k=k;
@@ -1072,9 +1675,10 @@ function edRender(){
     if(!b.vis){if(el)el.remove();return}
     ids[b.id]=1;
     if(b.t==='txt')b.h=edText(b).h;
-    if(!el){el=document.createElement('div');el.dataset.id=b.id;el.className='eb '+b.t;el.innerHTML=(b.t==='img'?'<img alt="">':'<div class="tx"></div>')+'<i class="rs '+(b.t==='img'?'se':'e')+'"></i>';L.appendChild(el)}
+    if(!el){el=document.createElement('div');el.dataset.id=b.id;el.className='eb '+b.t;
+      el.innerHTML=(b.t==='img'?'<img alt="">':'<div class="tx"></div>')+(b.t==='img'?['nw','n','ne','e','se','s','sw','w']:['w','e']).map(function(h){return'<i class="rs '+h+'" data-h="'+h+'"></i>'}).join('');L.appendChild(el)}
     el.style.left=b.x*k+'px';el.style.top=b.y*k+'px';el.style.width=b.w*k+'px';el.style.height=b.h*k+'px';
-    if(b.t==='img'){var im=el.firstChild,sr=edSrc(b);if(el._src!==sr){el._src=sr;im.src=sr}im.style.objectFit=b.fit}
+    if(b.t==='img'){var im=el.firstChild,sr=edSrc(b);if(el._src!==sr){el._src=sr;im.src=sr}im.style.objectFit=b.fit;el.classList.toggle('tiny',Math.min(b.w,b.h)*k<56)}
     else{var lay=b._lay;if(el._lay!==lay||el._k!==k){el._lay=lay;el._k=k;
       el.firstChild.innerHTML=lay.lines.map(function(l){var st='top:'+l.y*k+'px;font-size:'+l.f*k+'px;line-height:'+l.f*1.3*k+'px;'+(l.bold?'font-weight:700;':'')+(l.c?'left:0;width:100%;text-align:center':'left:'+2*k+'px');return'<div class="tl" style="'+st+'">'+esc(l.t)+'</div>'}).join('')}}
     el.classList.toggle('sel',ED.sel===b.id);
@@ -1083,17 +1687,24 @@ function edRender(){
   edChecks();edList();edSelUI();
 }
 function edPos(b){var el=$('edLayer').querySelector('[data-id="'+b.id+'"]');if(el){el.style.left=b.x*ED.k+'px';el.style.top=b.y*ED.k+'px'}}
+/* controlli: segnalano, non impediscono. Rosso = fuori foglio / sovrapposizione / parola che sborda; arancio = margine o intestazione */
 function edChecks(){
-  var vis=ED.blocks.filter(function(b){return b.vis}),msg=[];
-  vis.forEach(function(b){b._bad=false});
+  var vis=ED.blocks.filter(function(b){return b.vis}),msg=[],T=.5;
+  vis.forEach(function(b){b._bad=false;b._warn=false});
   vis.forEach(function(b){
-    if(b.x<-.5||b.y<-.5||b.x+b.w>AW+.5||b.y+b.h>AH+.5){b._bad=true;msg.push(b.label+' esce dalla pagina.')}
-    else if(b.y<ED.top-3){b._bad=true;msg.push(b.label+' invade la parte superiore.')}});
+    var r=b.x+b.w,bt=b.y+b.h;
+    if(b.x<-T||b.y<-T||r>AW+T||bt>AH+T){b._bad=true;msg.push({t:b.label+' esce dal foglio A0 ('+AW+' × '+AH+' mm).'})}
+    else if(b.y<ED.top-T){b._warn=true;msg.push({t:b.label+' invade l’intestazione: l’area utile parte a '+Math.round(ED.top)+' mm dall’alto.',w:1})}
+    else if(b.x<AM-T||r>AW-AM+T||bt>AH-AM+T){b._warn=true;msg.push({t:b.label+' invade il margine di '+AM+' mm.',w:1})}
+    if(b.t==='txt'){var lay=edText(b),maxW=b.w-4;
+      if(lay.lines.some(function(l){return tw(l.t,l.bold?'bold':'',l.f,'sans')>maxW+.3})){b._bad=true;msg.push({t:b.label+': una riga è più larga del blocco. Allarga il blocco o riduci il carattere.'})}}});
   for(var i=0;i<vis.length;i++)for(var j=i+1;j<vis.length;j++){var a=vis[i],c=vis[j];
     var ox=Math.min(a.x+a.w,c.x+c.w)-Math.max(a.x,c.x),oy=Math.min(a.y+a.h,c.y+c.h)-Math.max(a.y,c.y);
-    if(ox>1&&oy>1){a._bad=c._bad=true;msg.push(a.label+' e '+c.label+' si sovrappongono.')}}
-  $('edChecks').innerHTML=msg.length?msg.slice(0,8).map(function(m){return'<div class="wn">⚠ '+esc(m)+'</div>'}).join(''):'<div>✓ Nulla esce dalla pagina e nulla si sovrappone.</div>';
-  vis.forEach(function(b){var el=$('edLayer').querySelector('[data-id="'+b.id+'"]');if(el)el.classList.toggle('bad',!!b._bad)});
+    if(ox>1&&oy>1){a._bad=c._bad=true;msg.push({t:a.label+' e '+c.label+' si sovrappongono.'})}}
+  var html=msg.slice(0,8).map(function(m){return'<div class="wn'+(m.w?' w':'')+'">⚠ '+esc(m.t)+'</div>'}).join('');
+  if(msg.length>8)html+='<div class="wn">…e altri '+(msg.length-8)+' avvisi.</div>';
+  $('edChecks').innerHTML=msg.length?html:'<div>✓ Tutto nell’area utile del foglio e nessuna sovrapposizione.</div>';
+  vis.forEach(function(b){var el=$('edLayer').querySelector('[data-id="'+b.id+'"]');if(el){el.classList.toggle('bad',!!b._bad);el.classList.toggle('warn',!b._bad&&!!b._warn)}});
 }
 function edList(){
   $('edList').innerHTML=ED.blocks.map(function(b){return'<div class="edrow'+(ED.sel===b.id?' on':'')+(b.vis?'':' off')+'" data-id="'+b.id+'"><span class="gr">'+(b.vis?'':'⠿')+'</span><span>'+esc(b.label)+'</span><small>'+(b.vis?Math.round(b.w)+' × '+Math.round(b.h)+' mm':'fuori pagina')+'</small><button type="button" class="lnk">'+(b.vis?'Togli':'Aggiungi')+'</button></div>'}).join('')||'<div class="hint">Nessun elemento da montare.</div>';
@@ -1102,8 +1713,15 @@ function edList(){
 function edSelUI(){
   var b=ED.sel&&edFind(ED.sel);$('edSel').classList.toggle('hide',!b);if(!b)return;
   $('edSelT').textContent=b.label;
-  var photo=b.id.indexOf('ph')===0;$('edFit').classList.toggle('hide',!photo);
+  $('edSelXY').textContent='x '+Math.round(b.x)+' · y '+Math.round(b.y)+' · '+Math.round(b.w)+' × '+Math.round(b.h)+' mm';
+  var photo=isPh(b),img=b.t==='img';
+  $('edFit').classList.toggle('hide',!img);
   if(photo)$('edFit').textContent=b.fit==='cover'?'Mostra intera':'Ritaglia';
+  else if(img)$('edFit').textContent='Proporzioni originali';
+  var tx=b.t==='txt';$('edBFs').classList.toggle('hide',!tx);
+  if(tx){var fs=edFS(b);$('edBFsR').value=fs;if(document.activeElement!==$('edBFsN'))$('edBFsN').value=fs;
+    [].forEach.call($('edBFq').children,function(x){x.classList.toggle('on',x.dataset.f===''?!(b.fs>0):(+x.dataset.f===b.fs))});
+    $('edBFsO').textContent=b.fs>0?'':'Ora usa la dimensione predefinita ('+ED.fs+' pt).'}
 }
 function edSelect(id){ED.sel=id;[].forEach.call($('edLayer').children,function(el){el.classList.toggle('sel',el.dataset.id===id)});edList();edSelUI()}
 function edCands(ex){var xs=[AM,AW/2,AW-AM],ys=[ED.top,AH-AM];ED.blocks.forEach(function(o){if(o===ex||!o.vis)return;xs.push(o.x,o.x+o.w,o.x+o.w/2);ys.push(o.y,o.y+o.h,o.y+o.h/2)});return{xs:xs,ys:ys}}
@@ -1112,13 +1730,13 @@ function edSnap(b,nx,ny){
   [nx,nx+b.w/2,nx+b.w].forEach(function(e){c.xs.forEach(function(v){var d=v-e;if(Math.abs(d)<mx){mx=Math.abs(d);dx=d;gx=v}})});
   [ny,ny+b.h/2,ny+b.h].forEach(function(e){c.ys.forEach(function(v){var d=v-e;if(Math.abs(d)<my){my=Math.abs(d);dy=d;gy=v}})});
   return{x:nx+(dx||0),y:ny+(dy||0),gx:gx,gy:gy}}
-function edSnapR(b,x0,w){var c=edCands(b),th=7/ED.k,best=th,r=x0+w;c.xs.forEach(function(v){var d=v-(x0+w);if(Math.abs(d)<best){best=Math.abs(d);r=v}});return r-x0}
+function edSnapV(arr,v,th){var best=th,r=v;arr.forEach(function(a){var d=Math.abs(a-v);if(d<best){best=d;r=a}});return r}
 function edGuides(s){var G=$('edGuides'),k=ED.k;G.innerHTML=s?(s.gx!=null?'<div class="egv" style="left:'+s.gx*k+'px"></div>':'')+(s.gy!=null?'<div class="egh" style="top:'+s.gy*k+'px"></div>':''):''}
 $('edLayer').addEventListener('pointerdown',function(e){
   var el=e.target.closest('.eb');if(!el){edSelect(null);return}
   var b=edFind(el.dataset.id);if(!b)return;
   var rs=e.target.closest('.rs');edSelect(b.id);
-  ED.drag={id:b.id,mode:rs?(rs.classList.contains('e')?'e':'se'):'move',sx:e.clientX,sy:e.clientY,x:b.x,y:b.y,w:b.w,h:b.h};
+  ED.drag={id:b.id,mode:rs?rs.dataset.h:'move',sx:e.clientX,sy:e.clientY,x:b.x,y:b.y,w:b.w,h:b.h};
   e.preventDefault()});
 var ldrag=null;
 $('edList').addEventListener('pointerdown',function(e){var r=e.target.closest('.edrow');if(!r||e.target.closest('button'))return;var b=edFind(r.dataset.id);if(!b||b.vis)return;ldrag={id:b.id,moved:false,sx:e.clientX,sy:e.clientY};e.preventDefault()});
@@ -1128,39 +1746,172 @@ document.addEventListener('pointermove',function(e){
     if(ldrag.moved){g.style.left=e.clientX+14+'px';g.style.top=e.clientY+14+'px';$('edStage').classList.toggle('drop',edOver(e))}return}
   var d=ED.drag;if(!d)return;var b=edFind(d.id);if(!b)return;var k=ED.k,dx=(e.clientX-d.sx)/k,dy=(e.clientY-d.sy)/k;
   if(d.mode==='move'){
-    var tx=Math.min(Math.max(d.x+dx,AM),AW-AM-b.w),ty=Math.min(Math.max(d.y+dy,ED.top),AH-AM-b.h);
-    var s=edSnap(b,tx,ty),c=[[s.x,s.y],[s.x,b.y],[b.x,s.y]];
-    for(var i=0;i<c.length;i++){if(edOKr(b,c[i][0],c[i][1],b.w,b.h)){b.x=c[i][0];b.y=c[i][1];break}}
-    edPos(b);edGuides(s)}
-  else{var ow=b.w,oh=b.h,nw,nh;
-    if(d.mode==='e'){nw=Math.max(60,edSnapR(b,d.x,d.w+dx));b.w=nw;nh=edText(b).h}
-    else{nw=Math.max(20,edSnapR(b,d.x,d.w+dx));nh=b.fit==='contain'?nw*b.ar:Math.max(20,d.h+dy);b.w=nw}
-    if(edOKr(b,b.x,b.y,nw,nh)){b.w=nw;b.h=nh}else{b.w=ow;b.h=oh}
+    /* spostamento libero: si resta solo dentro il foglio; margini e sovrapposizioni vengono segnalati */
+    var s=edSnap(b,d.x+dx,d.y+dy);
+    b.x=clampv(s.x,0,AW-b.w);b.y=clampv(s.y,0,AH-b.h);
+    edPos(b);edGuides(s);edChecks();edSelUI()}
+  else{
+    var m=d.mode,hE=m.indexOf('e')>=0,hW=m.indexOf('w')>=0,hS=m.indexOf('s')>=0,hN=m.indexOf('n')>=0,
+        c=edCands(b),th=7/k,l=d.x,t=d.y,r=d.x+d.w,bt=d.y+d.h,w,h;
+    if(b.t==='txt'){
+      /* testi: si regola la larghezza, l’altezza segue il contenuto */
+      if(hE)r=edSnapV(c.xs,r+dx,th);else if(hW)l=edSnapV(c.xs,l+dx,th);
+      w=clampv(r-l,40,AW);if(hW)l=d.x+d.w-w;
+      b.x=l;b.w=w;b.h=edText(b).h}
+    else{
+      /* immagini: proporzioni bloccate per caricatura e cruciverba, libere per le foto; Maiusc inverte */
+      var lock=(b.fit==='contain')!==!!e.shiftKey;
+      if(lock){
+        var rw=d.w+(hE?dx:hW?-dx:0),rh=d.h+(hS?dy:hN?-dy:0),sc;
+        if((hE||hW)&&(hS||hN))sc=Math.max(rw/d.w,rh/d.h);else if(hE||hW)sc=rw/d.w;else sc=rh/d.h;
+        sc=Math.max(sc,15/d.w,15/d.h);sc=Math.min(sc,AW/d.w,AH/d.h);
+        w=d.w*sc;h=d.h*sc;
+        l=hW?d.x+d.w-w:hE?d.x:d.x+(d.w-w)/2;
+        t=hN?d.y+d.h-h:hS?d.y:d.y+(d.h-h)/2}
+      else{
+        if(hE)r=edSnapV(c.xs,d.x+d.w+dx,th);if(hW)l=edSnapV(c.xs,d.x+dx,th);
+        if(hS)bt=edSnapV(c.ys,d.y+d.h+dy,th);if(hN)t=edSnapV(c.ys,d.y+dy,th);
+        w=clampv(r-l,15,AW);h=clampv(bt-t,15,AH);
+        l=hW?d.x+d.w-w:d.x;t=hN?d.y+d.h-h:d.y}
+      b.x=l;b.y=t;b.w=w;b.h=h}
     edRender()}});
 document.addEventListener('pointerup',function(e){
   if(ldrag){var l=ldrag;ldrag=null;$('edGhost').classList.add('hide');$('edStage').classList.remove('drop');
-    if(l.moved&&edOver(e)){var b=edFind(l.id),r=$('edPage').getBoundingClientRect(),res=edAdd(b,(e.clientX-r.left)/ED.k,(e.clientY-r.top)/ED.k);edMsg(b,res);edRender()}return}
+    if(l.moved&&edOver(e)){var b=edFind(l.id),r=$('edPage').getBoundingClientRect(),res=edAdd(b,(e.clientX-r.left)/ED.k,(e.clientY-r.top)/ED.k,true);edMsg(b,res);edRender()}return}
   if(ED.drag){ED.drag=null;edGuides(null);edRender()}});
+document.addEventListener('pointercancel',function(){if(ED.drag){ED.drag=null;edGuides(null);edRender()}});
 $('edLayer').addEventListener('click',function(e){});
 document.addEventListener('keydown',function(e){
-  if(state.page!==6||pap.step!==5||!ED.sel)return;if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;
+  if(state.page!==6||pap.step!==5||!ED.sel)return;if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;
   var b=edFind(ED.sel),st=e.shiftKey?10:1,m={ArrowLeft:[-st,0],ArrowRight:[st,0],ArrowUp:[0,-st],ArrowDown:[0,st]}[e.key];if(!b||!m)return;
-  e.preventDefault();if(edOKr(b,b.x+m[0],b.y+m[1],b.w,b.h)){b.x+=m[0];b.y+=m[1];edPos(b);edChecks()}});
+  e.preventDefault();b.x=clampv(b.x+m[0],0,AW-b.w);b.y=clampv(b.y+m[1],0,AH-b.h);edPos(b);edChecks();edSelUI()});
 $('edList').onclick=function(e){var r=e.target.closest('.edrow');if(!r)return;var b=edFind(r.dataset.id);if(!b)return;
-  if(e.target.closest('button')){if(b.vis){b.vis=false;if(ED.sel===b.id)ED.sel=null}else{edMsg(b,edAdd(b))}edRender();return}
+  if(e.target.closest('button')){if(b.vis){b.vis=false;if(ED.sel===b.id)ED.sel=null}else{edMsg(b,edAdd(b,null,null,true))}edRender();return}
   if(b.vis)edSelect(b.id)};
-$('edCtr').onclick=function(){var b=edFind(ED.sel);if(!b)return;b.x=(AW-b.w)/2;edRender()};
-$('edFit').onclick=function(){var b=edFind(ED.sel);if(!b)return;if(b.fit==='cover'){b.fit='contain';b.h=b.w*b.ar}else b.fit='cover';edRender()};
-$('edFs').oninput=function(){var old=ED.fs;ED.fs=+this.value;
-  ED.blocks.forEach(function(b){if(b.t==='txt')b._lay=null});
-  var bad=ED.blocks.some(function(b){if(!(b.vis&&b.t==='txt'))return false;b.h=edText(b).h;return!edOKr(b,b.x,b.y,b.w,b.h)});
-  if(bad){ED.fs=old;this.value=old;ED.blocks.forEach(function(b){if(b.t==='txt'){b._lay=null;if(b.vis)b.h=edText(b).h}});toast('Con questa dimensione il testo non entra senza sovrapporsi: togli o riduci qualcosa.')}
+$('edCtr').onclick=function(){var b=edFind(ED.sel);if(!b)return;b.x=clampv((AW-b.w)/2,0,AW-b.w);edRender()};
+$('edFit').onclick=function(){var b=edFind(ED.sel);if(!b||b.t!=='img')return;
+  if(!isPh(b)){b.h=b.w*b.ar;edRender();return}
+  if(b.fit==='cover'){b.fit='contain';b.h=b.w*b.ar}else b.fit='cover';edRender()};
+/* carattere globale (predefinito per i blocchi senza dimensione propria): nessun rollback, l’ingombro si aggiorna e i controlli avvisano */
+$('edFs').oninput=function(){ED.fs=+this.value;
+  ED.blocks.forEach(function(b){if(b.t==='txt'&&!(b.fs>0)){b._lay=null;b._lk=null}});
   $('edFsV').textContent=ED.fs+' pt';edRender()};
+/* carattere del singolo blocco di testo: da 6 a 96 pt */
+function edSetFs(b,v){
+  if(v==null)delete b.fs;else b.fs=Math.round(clampv(v,6,96)*2)/2;
+  b._lay=null;b._lk=null;if(b.vis)b.h=edText(b).h;edRender()}
+function edSelTxt(){var b=ED.sel&&edFind(ED.sel);return b&&b.t==='txt'?b:null}
+$('edBFsR').oninput=function(){var b=edSelTxt();if(b)edSetFs(b,+this.value)};
+$('edBFsN').oninput=function(){var b=edSelTxt(),v=parseFloat(this.value);if(!b||!isFinite(v)||v<6)return;edSetFs(b,v)};
+$('edBFsN').onchange=function(){var b=edSelTxt();if(!b)return;var v=parseFloat(this.value);if(!isFinite(v)){this.value=edFS(b);return}edSetFs(b,v);this.value=edFS(b)};
+$('edBFq').onclick=function(e){var x=e.target.closest('button');if(!x)return;var b=edSelTxt();if(!b)return;edSetFs(b,x.dataset.f===''?null:+x.dataset.f)};
+$('edHdr').oninput=function(e){var r=e.target.closest('[data-k]');if(!r)return;ED.hdr[r.dataset.k]=+r.value/100;r.nextElementSibling.textContent=r.value+'%';edHdrApply();edRender()};
+$('edHdrR').onclick=function(){ED.hdr=edHdrClean();edUI();edRender()};
 $('edVer').onclick=function(e){var b=e.target.closest('[data-v]');if(!b)return;ED.ver=+b.dataset.v;[].forEach.call($('edVer').children,function(x){x.classList.toggle('on',x===b)});edRender()};
 $('edAuto').onclick=function(){if(ED.blocks.some(function(b){return b.vis}))openModal('Disporre tutto in automatico?','Gli elementi già nella pagina verranno riposizionati e le modifiche fatte a mano andranno perse. Se non c’è spazio per tutto, quello che non entra resta fuori (le foto per prime).','Disponi',edAutoAll);else edAutoAll()};
 function edZoom(f){ED.zoom=Math.max(.5,Math.min(3,f));edLayoutPage();edRender()}
 $('edZi').onclick=function(){edZoom(ED.zoom*1.25)};$('edZo').onclick=function(){edZoom(ED.zoom*.8)};$('edZf').onclick=function(){edZoom(1)};
 window.addEventListener('resize',function(){if(state.page===6&&pap.step===5){edLayoutPage();edRender()}});
+
+
+/* ---------- modelli di montaggio (localStorage) ---------- */
+var MD_KEY='cruciverbaStudio.modelliPapiro.v1',mdSel=null;
+function mdId(){return'm'+Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+function mdNum(v,lo,hi,d){v=+v;return isFinite(v)?Math.min(hi,Math.max(lo,v)):d}
+function mdClean(m){
+  if(!m||typeof m!=='object'||!m.data||!Array.isArray(m.data.blocks))return null;
+  var bl=[];
+  m.data.blocks.slice(0,80).forEach(function(b){if(!b||typeof b.id!=='string')return;
+    var o={id:b.id.slice(0,32),t:b.t==='txt'?'txt':'img',vis:!!b.vis,x:mdNum(b.x,-AW,2*AW,AM),y:mdNum(b.y,-AH,2*AH,AM),w:mdNum(b.w,1,2*AW,100),h:mdNum(b.h,0,2*AH,100),fit:b.fit==='cover'?'cover':'contain'};
+    if(b.fs>0)o.fs=mdNum(b.fs,6,96,15);bl.push(o)});
+  return{id:String(m.id||mdId()).slice(0,40),name:String(m.name||'Modello').trim().slice(0,60)||'Modello',created:m.created||new Date().toISOString(),updated:m.updated||new Date().toISOString(),
+    data:{fs:mdNum(m.data.fs,6,96,15),ver:m.data.ver?1:0,hdr:edHdrClean(m.data.hdr),blocks:bl}}}
+function mdLoad(){try{var o=JSON.parse(localStorage.getItem(MD_KEY)||'null');if(o&&Array.isArray(o.models))return o.models.map(mdClean).filter(Boolean)}catch(e){}return[]}
+function mdStore(list){try{localStorage.setItem(MD_KEY,JSON.stringify({v:1,models:list}));return true}catch(e){toast('Non riesco a salvare i modelli in questo browser (spazio pieno o archiviazione bloccata).');return false}}
+function mdCapture(){
+  function r(v){return Math.round(v*10)/10}
+  return{fs:ED.fs,ver:ED.ver,hdr:Object.assign({},ED.hdr),blocks:ED.blocks.map(function(b){var o={id:b.id,t:b.t,vis:!!b.vis,x:r(b.x),y:r(b.y),w:r(b.w),h:r(b.h),fit:b.fit||'contain'};if(b.fs>0)o.fs=b.fs;return o})}}
+function mdCur(){var L=mdLoad();for(var i=0;i<L.length;i++)if(L[i].id===mdSel)return L[i];return null}
+function mdRender(){
+  var L=mdLoad(),s=$('mdSel');
+  s.innerHTML='<option value="">— scegli un modello —</option>'+L.map(function(m){return'<option value="'+esc(m.id)+'">'+esc(m.name)+'</option>'}).join('');
+  if(mdSel&&!L.some(function(m){return m.id===mdSel}))mdSel=null;
+  s.value=mdSel||'';
+  ['mdApply','mdUpd','mdRen','mdDel'].forEach(function(id){$(id).disabled=!mdSel});
+  $('mdExp').disabled=!L.length}
+function edUI(){
+  Object.keys(ED.hdr).forEach(function(k){var r=document.querySelector('#edHdr [data-k="'+k+'"]');if(r){r.value=Math.round(ED.hdr[k]*100);r.nextElementSibling.textContent=Math.round(ED.hdr[k]*100)+'%'}});
+  edHdrApply();
+  $('edFs').value=ED.fs;$('edFsV').textContent=ED.fs+' pt';
+  [].forEach.call($('edVer').children,function(x){x.classList.toggle('on',+x.dataset.v===ED.ver)})}
+/* applica un modello al papiro attuale: i blocchi si abbinano per id (car, xw, hz, vt) o per ordine (foto) */
+function mdApply(m){
+  var bl=m.data.blocks,phM=bl.filter(function(x){return x.t==='img'&&x.id.indexOf('ph')===0}),
+      phC=ED.blocks.filter(isPh),usedM={},extra=[],hid=[],added=[],full=[];
+  ED.fs=m.data.fs;ED.ver=m.data.ver;ED.hdr=edHdrClean(m.data.hdr);edHdrApply();
+  ED.blocks.forEach(function(b){
+    var s=isPh(b)?phM[phC.indexOf(b)]:bl.filter(function(x){return x.id===b.id&&x.t===b.t})[0];
+    if(!s){b.vis=false;extra.push(b);return}
+    usedM[s.id]=1;
+    if(s.fs>0)b.fs=s.fs;else delete b.fs;
+    b._lay=null;b._lk=null;
+    if(isPh(b))b.fit=s.fit;
+    if(b.t==='txt'){b.x=s.x;b.y=s.y;b.w=Math.max(40,s.w);b.h=edText(b).h}
+    else if(b.fit==='contain'){
+      /* l’immagine sta nello spazio del modello, mantenendo le sue proporzioni */
+      var w=Math.min(s.w,s.h/b.ar),h=w*b.ar;b.w=w;b.h=h;b.x=s.x+(s.w-w)/2;b.y=s.y+(s.h-h)/2}
+    else{b.x=s.x;b.y=s.y;b.w=s.w;b.h=s.h}
+    b.vis=!!s.vis;
+    if(b.vis)edNorm(b,'usable')});
+  /* elementi del papiro che il modello non prevede: si prova a metterli in uno spazio libero */
+  var tpl=phM[phM.length-1];
+  extra.forEach(function(b){
+    if(isPh(b)&&tpl){b.fit=tpl.fit;b.w=tpl.w;b.h=tpl.fit==='contain'?tpl.w*b.ar:tpl.h}else edInit(b);
+    var r=edAdd(b);if(r==='fail')full.push(b.label);else added.push(b.label)});
+  var lost=bl.filter(function(x){return!usedM[x.id]}).length;
+  ED.sel=null;edUI();edRender();
+  var n=['Modello «'+m.name+'» applicato.'];
+  if(added.length)n.push('Aggiunti in automatico: '+added.join(', ')+'.');
+  if(full.length)n.push('Non c’era posto per: '+full.join(', ')+'.');
+  if(lost)n.push(lost+(lost===1?' elemento del modello non ha':' elementi del modello non hanno')+' un corrispondente in questo papiro.');
+  toast(n.join(' '))}
+function mdUniqueName(n,L){var base=n,i=2;while(L.some(function(m){return m.name.toLowerCase()===n.toLowerCase()}))n=base+' ('+i++ +')';return n}
+$('mdSel').onchange=function(){mdSel=this.value||null;mdRender()};
+$('mdNew').onclick=function(){
+  if(!ED.blocks.some(function(b){return b.vis}))return toast('Metti almeno un elemento nella pagina prima di salvare un modello.');
+  var L=mdLoad();
+  askName('Nome del modello','Modello '+(L.length+1),function(n){
+    var L2=mdLoad(),i=-1;L2.forEach(function(m,k){if(m.name.toLowerCase()===n.toLowerCase())i=k});
+    var save=function(){var L3=mdLoad(),now=new Date().toISOString(),j=-1;L3.forEach(function(m,k){if(m.name.toLowerCase()===n.toLowerCase())j=k});
+      var o={id:j>=0?L3[j].id:mdId(),name:n,created:j>=0?L3[j].created:now,updated:now,data:mdCapture()};
+      if(j>=0)L3[j]=o;else L3.push(o);
+      if(mdStore(L3)){mdSel=o.id;mdRender();toast('Modello «'+n+'» salvato.')}};
+    if(i>=0)openModal('Sostituire il modello?','Esiste già un modello chiamato «'+n+'»: verrà sostituito con la disposizione attuale.','Sostituisci',save);else save()})};
+$('mdApply').onclick=function(){var m=mdCur();if(!m)return;
+  if(ED.blocks.some(function(b){return b.vis}))openModal('Applicare il modello?','Gli elementi nella pagina verranno spostati e ridimensionati secondo «'+m.name+'»: le modifiche fatte a mano andranno perse.','Applica',function(){var c=mdCur();if(c)mdApply(c)});
+  else mdApply(m)};
+$('mdUpd').onclick=function(){var m=mdCur();if(!m)return;
+  if(!ED.blocks.some(function(b){return b.vis}))return toast('La pagina è vuota: non c’è nulla da salvare nel modello.');
+  openModal('Aggiornare il modello?','Il modello «'+m.name+'» verrà sostituito con la disposizione attuale.','Aggiorna',function(){var L=mdLoad();for(var i=0;i<L.length;i++)if(L[i].id===mdSel){L[i].data=mdCapture();L[i].updated=new Date().toISOString();if(mdStore(L))toast('Modello aggiornato.');break}})};
+$('mdRen').onclick=function(){var m=mdCur();if(!m)return;
+  askName('Rinomina il modello',m.name,function(n){var L=mdLoad();
+    if(L.some(function(x){return x.id!==mdSel&&x.name.toLowerCase()===n.toLowerCase()}))return toast('Esiste già un modello con questo nome.');
+    for(var i=0;i<L.length;i++)if(L[i].id===mdSel){L[i].name=n;L[i].updated=new Date().toISOString();break}
+    if(mdStore(L)){mdRender();toast('Modello rinominato.')}})};
+$('mdDel').onclick=function(){var m=mdCur();if(!m)return;
+  openModal('Eliminare il modello?','Il modello «'+m.name+'» verrà eliminato da questo browser.','Elimina',function(){var L=mdLoad().filter(function(x){return x.id!==mdSel});if(mdStore(L)){mdSel=null;mdRender();toast('Modello eliminato.')}})};
+$('mdExp').onclick=function(){var L=mdLoad();if(!L.length)return;
+  dl(new Blob([JSON.stringify({v:1,tipo:'modelli-papiro',foglio:{w:AW,h:AH,margine:AM},models:L},null,1)],{type:'application/json'}),'modelli-papiro.json')};
+$('mdImp').onclick=function(){$('mdFile').click()};
+$('mdFile').onchange=function(){var f=this.files[0];this.value='';if(!f)return;
+  var r=new FileReader();r.onload=function(){
+    try{var o=JSON.parse(r.result),arr=Array.isArray(o)?o:Array.isArray(o.models)?o.models:[o],L=mdLoad(),n=0;
+      arr.forEach(function(x){var c=mdClean(x);if(!c)return;c.id=mdId();c.name=mdUniqueName(c.name,L);L.push(c);n++});
+      if(!n)return toast('Il file non contiene modelli validi.');
+      if(mdStore(L)){mdRender();toast(n===1?'Importato 1 modello.':'Importati '+n+' modelli.')}
+    }catch(e){toast('Il file non è un elenco di modelli valido.')}};
+  r.readAsText(f)};
+mdRender();
 
 /* ---------- PDF A0 del papiro ---------- */
 function prepImg(src,dw,dh,fit,png){
@@ -1182,8 +1933,8 @@ async function papPdf(sol){
       var fam=o.fam==='serif'?'times':'helvetica';doc.setFontSize(o.f/.3528);doc.setTextColor(o.color[0],o.color[1],o.color[2]);
       if(o.toks){var x=AW/2-o.w/2;o.toks.forEach(function(k){doc.setFont(fam,k.s==='italic'?'italic':'normal');doc.text(k.t,x,o.y);x+=tw(k.t,k.s,o.f,'sans')+o.sp})}
       else{doc.setFont(fam,o.st==='bold'?'bold':o.st==='italic'?'italic':'normal');doc.text(o.text,AW/2,o.y,{align:'center'})}});
-    if(pap.d.logo){var lg=await prepImg(pap.d.logo,11.5*cq,11.5*cq,'contain',true);
-      doc.addImage(lg.data,lg.fmt,3*cq+lg.ox,2.6*cq+lg.oy,lg.w,lg.h);doc.addImage(lg.data,lg.fmt,AW-3*cq-11.5*cq+lg.ox,2.6*cq+lg.oy,lg.w,lg.h)}
+    if(pap.d.logo){var LS=L.logo,lg=await prepImg(pap.d.logo,LS,LS,'contain',true);
+      doc.addImage(lg.data,lg.fmt,3*cq+lg.ox,2.6*cq+lg.oy,lg.w,lg.h);doc.addImage(lg.data,lg.fmt,AW-3*cq-LS+lg.ox,2.6*cq+lg.oy,lg.w,lg.h)}
     for(var i=0;i<ED.blocks.length;i++){var b=ED.blocks[i];if(!b.vis)continue;
       if(b.t==='txt'){var lay=edText(b);doc.setTextColor(17,17,17);
         lay.lines.forEach(function(l){doc.setFont('helvetica',l.bold?'bold':'normal');doc.setFontSize(l.f/.3528);var by=b.y+l.y+l.f*.9965;if(l.c)doc.text(l.t,b.x+b.w/2,by,{align:'center'});else doc.text(l.t,b.x+2,by)})}
@@ -1309,12 +2060,12 @@ function papHas(){var d=pap.d;return!!(d.uni.trim()||d.name.trim()||d.course.tri
 function papName(){return pap.nameAuto?'Papiro – '+(pap.d.name.trim()||'senza titolo'):(pap.name||'Papiro')}
 function papSig(){var d=pap.d,X=pap.xw;
   return JSON.stringify([pap.step,pap.xmode,d.uni,d.gen,d.course,d.name,d.date,d.logo.length,pap.car&&pap.car.src.length,pap.photos.map(function(p){return p.id+':'+p.src.length}),
-    X&&[X.kind,X.cid,X.hz,X.vt,X.src1&&X.src1.length,X.src0&&X.src0.length,X.cd&&X.cd.res&&X.cd.res.sig],ED.fs,
-    ED.blocks.map(function(b){return[b.id,b.vis,Math.round(b.x*10),Math.round(b.y*10),Math.round(b.w*10),b.fit]}),papName()])}
+    X&&[X.kind,X.cid,X.hz,X.vt,X.src1&&X.src1.length,X.src0&&X.src0.length,X.cd&&X.cd.res&&X.cd.res.sig],ED.fs,ED.hdr,
+    ED.blocks.map(function(b){return[b.id,b.vis,Math.round(b.x*10),Math.round(b.y*10),Math.round(b.w*10),Math.round(b.h*10),b.fit,b.fs||0]}),papName()])}
 function papReset(){
   pap.step=1;pap.d={logo:'',uni:'',gen:'Laureata',course:'',name:'',date:''};pap.car=null;pap.xw=null;pap.xmode='crea';pap.photos=[];pap.pid=0;
   pap.id=null;pap.name='';pap.nameAuto=true;pap.sig='';pap.seen='';pap.err=false;
-  ED.blocks=[];ED._saved=null;ED.sel=null;ED.fs=15;ED.ver=1;ED.zoom=1;papFields()}
+  ED.blocks=[];ED._saved=null;ED.sel=null;ED.fs=15;ED.ver=1;ED.zoom=1;ED.hdr=edHdrClean();papFields()}
 function papFields(){
   $('pUni').value=pap.d.uni;$('pCourse').value=pap.d.course;$('pName').value=pap.d.name;$('pDate').value=pap.d.date;
   [].forEach.call($('pGen').children,function(x){x.classList.toggle('on',x.dataset.g===pap.d.gen)});
@@ -1322,7 +2073,7 @@ function papFields(){
   [].forEach.call($('edVer').children,function(x){x.classList.toggle('on',+x.dataset.v===ED.ver)})}
 function papPack(id){
   var d=pap.d,X=pap.xw,jobs=[],o={v:1,step:pap.step,xmode:pap.xmode,pid:pap.pid,d:{uni:d.uni,gen:d.gen,course:d.course,name:d.name,date:d.date,logo:null},car:null,xw:null,photos:[],
-    ED:{fs:ED.fs,ver:ED.ver,blocks:ED.blocks.map(function(b){return{id:b.id,vis:b.vis,x:b.x,y:b.y,w:b.w,h:b.h,fit:b.fit}})}};
+    ED:{fs:ED.fs,ver:ED.ver,hdr:ED.hdr,blocks:ED.blocks.map(function(b){return{id:b.id,vis:b.vis,x:b.x,y:b.y,w:b.w,h:b.h,fit:b.fit,fs:b.fs}})}};
   if(d.logo)jobs.push(upImg(id,'logo',d.logo).then(function(p){o.d.logo=p}));
   if(pap.car)jobs.push(upImg(id,'car',pap.car.src).then(function(p){o.car={ref:p,w:pap.car.w,h:pap.car.h}}));
   pap.photos.forEach(function(ph,i){jobs.push(upImg(id,ph.id,ph.src).then(function(p){o.photos[i]={id:ph.id,ref:p,w:ph.w,h:ph.h}}))});
@@ -1372,7 +2123,7 @@ function papUnpack(o,id){
   if(o.xw){var X=ensureXw();Object.assign(X,{kind:o.xw.kind,cid:o.xw.cid,cname:o.xw.cname,cd:o.xw.cd,hz:o.xw.hz||[],vt:o.xw.vt||[],w1:o.xw.w1,h1:o.xw.h1,w0:o.xw.w0,h0:o.xw.h0,made:o.xw.kind==='made'});
     if(o.xw.kind==='upload'){if(o.xw.src1)jobs.push(dnImg(id,'xw1',o.xw.src1).then(function(u){X.src1=u}));if(o.xw.src0)jobs.push(dnImg(id,'xw0',o.xw.src0).then(function(u){X.src0=u}))}}
   return Promise.all(jobs).then(function(){pap.photos=pap.photos.filter(Boolean);return papResolveXw()}).then(function(){
-    var sv={};((o.ED&&o.ED.blocks)||[]).forEach(function(b){sv[b.id]=b});ED._saved=sv;ED.fs=(o.ED&&o.ED.fs)||15;ED.ver=o.ED&&o.ED.ver!=null?o.ED.ver:1;
+    var sv={};((o.ED&&o.ED.blocks)||[]).forEach(function(b){sv[b.id]=b});ED._saved=sv;ED.hdr=edHdrClean(o.ED&&o.ED.hdr);ED.fs=(o.ED&&o.ED.fs)||15;ED.ver=o.ED&&o.ED.ver!=null?o.ED.ver:1;
     papFields();edSync()})}
 function papOpen(id){
   toast('Apro il papiro…');
@@ -1453,7 +2204,17 @@ function bzCards(tipo){
   var a=BZ.rows.filter(function(r){return r.tipo===tipo});
   if(!a.length)return'<div class="dempty">'+(BZ.loading?'Caricamento…':(tipo==='papiro'?'Nessun papiro salvato.':'Nessun cruciverba salvato.'))+'</div>';
   return a.map(function(r){return'<div class="dcard" data-id="'+r.id+'" data-t="'+r.tipo+'"><div class="dth">'+(r.anteprima?'<img src="'+r.anteprima+'" alt="">':ic(tipo==='papiro'?'doc':'grid'))+'</div><div class="dnm" title="'+esc(r.nome)+'">'+esc(r.nome)+'</div><div class="ddt">'+fmtMod(r.modificata_il)+'</div><button type="button" class="dmn" aria-label="Opzioni">⋯</button></div>'}).join('')}
+function giHomeDrafts(){
+  var box=$('giDraftPreview');if(!box)return;
+  if(!sb){box.innerHTML='<div class="gi-draft-empty">Le bozze saranno disponibili quando il salvataggio sarà configurato.</div>';return}
+  if(!me){box.innerHTML='<div class="gi-draft-empty">Accedi per visualizzare le tue bozze salvate. <button type="button" class="lnk" data-go="7">Vai alle bozze</button></div>';return}
+  var recent=BZ.rows.slice(0,3);
+  if(!recent.length){box.innerHTML='<div class="gi-draft-empty">'+(BZ.loading?'Caricamento delle bozze…':'Nessuna bozza salvata: crea il tuo primo progetto!')+'</div>';return}
+  box.innerHTML=recent.map(function(r){return '<button type="button" class="gi-draft-tile" data-gi-id="'+r.id+'" data-gi-t="'+r.tipo+'"><span class="gi-draft-thumb">'+(r.anteprima?'<img src="'+r.anteprima+'" alt="">':ic(r.tipo==='papiro'?'doc':'grid'))+'</span><span class="gi-draft-details"><strong>'+esc(r.nome)+'</strong><small>'+(r.tipo==='papiro'?'Papiro':'Cruciverba')+' · '+fmtMod(r.modificata_il)+'</small></span><span aria-hidden="true">↗</span></button>'}).join('');
+}
+$('p0').addEventListener('click',function(e){var b=e.target.closest('[data-gi-id]');if(b){e.stopPropagation();bzOpen(b.dataset.giId,b.dataset.giT)}});
 function bzRender(){
+  giHomeDrafts();
   var msg=$('bzMsg'),body=$('bzBody');
   if(!sb){msg.classList.remove('hide');body.classList.add('hide');msg.innerHTML='<h2>Salvataggio non configurato</h2><p>Per usare l’accesso e le bozze serve un progetto Supabase: segui le istruzioni di SETUP-SUPABASE.md e inserisci indirizzo e chiave nelle righe SB_URL e SB_KEY all’inizio del blocco “account e bozze” dello script.</p>';return}
   if(!me){msg.classList.remove('hide');body.classList.add('hide');msg.innerHTML='<h2>Accedi per vedere le tue bozze</h2><p>Dopo l’accesso trovi qui i papiri e i cruciverba salvati, che puoi riprendere, rinominare, duplicare ed eliminare.</p><button class="btn pri" id="bzLogin"><span>Accedi</span></button>';return}
@@ -1498,6 +2259,43 @@ $('bzNewP').onclick=function(){papNewAsk()};$('bzNewC').onclick=function(){cruNe
 
 sbInit();
 drawRows();doLive();go(0);
+})();
+</script>
+<script>
+(function(){
+ const sheet=document.getElementById('giSettingsSheet');
+ const shade=document.getElementById('giSettingsBackdrop');
+ const settings=document.getElementById('giMobileSettings');
+ function close(){sheet.classList.add('hide');shade.classList.add('hide');settings.setAttribute('aria-expanded','false')}
+ function toggle(){const open=sheet.classList.contains('hide');sheet.classList.toggle('hide',!open);shade.classList.toggle('hide',!open);settings.setAttribute('aria-expanded',String(open))}
+ settings.addEventListener('click',toggle);
+ document.getElementById('giSettingsClose').addEventListener('click',close);
+ shade.addEventListener('click',close);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ sheet.querySelectorAll('[data-guide],[data-info]').forEach(b=>b.addEventListener('click',close));
+ document.querySelectorAll('.gi-mobile-nav [data-go]').forEach(b=>b.addEventListener('click',close));
+ const accountMenu=document.getElementById('amenu');
+ const hiddenAccount=document.getElementById('acct');
+ // Il vecchio pulsante gestisce già login e sessione: lo riutilizziamo,
+ // ma spostiamo il menu fuori dalla testata, che ora è nascosta.
+ document.body.appendChild(accountMenu);
+ accountMenu.classList.add('gi-account-menu');
+ function accountFrom(button){
+   hiddenAccount.click();
+   if(!accountMenu.classList.contains('hide')){
+     const r=button.getBoundingClientRect();
+     if(window.innerWidth>860){
+       accountMenu.style.left=Math.min(r.right+10,window.innerWidth-230)+'px';
+       accountMenu.style.top=Math.max(12,Math.min(r.top,window.innerHeight-150))+'px';
+     }else{accountMenu.style.left='12px';accountMenu.style.top='auto'}
+   }
+ }
+ document.getElementById('giSettingsAccount').addEventListener('click',e=>{
+   e.stopPropagation();close();accountFrom(e.currentTarget);
+ });
+ document.getElementById('giDesktopAccount').addEventListener('click',e=>{
+   e.stopPropagation();accountFrom(e.currentTarget);
+ });
 })();
 </script>
 </body>
